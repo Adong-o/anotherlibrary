@@ -36,7 +36,7 @@ If you want the repository somewhere else, change `repo` in `site/config.mjs` an
 3. Environment variable: `NODE_VERSION` = `22`.
 4. **Save and Deploy.** The first build takes a minute or two.
 
-Why Cloudflare: it is free, fast everywhere, serves `404.html` correctly, reads the `_headers` file the build writes (that is what turns on CORS for the API files), and runs the live API from the `functions/` folder (step 4). Other hosts are fine too: `deploy/netlify.toml`, `deploy/vercel.json`, `deploy/github-pages.yml`, `deploy/nginx.conf` and `deploy/Caddyfile` are ready to copy.
+Why Cloudflare: it is free, fast everywhere, serves `404.html` correctly, reads the `_headers` file the build writes (that is what turns on CORS for the API files), and runs the live API from the `functions/` folder (step 4). For Vercel, the root `vercel.json` selects the `dist/site` production build. Other hosts are fine too: `deploy/netlify.toml`, `deploy/github-pages.yml`, `deploy/nginx.conf` and `deploy/Caddyfile` are ready to copy.
 
 ## 3. Point library.adongo.me at it
 
