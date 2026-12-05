@@ -1,0 +1,78 @@
+{
+  "id": "outdoor-book-form",
+  "name": "Booking form with steps",
+  "family": "outdoor",
+  "category": "Outdoor and adventure",
+  "group": "business",
+  "blurb": "A short request form with a service picker, time chips and notes beside the four steps of what happens next; it opens an email to the business. Made for outdoor and adventure.",
+  "tags": [
+    "booking",
+    "form",
+    "steps",
+    "contact",
+    "motion",
+    "outdoor"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "outdoor-nav-bar",
+    "outdoor-nav-center",
+    "outdoor-hero-marquee",
+    "outdoor-hero-stamp",
+    "outdoor-hero-ticket",
+    "outdoor-hero-curtain",
+    "outdoor-hero-collage",
+    "outdoor-hero-status",
+    "outdoor-hero-stripes",
+    "outdoor-menu-ledger",
+    "outdoor-menu-picker",
+    "outdoor-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/outdoor-book-form.json",
+    "prompt": "prompts/outdoor-book-form.md",
+    "promptShort": "prompts/outdoor-book-form.short.md"
+  }
+}

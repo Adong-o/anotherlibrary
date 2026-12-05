@@ -1,0 +1,67 @@
+{
+  "id": "ratings-helpful",
+  "name": "Was this helpful",
+  "family": "ratings",
+  "category": "Ratings and feedback",
+  "group": "components",
+  "blurb": "A thumbs up and thumbs down question for docs and help articles: a yes shows a thank you, a no opens a short form asking what was missing, all with :has().",
+  "tags": [
+    "feedback",
+    "thumbs",
+    "docs"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "ratings-stars-input",
+    "ratings-summary",
+    "ratings-nps",
+    "ratings-faces"
+  ],
+  "links": {
+    "self": "layouts/ratings-helpful.json",
+    "prompt": "prompts/ratings-helpful.md",
+    "promptShort": "prompts/ratings-helpful.short.md"
+  }
+}

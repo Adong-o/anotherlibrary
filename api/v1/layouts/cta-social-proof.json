@@ -1,0 +1,71 @@
+{
+  "id": "cta-social-proof",
+  "name": "Centered with social proof",
+  "family": "cta",
+  "category": "Call to action",
+  "group": "marketing",
+  "blurb": "A centered headline and one primary action backed by a row of customer portraits, a five-star rating and a line about how many teams joined. Stays calm, lets the proof carry the push.",
+  "tags": [
+    "centered",
+    "avatars",
+    "rating",
+    "social-proof"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cta-centered-band",
+    "cta-split-card",
+    "cta-inline-email",
+    "cta-big-type",
+    "cta-with-mock",
+    "cta-photo-full",
+    "cta-two-paths"
+  ],
+  "links": {
+    "self": "layouts/cta-social-proof.json",
+    "prompt": "prompts/cta-social-proof.md",
+    "promptShort": "prompts/cta-social-proof.short.md"
+  }
+}

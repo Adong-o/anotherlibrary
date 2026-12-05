@@ -1,0 +1,78 @@
+{
+  "id": "wedding-menu-flash",
+  "name": "Flash sheet of tilted tiles",
+  "family": "wedding",
+  "category": "Weddings and events",
+  "group": "business",
+  "blurb": "A sheet of tiles pinned at slight angles, each with a numbered photo, a name and a price tag, that straighten and lift on hover. Made for weddings and events.",
+  "tags": [
+    "catalogue",
+    "tiles",
+    "photos",
+    "tilt",
+    "motion",
+    "wedding"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "wedding-nav-bar",
+    "wedding-nav-center",
+    "wedding-hero-marquee",
+    "wedding-hero-stamp",
+    "wedding-hero-ticket",
+    "wedding-hero-curtain",
+    "wedding-hero-collage",
+    "wedding-hero-status",
+    "wedding-hero-stripes",
+    "wedding-menu-ledger",
+    "wedding-menu-picker",
+    "wedding-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/wedding-menu-flash.json",
+    "prompt": "prompts/wedding-menu-flash.md",
+    "promptShort": "prompts/wedding-menu-flash.short.md"
+  }
+}

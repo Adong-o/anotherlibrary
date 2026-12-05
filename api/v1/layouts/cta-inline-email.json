@@ -1,0 +1,71 @@
+{
+  "id": "cta-inline-email",
+  "name": "Inline email capture",
+  "family": "cta",
+  "category": "Call to action",
+  "group": "marketing",
+  "blurb": "A narrow centered pitch with a single-line email field and join button, plus a small no-spam note: the lightest way to collect a waitlist.",
+  "tags": [
+    "email",
+    "form",
+    "waitlist",
+    "centered"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cta-centered-band",
+    "cta-split-card",
+    "cta-big-type",
+    "cta-with-mock",
+    "cta-photo-full",
+    "cta-social-proof",
+    "cta-two-paths"
+  ],
+  "links": {
+    "self": "layouts/cta-inline-email.json",
+    "prompt": "prompts/cta-inline-email.md",
+    "promptShort": "prompts/cta-inline-email.short.md"
+  }
+}

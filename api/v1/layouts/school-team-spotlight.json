@@ -1,0 +1,78 @@
+{
+  "id": "school-team-spotlight",
+  "name": "Spotlight and the rest",
+  "family": "school",
+  "category": "Schools and nurseries",
+  "group": "business",
+  "blurb": "One person gets the stage with a large portrait, a quote and their specialities; the others sit beside as a compact list. Made for schools and nurseries.",
+  "tags": [
+    "team",
+    "featured",
+    "portrait",
+    "quote",
+    "motion",
+    "school"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "school-nav-bar",
+    "school-nav-center",
+    "school-hero-marquee",
+    "school-hero-stamp",
+    "school-hero-ticket",
+    "school-hero-curtain",
+    "school-hero-collage",
+    "school-hero-status",
+    "school-hero-stripes",
+    "school-menu-ledger",
+    "school-menu-picker",
+    "school-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/school-team-spotlight.json",
+    "prompt": "prompts/school-team-spotlight.md",
+    "promptShort": "prompts/school-team-spotlight.short.md"
+  }
+}

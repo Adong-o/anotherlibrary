@@ -1,0 +1,78 @@
+{
+  "id": "photography-footer-wordmark",
+  "name": "Footer with a giant wordmark",
+  "family": "photography",
+  "category": "Photographers",
+  "group": "business",
+  "blurb": "Contact, hours and links in tidy columns above the shop's name set as a huge wordmark that rises into view and bleeds off the bottom edge. Made for photographers.",
+  "tags": [
+    "footer",
+    "wordmark",
+    "columns",
+    "type",
+    "motion",
+    "photography"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "photography-nav-bar",
+    "photography-nav-center",
+    "photography-hero-marquee",
+    "photography-hero-stamp",
+    "photography-hero-ticket",
+    "photography-hero-curtain",
+    "photography-hero-collage",
+    "photography-hero-status",
+    "photography-hero-stripes",
+    "photography-menu-ledger",
+    "photography-menu-picker",
+    "photography-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/photography-footer-wordmark.json",
+    "prompt": "prompts/photography-footer-wordmark.md",
+    "promptShort": "prompts/photography-footer-wordmark.short.md"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "steppers-wizard",
+  "name": "Working three-step wizard",
+  "family": "steppers",
+  "category": "Steppers and wizards",
+  "group": "components",
+  "blurb": "A sign-up wizard that really works without JavaScript: radio inputs hold the step, labels act as the tabs, Back and Continue buttons and the panels switch with :has().",
+  "tags": [
+    "wizard",
+    "form",
+    "no-js"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "steppers-horizontal",
+    "steppers-vertical",
+    "steppers-checkout",
+    "steppers-dots"
+  ],
+  "links": {
+    "self": "layouts/steppers-wizard.json",
+    "prompt": "prompts/steppers-wizard.md",
+    "promptShort": "prompts/steppers-wizard.short.md"
+  }
+}

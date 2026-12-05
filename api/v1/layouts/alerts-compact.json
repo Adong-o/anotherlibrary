@@ -1,0 +1,68 @@
+{
+  "id": "alerts-compact",
+  "name": "Compact notices",
+  "family": "alerts",
+  "category": "Alerts and callouts",
+  "group": "components",
+  "blurb": "Slim one-line notices for trials, updates, offline mode and saved state, each with a small icon and an inline link, button or timestamp.",
+  "tags": [
+    "compact",
+    "inline",
+    "one-line"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "alerts-inline",
+    "alerts-callouts",
+    "alerts-banners",
+    "alerts-error-summary",
+    "alerts-announcement"
+  ],
+  "links": {
+    "self": "layouts/alerts-compact.json",
+    "prompt": "prompts/alerts-compact.md",
+    "promptShort": "prompts/alerts-compact.short.md"
+  }
+}

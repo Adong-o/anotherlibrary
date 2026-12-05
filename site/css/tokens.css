@@ -1,0 +1,46 @@
+/* Design tokens of the website itself (not of the components). Warm paper, ink, one vermilion accent.
+   The website has one theme on purpose: light and dark belong to the components, not to this chrome. */
+:root {
+  --paper: #faf7f2;
+  --paper-2: #f3efe8;
+  --paper-3: #eae4d8;
+  --card: #fffdfa;
+  --ink: #16120e;
+  --ink-2: #4a4339;
+  --ink-3: #766d5e;
+  --line: #e6dfd2;
+  --line-2: #d4cbb9;
+  --accent: #d63a0a;
+  --accent-hi: #b82e05;
+  --accent-ink: #b32d04;
+  --on-accent: #ffffff;
+  --accent-soft: #fbe7de;
+  --ok: #17803f;
+  --ok-soft: #dff2e6;
+  --warn: #9a5700;
+  --warn-soft: #fbefd5;
+  --danger: #b42318;
+  --code-bg: #15120f;
+  --code-bg-2: #1d1914;
+  --code-fg: #eadfce;
+  --code-line: #2b251e;
+  --code-dim: #8d8375;
+
+  --font-display: "Bricolage Grotesque", "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r: 14px;
+  --r-lg: 22px;
+  --sh-1: 0 1px 0 rgb(22 18 14 / .04), 0 1px 3px rgb(22 18 14 / .06);
+  --sh-2: 0 1px 0 rgb(22 18 14 / .04), 0 12px 32px -14px rgb(22 18 14 / .2);
+  --sh-3: 0 2px 0 rgb(22 18 14 / .04), 0 36px 70px -28px rgb(22 18 14 / .34);
+  --ring: 0 0 0 3px color-mix(in oklab, var(--accent) 32%, transparent);
+
+  --container: 80rem;
+  --gutter: clamp(1rem, 4vw, 2.25rem);
+  --header-h: 4rem;
+  color-scheme: light;
+}

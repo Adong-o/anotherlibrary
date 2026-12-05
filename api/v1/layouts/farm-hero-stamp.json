@@ -1,0 +1,78 @@
+{
+  "id": "farm-hero-stamp",
+  "name": "Split with a turning stamp",
+  "family": "farm",
+  "category": "Farms and local food",
+  "group": "business",
+  "blurb": "Headline, checklist and actions beside a tall photo wearing a slowly turning round stamp of the shop's promises. Made for farms and local food.",
+  "tags": [
+    "hero",
+    "split",
+    "stamp",
+    "badge",
+    "motion",
+    "farm"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "farm-nav-bar",
+    "farm-nav-center",
+    "farm-hero-marquee",
+    "farm-hero-ticket",
+    "farm-hero-curtain",
+    "farm-hero-collage",
+    "farm-hero-status",
+    "farm-hero-stripes",
+    "farm-menu-ledger",
+    "farm-menu-picker",
+    "farm-menu-cards",
+    "farm-menu-board"
+  ],
+  "links": {
+    "self": "layouts/farm-hero-stamp.json",
+    "prompt": "prompts/farm-hero-stamp.md",
+    "promptShort": "prompts/farm-hero-stamp.short.md"
+  }
+}

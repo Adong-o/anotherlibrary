@@ -1,0 +1,67 @@
+{
+  "id": "steppers-dots",
+  "name": "Onboarding dots",
+  "family": "steppers",
+  "category": "Steppers and wizards",
+  "group": "components",
+  "blurb": "A compact onboarding card with a round icon, a title and a sentence, a row of dots where the current one stretches into a pill, and Skip and Next buttons.",
+  "tags": [
+    "onboarding",
+    "dots",
+    "carousel"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "steppers-horizontal",
+    "steppers-vertical",
+    "steppers-checkout",
+    "steppers-wizard"
+  ],
+  "links": {
+    "self": "layouts/steppers-dots.json",
+    "prompt": "prompts/steppers-dots.md",
+    "promptShort": "prompts/steppers-dots.short.md"
+  }
+}

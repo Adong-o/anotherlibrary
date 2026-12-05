@@ -1,0 +1,78 @@
+{
+  "id": "accounting-triage-picker",
+  "name": "Is it urgent? checker",
+  "family": "accounting",
+  "category": "Accounting and advisors",
+  "group": "business",
+  "blurb": "Five everyday situations to pick from; the answer beside it grades how soon to come in on a three step meter, says what to do now and points to the right service. Made for accounting and advisors.",
+  "tags": [
+    "triage",
+    "urgency",
+    "help-me-choose",
+    "interactive",
+    "motion",
+    "accounting"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "accounting-nav-bar",
+    "accounting-nav-center",
+    "accounting-hero-marquee",
+    "accounting-hero-stamp",
+    "accounting-hero-ticket",
+    "accounting-hero-curtain",
+    "accounting-hero-collage",
+    "accounting-hero-status",
+    "accounting-hero-stripes",
+    "accounting-menu-ledger",
+    "accounting-menu-picker",
+    "accounting-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/accounting-triage-picker.json",
+    "prompt": "prompts/accounting-triage-picker.md",
+    "promptShort": "prompts/accounting-triage-picker.short.md"
+  }
+}

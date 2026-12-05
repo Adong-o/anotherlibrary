@@ -1,0 +1,78 @@
+{
+  "id": "energy-hero-marquee",
+  "name": "Poster with ticker",
+  "family": "energy",
+  "category": "Energy and solar",
+  "group": "business",
+  "blurb": "A poster headline that rises word by word beside two overlapping photos, with a ticker of the services scrolling underneath. Made for energy and solar.",
+  "tags": [
+    "hero",
+    "ticker",
+    "poster",
+    "photos",
+    "motion",
+    "energy"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "energy-nav-bar",
+    "energy-nav-center",
+    "energy-hero-stamp",
+    "energy-hero-ticket",
+    "energy-hero-curtain",
+    "energy-hero-collage",
+    "energy-hero-status",
+    "energy-hero-stripes",
+    "energy-menu-ledger",
+    "energy-menu-picker",
+    "energy-menu-cards",
+    "energy-menu-board"
+  ],
+  "links": {
+    "self": "layouts/energy-hero-marquee.json",
+    "prompt": "prompts/energy-hero-marquee.md",
+    "promptShort": "prompts/energy-hero-marquee.short.md"
+  }
+}

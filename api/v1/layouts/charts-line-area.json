@@ -1,0 +1,76 @@
+{
+  "id": "charts-line-area",
+  "name": "Line chart with area wash",
+  "family": "charts",
+  "category": "Charts and graphs",
+  "group": "components",
+  "blurb": "One series as a two pixel line over a ten percent wash, a labelled end point and a delta badge. A crosshair, a marker and a tooltip follow the pointer or the arrow keys, and the data is available as a table.",
+  "tags": [
+    "line",
+    "area",
+    "crosshair",
+    "trend"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "charts-columns",
+    "charts-grouped",
+    "charts-multi-line",
+    "charts-stacked-area",
+    "charts-bars-ranked",
+    "charts-bars-stacked",
+    "charts-donut",
+    "charts-heatmap",
+    "charts-scatter",
+    "charts-gauge",
+    "charts-usage-meters",
+    "charts-bullet-goals"
+  ],
+  "links": {
+    "self": "layouts/charts-line-area.json",
+    "prompt": "prompts/charts-line-area.md",
+    "promptShort": "prompts/charts-line-area.short.md"
+  }
+}

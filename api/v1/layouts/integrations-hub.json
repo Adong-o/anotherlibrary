@@ -1,0 +1,67 @@
+{
+  "id": "integrations-hub",
+  "name": "Hub and spokes",
+  "family": "integrations",
+  "category": "Integrations",
+  "group": "marketing",
+  "blurb": "Your product mark in the middle with three apps on each side joined by dashed connectors, showing data flowing both ways. The hub moves on top and the apps form a grid on phones.",
+  "tags": [
+    "diagram",
+    "hub",
+    "connectors",
+    "visual"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "integrations-logo-grid",
+    "integrations-category-tabs",
+    "integrations-directory"
+  ],
+  "links": {
+    "self": "layouts/integrations-hub.json",
+    "prompt": "prompts/integrations-hub.md",
+    "promptShort": "prompts/integrations-hub.short.md"
+  }
+}

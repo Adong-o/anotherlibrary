@@ -1,0 +1,78 @@
+{
+  "id": "photography-hero-ticket",
+  "name": "Booking ticket",
+  "family": "photography",
+  "category": "Photographers",
+  "group": "business",
+  "blurb": "The hero is a ticket: a photo and headline on one side, next free times and a price on the stub, split by a perforation. Made for photographers.",
+  "tags": [
+    "hero",
+    "ticket",
+    "booking",
+    "slots",
+    "motion",
+    "photography"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "photography-nav-bar",
+    "photography-nav-center",
+    "photography-hero-marquee",
+    "photography-hero-stamp",
+    "photography-hero-curtain",
+    "photography-hero-collage",
+    "photography-hero-status",
+    "photography-hero-stripes",
+    "photography-menu-ledger",
+    "photography-menu-picker",
+    "photography-menu-cards",
+    "photography-menu-board"
+  ],
+  "links": {
+    "self": "layouts/photography-hero-ticket.json",
+    "prompt": "prompts/photography-hero-ticket.md",
+    "promptShort": "prompts/photography-hero-ticket.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "realestate-hero-stamp",
+  "name": "Split with a turning stamp",
+  "family": "realestate",
+  "category": "Estate agents",
+  "group": "business",
+  "blurb": "Headline, checklist and actions beside a tall photo wearing a slowly turning round stamp of the shop's promises. Made for estate agents.",
+  "tags": [
+    "hero",
+    "split",
+    "stamp",
+    "badge",
+    "motion",
+    "realestate"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "realestate-nav-bar",
+    "realestate-nav-center",
+    "realestate-hero-marquee",
+    "realestate-hero-ticket",
+    "realestate-hero-curtain",
+    "realestate-hero-collage",
+    "realestate-hero-status",
+    "realestate-hero-stripes",
+    "realestate-menu-ledger",
+    "realestate-menu-picker",
+    "realestate-menu-cards",
+    "realestate-menu-board"
+  ],
+  "links": {
+    "self": "layouts/realestate-hero-stamp.json",
+    "prompt": "prompts/realestate-hero-stamp.md",
+    "promptShort": "prompts/realestate-hero-stamp.short.md"
+  }
+}

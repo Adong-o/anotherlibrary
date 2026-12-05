@@ -1,0 +1,71 @@
+{
+  "id": "carousels-snap-cards",
+  "name": "Scroll-snap card row",
+  "family": "carousels",
+  "category": "Carousels",
+  "group": "components",
+  "blurb": "A row of destination cards with photos that you swipe or scroll sideways. Each card snaps to the start edge, the next card peeks in so people know there is more, and the whole card is one link.",
+  "tags": [
+    "carousel",
+    "scroll-snap",
+    "cards",
+    "swipe"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "carousels-hero-slides",
+    "carousels-testimonial-fade",
+    "carousels-gallery-thumbs",
+    "carousels-product-peek",
+    "carousels-story-cards",
+    "carousels-card-stack",
+    "carousels-paged-grid"
+  ],
+  "links": {
+    "self": "layouts/carousels-snap-cards.json",
+    "prompt": "prompts/carousels-snap-cards.md",
+    "promptShort": "prompts/carousels-snap-cards.short.md"
+  }
+}

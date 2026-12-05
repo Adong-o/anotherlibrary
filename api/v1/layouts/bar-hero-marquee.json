@@ -1,0 +1,78 @@
+{
+  "id": "bar-hero-marquee",
+  "name": "Poster with ticker",
+  "family": "bar",
+  "category": "Bars and breweries",
+  "group": "business",
+  "blurb": "A poster headline that rises word by word beside two overlapping photos, with a ticker of the services scrolling underneath. Made for bars and breweries.",
+  "tags": [
+    "hero",
+    "ticker",
+    "poster",
+    "photos",
+    "motion",
+    "bar"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bar-nav-bar",
+    "bar-nav-center",
+    "bar-hero-stamp",
+    "bar-hero-ticket",
+    "bar-hero-curtain",
+    "bar-hero-collage",
+    "bar-hero-status",
+    "bar-hero-stripes",
+    "bar-menu-ledger",
+    "bar-menu-picker",
+    "bar-menu-cards",
+    "bar-menu-board"
+  ],
+  "links": {
+    "self": "layouts/bar-hero-marquee.json",
+    "prompt": "prompts/bar-hero-marquee.md",
+    "promptShort": "prompts/bar-hero-marquee.short.md"
+  }
+}

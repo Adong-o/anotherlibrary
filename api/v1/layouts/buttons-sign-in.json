@@ -1,0 +1,71 @@
+{
+  "id": "buttons-sign-in",
+  "name": "Sign-in option stack",
+  "family": "buttons",
+  "category": "Buttons and links",
+  "group": "components",
+  "blurb": "A narrow stack of full-width sign-in choices (SSO, passkey, magic link, email) separated by an \"or\" rule, with no third-party brand marks.",
+  "tags": [
+    "auth",
+    "stacked",
+    "full-width"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "buttons-variants",
+    "buttons-icons",
+    "buttons-states",
+    "buttons-groups",
+    "buttons-cta-pairs",
+    "buttons-floating",
+    "buttons-toggle",
+    "buttons-links"
+  ],
+  "links": {
+    "self": "layouts/buttons-sign-in.json",
+    "prompt": "prompts/buttons-sign-in.md",
+    "promptShort": "prompts/buttons-sign-in.short.md"
+  }
+}

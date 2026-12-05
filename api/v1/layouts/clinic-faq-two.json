@@ -1,0 +1,78 @@
+{
+  "id": "clinic-faq-two",
+  "name": "Questions with a contact card",
+  "family": "clinic",
+  "category": "Clinics and doctors",
+  "group": "business",
+  "blurb": "Four plain answers in an accordion beside a card with the phone number, email and the time we usually reply. Made for clinics and doctors.",
+  "tags": [
+    "faq",
+    "accordion",
+    "contact",
+    "details",
+    "motion",
+    "clinic"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "clinic-nav-bar",
+    "clinic-nav-center",
+    "clinic-hero-marquee",
+    "clinic-hero-stamp",
+    "clinic-hero-ticket",
+    "clinic-hero-curtain",
+    "clinic-hero-collage",
+    "clinic-hero-status",
+    "clinic-hero-stripes",
+    "clinic-menu-ledger",
+    "clinic-menu-picker",
+    "clinic-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/clinic-faq-two.json",
+    "prompt": "prompts/clinic-faq-two.md",
+    "promptShort": "prompts/clinic-faq-two.short.md"
+  }
+}

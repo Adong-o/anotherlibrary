@@ -1,0 +1,78 @@
+{
+  "id": "jewelry-proof-wall",
+  "name": "Rating and a wall of quotes",
+  "family": "jewelry",
+  "category": "Jewelers",
+  "group": "business",
+  "blurb": "A large rating with stars and the review count above three quote cards at staggered heights that bob gently. Made for jewelers.",
+  "tags": [
+    "reviews",
+    "rating",
+    "quotes",
+    "cards",
+    "motion",
+    "jewelry"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "jewelry-nav-bar",
+    "jewelry-nav-center",
+    "jewelry-hero-marquee",
+    "jewelry-hero-stamp",
+    "jewelry-hero-ticket",
+    "jewelry-hero-curtain",
+    "jewelry-hero-collage",
+    "jewelry-hero-status",
+    "jewelry-hero-stripes",
+    "jewelry-menu-ledger",
+    "jewelry-menu-picker",
+    "jewelry-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/jewelry-proof-wall.json",
+    "prompt": "prompts/jewelry-proof-wall.md",
+    "promptShort": "prompts/jewelry-proof-wall.short.md"
+  }
+}

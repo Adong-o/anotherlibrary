@@ -1,0 +1,78 @@
+{
+  "id": "festival-hero-stripes",
+  "name": "Centered with sliding stripes",
+  "family": "festival",
+  "category": "Festivals and ticketing",
+  "group": "business",
+  "blurb": "A centered headline over a round photograph, framed by bands of the shop's own pattern that slide slowly sideways. Made for festivals and ticketing.",
+  "tags": [
+    "hero",
+    "centered",
+    "pattern",
+    "round-photo",
+    "motion",
+    "festival"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "festival-nav-bar",
+    "festival-nav-center",
+    "festival-hero-marquee",
+    "festival-hero-stamp",
+    "festival-hero-ticket",
+    "festival-hero-curtain",
+    "festival-hero-collage",
+    "festival-hero-status",
+    "festival-menu-ledger",
+    "festival-menu-picker",
+    "festival-menu-cards",
+    "festival-menu-board"
+  ],
+  "links": {
+    "self": "layouts/festival-hero-stripes.json",
+    "prompt": "prompts/festival-hero-stripes.md",
+    "promptShort": "prompts/festival-hero-stripes.short.md"
+  }
+}

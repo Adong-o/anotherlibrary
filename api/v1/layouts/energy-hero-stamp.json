@@ -1,0 +1,78 @@
+{
+  "id": "energy-hero-stamp",
+  "name": "Split with a turning stamp",
+  "family": "energy",
+  "category": "Energy and solar",
+  "group": "business",
+  "blurb": "Headline, checklist and actions beside a tall photo wearing a slowly turning round stamp of the shop's promises. Made for energy and solar.",
+  "tags": [
+    "hero",
+    "split",
+    "stamp",
+    "badge",
+    "motion",
+    "energy"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "energy-nav-bar",
+    "energy-nav-center",
+    "energy-hero-marquee",
+    "energy-hero-ticket",
+    "energy-hero-curtain",
+    "energy-hero-collage",
+    "energy-hero-status",
+    "energy-hero-stripes",
+    "energy-menu-ledger",
+    "energy-menu-picker",
+    "energy-menu-cards",
+    "energy-menu-board"
+  ],
+  "links": {
+    "self": "layouts/energy-hero-stamp.json",
+    "prompt": "prompts/energy-hero-stamp.md",
+    "promptShort": "prompts/energy-hero-stamp.short.md"
+  }
+}

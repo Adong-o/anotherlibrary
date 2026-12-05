@@ -1,0 +1,78 @@
+{
+  "id": "venue-index-list",
+  "name": "Numbered index",
+  "family": "venue",
+  "category": "Venues and coworking",
+  "group": "business",
+  "blurb": "Large numbered rows with a one line description and an arrow; the row under the pointer slides, tints and reveals its action. Made for venues and coworking.",
+  "tags": [
+    "services",
+    "index",
+    "numbered",
+    "rows",
+    "motion",
+    "venue"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "venue-nav-bar",
+    "venue-nav-center",
+    "venue-hero-marquee",
+    "venue-hero-stamp",
+    "venue-hero-ticket",
+    "venue-hero-curtain",
+    "venue-hero-collage",
+    "venue-hero-status",
+    "venue-hero-stripes",
+    "venue-menu-ledger",
+    "venue-menu-picker",
+    "venue-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/venue-index-list.json",
+    "prompt": "prompts/venue-index-list.md",
+    "promptShort": "prompts/venue-index-list.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "dental-gallery-mosaic",
+  "name": "Mosaic with sliding captions",
+  "family": "dental",
+  "category": "Dentists",
+  "group": "business",
+  "blurb": "Seven photographs in a tight mosaic of big and small tiles; hovering one zooms it and slides its caption up from the bottom. Made for dentists.",
+  "tags": [
+    "gallery",
+    "mosaic",
+    "grid",
+    "captions",
+    "motion",
+    "dental"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "dental-nav-bar",
+    "dental-nav-center",
+    "dental-hero-marquee",
+    "dental-hero-stamp",
+    "dental-hero-ticket",
+    "dental-hero-curtain",
+    "dental-hero-collage",
+    "dental-hero-status",
+    "dental-hero-stripes",
+    "dental-menu-ledger",
+    "dental-menu-picker",
+    "dental-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/dental-gallery-mosaic.json",
+    "prompt": "prompts/dental-gallery-mosaic.md",
+    "promptShort": "prompts/dental-gallery-mosaic.short.md"
+  }
+}

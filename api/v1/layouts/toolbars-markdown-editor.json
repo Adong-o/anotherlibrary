@@ -1,0 +1,72 @@
+{
+  "id": "toolbars-markdown-editor",
+  "name": "Markdown editor with preview tab",
+  "family": "toolbars",
+  "category": "Toolbars and editors",
+  "group": "components",
+  "blurb": "A Write and Preview switch beside a markdown toolbar (heading, bold, italic, quote, code, link, list). Switching shows the rendered result and dims the toolbar, using radios and :has() only.",
+  "tags": [
+    "markdown",
+    "editor",
+    "preview",
+    "tabs"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "toolbars-text-format",
+    "toolbars-selection-bubble",
+    "toolbars-bulk-actions",
+    "toolbars-app-header",
+    "toolbars-slash-menu",
+    "toolbars-image-rail",
+    "toolbars-floating-dock",
+    "toolbars-composer"
+  ],
+  "links": {
+    "self": "layouts/toolbars-markdown-editor.json",
+    "prompt": "prompts/toolbars-markdown-editor.md",
+    "promptShort": "prompts/toolbars-markdown-editor.short.md"
+  }
+}

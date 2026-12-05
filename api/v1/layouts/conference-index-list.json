@@ -1,0 +1,78 @@
+{
+  "id": "conference-index-list",
+  "name": "Numbered index",
+  "family": "conference",
+  "category": "Conferences and meetups",
+  "group": "business",
+  "blurb": "Large numbered rows with a one line description and an arrow; the row under the pointer slides, tints and reveals its action. Made for conferences and meetups.",
+  "tags": [
+    "services",
+    "index",
+    "numbered",
+    "rows",
+    "motion",
+    "conference"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "conference-nav-bar",
+    "conference-nav-center",
+    "conference-hero-marquee",
+    "conference-hero-stamp",
+    "conference-hero-ticket",
+    "conference-hero-curtain",
+    "conference-hero-collage",
+    "conference-hero-status",
+    "conference-hero-stripes",
+    "conference-menu-ledger",
+    "conference-menu-picker",
+    "conference-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/conference-index-list.json",
+    "prompt": "prompts/conference-index-list.md",
+    "promptShort": "prompts/conference-index-list.short.md"
+  }
+}

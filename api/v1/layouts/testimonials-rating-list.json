@@ -1,0 +1,71 @@
+{
+  "id": "testimonials-rating-list",
+  "name": "Rating summary with reviews",
+  "family": "testimonials",
+  "category": "Testimonials",
+  "group": "marketing",
+  "blurb": "A review score block (big average, stars, count and a five-bar distribution) beside a list of dated reviews with stars and names. The shape people trust from app and marketplace pages.",
+  "tags": [
+    "reviews",
+    "rating",
+    "distribution",
+    "list"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "testimonials-big-quote",
+    "testimonials-three-cards",
+    "testimonials-masonry",
+    "testimonials-marquee",
+    "testimonials-video",
+    "testimonials-carousel",
+    "testimonials-metric-strip"
+  ],
+  "links": {
+    "self": "layouts/testimonials-rating-list.json",
+    "prompt": "prompts/testimonials-rating-list.md",
+    "promptShort": "prompts/testimonials-rating-list.short.md"
+  }
+}

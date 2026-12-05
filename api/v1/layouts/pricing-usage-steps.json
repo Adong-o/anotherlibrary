@@ -1,0 +1,72 @@
+{
+  "id": "pricing-usage-steps",
+  "name": "Usage-based volume picker",
+  "family": "pricing",
+  "category": "Pricing",
+  "group": "marketing",
+  "blurb": "Choose a monthly volume from four pill options; the price, the unit rate and the note change instantly with no JavaScript, above one button and a short inclusion list.",
+  "tags": [
+    "usage-based",
+    "radio",
+    "calculator",
+    "css-only"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pricing-tiers-toggle",
+    "pricing-three-plain",
+    "pricing-single-plan",
+    "pricing-four-tiers",
+    "pricing-compare-table",
+    "pricing-rows",
+    "pricing-service-packages",
+    "pricing-with-faq"
+  ],
+  "links": {
+    "self": "layouts/pricing-usage-steps.json",
+    "prompt": "prompts/pricing-usage-steps.md",
+    "promptShort": "prompts/pricing-usage-steps.short.md"
+  }
+}

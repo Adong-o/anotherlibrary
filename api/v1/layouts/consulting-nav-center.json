@@ -1,0 +1,78 @@
+{
+  "id": "consulting-nav-center",
+  "name": "Centered brand, split links",
+  "family": "consulting",
+  "category": "Consulting",
+  "group": "business",
+  "blurb": "The brand sits in the middle with three links on each side and a booking button on the far right; one tidy menu on a phone. Made for consulting.",
+  "tags": [
+    "navigation",
+    "centered",
+    "header",
+    "split",
+    "motion",
+    "consulting"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "consulting-nav-bar",
+    "consulting-hero-marquee",
+    "consulting-hero-stamp",
+    "consulting-hero-ticket",
+    "consulting-hero-curtain",
+    "consulting-hero-collage",
+    "consulting-hero-status",
+    "consulting-hero-stripes",
+    "consulting-menu-ledger",
+    "consulting-menu-picker",
+    "consulting-menu-cards",
+    "consulting-menu-board"
+  ],
+  "links": {
+    "self": "layouts/consulting-nav-center.json",
+    "prompt": "prompts/consulting-nav-center.md",
+    "promptShort": "prompts/consulting-nav-center.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "school-hero-collage",
+  "name": "Tilted collage with stickers",
+  "family": "school",
+  "category": "Schools and nurseries",
+  "group": "business",
+  "blurb": "Three tilted photographs pinned like a mood board, with a rating sticker and an open-now chip, beside a confident headline. Made for schools and nurseries.",
+  "tags": [
+    "hero",
+    "collage",
+    "stickers",
+    "tilt",
+    "motion",
+    "school"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "school-nav-bar",
+    "school-nav-center",
+    "school-hero-marquee",
+    "school-hero-stamp",
+    "school-hero-ticket",
+    "school-hero-curtain",
+    "school-hero-status",
+    "school-hero-stripes",
+    "school-menu-ledger",
+    "school-menu-picker",
+    "school-menu-cards",
+    "school-menu-board"
+  ],
+  "links": {
+    "self": "layouts/school-hero-collage.json",
+    "prompt": "prompts/school-hero-collage.md",
+    "promptShort": "prompts/school-hero-collage.short.md"
+  }
+}

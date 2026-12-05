@@ -1,0 +1,70 @@
+{
+  "id": "faq-open-columns",
+  "name": "All answers visible",
+  "family": "faq",
+  "category": "FAQ",
+  "group": "marketing",
+  "blurb": "Six questions with their answers always shown in two columns, separated by hairlines. Nothing is hidden, so it reads well in print and for search engines; one column on phones.",
+  "tags": [
+    "two-column",
+    "definition-list",
+    "open",
+    "plain"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "faq-accordion",
+    "faq-sticky-intro",
+    "faq-tabs-topics",
+    "faq-card-grid",
+    "faq-search-help",
+    "faq-large-type"
+  ],
+  "links": {
+    "self": "layouts/faq-open-columns.json",
+    "prompt": "prompts/faq-open-columns.md",
+    "promptShort": "prompts/faq-open-columns.short.md"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "toggles-switch-list",
+  "name": "Settings switch list",
+  "family": "toggles",
+  "category": "Toggles and checkboxes",
+  "group": "components",
+  "blurb": "A settings card of rows, each with a title, a one-line description and a native switch on the right, separated by hairlines and wired for keyboard and screen readers.",
+  "tags": [
+    "switch",
+    "settings",
+    "list"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "toggles-switch-styles",
+    "toggles-checkbox-group",
+    "toggles-radio-cards",
+    "toggles-radio-list",
+    "toggles-chips"
+  ],
+  "links": {
+    "self": "layouts/toggles-switch-list.json",
+    "prompt": "prompts/toggles-switch-list.md",
+    "promptShort": "prompts/toggles-switch-list.short.md"
+  }
+}

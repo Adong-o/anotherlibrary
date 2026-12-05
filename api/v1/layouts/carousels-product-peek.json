@@ -1,0 +1,71 @@
+{
+  "id": "carousels-product-peek",
+  "name": "Centered product carousel",
+  "family": "carousels",
+  "category": "Carousels",
+  "group": "components",
+  "blurb": "A product strip with the focused card centred and both neighbours peeking in. It scrolls and snaps to the middle, each card has a photo, name, price and an Add to bag button.",
+  "tags": [
+    "carousel",
+    "products",
+    "scroll-snap",
+    "center"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "carousels-snap-cards",
+    "carousels-hero-slides",
+    "carousels-testimonial-fade",
+    "carousels-gallery-thumbs",
+    "carousels-story-cards",
+    "carousels-card-stack",
+    "carousels-paged-grid"
+  ],
+  "links": {
+    "self": "layouts/carousels-product-peek.json",
+    "prompt": "prompts/carousels-product-peek.md",
+    "promptShort": "prompts/carousels-product-peek.short.md"
+  }
+}

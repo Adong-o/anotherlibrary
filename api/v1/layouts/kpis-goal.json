@@ -1,0 +1,68 @@
+{
+  "id": "kpis-goal",
+  "name": "Goal progress card",
+  "family": "kpis",
+  "category": "Stat cards and KPIs",
+  "group": "components",
+  "blurb": "One focused goal: a target icon, the amount raised against the target, a progress bar and a three-column footer with days left, daily target and pace.",
+  "tags": [
+    "goal",
+    "progress",
+    "target"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "kpis-stat-row",
+    "kpis-sparkline",
+    "kpis-rings",
+    "kpis-icon-tiles",
+    "kpis-compare"
+  ],
+  "links": {
+    "self": "layouts/kpis-goal.json",
+    "prompt": "prompts/kpis-goal.md",
+    "promptShort": "prompts/kpis-goal.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "university-hero-curtain",
+  "name": "Curtain reveal with info bar",
+  "family": "university",
+  "category": "Universities and courses",
+  "group": "business",
+  "blurb": "A full photograph opens like a curtain behind a centered headline, with hours, address and phone in a bar along the bottom. Made for universities and courses.",
+  "tags": [
+    "hero",
+    "full-bleed",
+    "reveal",
+    "info-bar",
+    "motion",
+    "university"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "university-nav-bar",
+    "university-nav-center",
+    "university-hero-marquee",
+    "university-hero-stamp",
+    "university-hero-ticket",
+    "university-hero-collage",
+    "university-hero-status",
+    "university-hero-stripes",
+    "university-menu-ledger",
+    "university-menu-picker",
+    "university-menu-cards",
+    "university-menu-board"
+  ],
+  "links": {
+    "self": "layouts/university-hero-curtain.json",
+    "prompt": "prompts/university-hero-curtain.md",
+    "promptShort": "prompts/university-hero-curtain.short.md"
+  }
+}

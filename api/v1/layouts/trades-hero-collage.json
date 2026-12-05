@@ -1,0 +1,78 @@
+{
+  "id": "trades-hero-collage",
+  "name": "Tilted collage with stickers",
+  "family": "trades",
+  "category": "Plumbers, electricians and trades",
+  "group": "business",
+  "blurb": "Three tilted photographs pinned like a mood board, with a rating sticker and an open-now chip, beside a confident headline. Made for plumbers, electricians and trades.",
+  "tags": [
+    "hero",
+    "collage",
+    "stickers",
+    "tilt",
+    "motion",
+    "trades"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "trades-nav-bar",
+    "trades-nav-center",
+    "trades-hero-marquee",
+    "trades-hero-stamp",
+    "trades-hero-ticket",
+    "trades-hero-curtain",
+    "trades-hero-status",
+    "trades-hero-stripes",
+    "trades-menu-ledger",
+    "trades-menu-picker",
+    "trades-menu-cards",
+    "trades-menu-board"
+  ],
+  "links": {
+    "self": "layouts/trades-hero-collage.json",
+    "prompt": "prompts/trades-hero-collage.md",
+    "promptShort": "prompts/trades-hero-collage.short.md"
+  }
+}

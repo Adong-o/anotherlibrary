@@ -1,0 +1,71 @@
+{
+  "id": "forms-inline-edit",
+  "name": "Inline edit rows",
+  "family": "forms",
+  "category": "Forms and inputs",
+  "group": "components",
+  "blurb": "A details card where each row shows a label and its value; Edit opens that row into an input with a Save button and the link turns into Cancel. One row open at a time, no JavaScript.",
+  "tags": [
+    "inline-edit",
+    "details",
+    "profile",
+    "rows"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "forms-wizard-steps",
+    "forms-profile-settings",
+    "forms-checkout-details",
+    "forms-survey-scale",
+    "forms-feedback-faces",
+    "forms-booking-request",
+    "forms-onboarding-checklist"
+  ],
+  "links": {
+    "self": "layouts/forms-inline-edit.json",
+    "prompt": "prompts/forms-inline-edit.md",
+    "promptShort": "prompts/forms-inline-edit.short.md"
+  }
+}

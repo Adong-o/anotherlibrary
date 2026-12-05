@@ -1,0 +1,78 @@
+{
+  "id": "travel-footer-wordmark",
+  "name": "Footer with a giant wordmark",
+  "family": "travel",
+  "category": "Tours and travel agencies",
+  "group": "business",
+  "blurb": "Contact, hours and links in tidy columns above the shop's name set as a huge wordmark that rises into view and bleeds off the bottom edge. Made for tours and travel agencies.",
+  "tags": [
+    "footer",
+    "wordmark",
+    "columns",
+    "type",
+    "motion",
+    "travel"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "travel-nav-bar",
+    "travel-nav-center",
+    "travel-hero-marquee",
+    "travel-hero-stamp",
+    "travel-hero-ticket",
+    "travel-hero-curtain",
+    "travel-hero-collage",
+    "travel-hero-status",
+    "travel-hero-stripes",
+    "travel-menu-ledger",
+    "travel-menu-picker",
+    "travel-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/travel-footer-wordmark.json",
+    "prompt": "prompts/travel-footer-wordmark.md",
+    "promptShort": "prompts/travel-footer-wordmark.short.md"
+  }
+}

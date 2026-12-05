@@ -1,0 +1,93 @@
+/* Library page. Everything is prefixed lib- or lcard so it cannot collide with other pages. */
+.lib-head { padding-block: clamp(2rem, 5vw, 3.5rem) 1.5rem; display: grid; gap: .75rem; }
+.lib-head .lead { max-width: 46rem; }
+.lib-search { display: grid; gap: .75rem; max-width: 46rem; margin-top: .5rem; }
+.lib-search .searchbox { width: 100%; }
+.lib-pop { align-items: center; }
+.lib-body { display: grid; grid-template-columns: 17.5rem minmax(0, 1fr); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; padding-bottom: 4.5rem; }
+.lib-main { min-width: 0; display: grid; gap: 1rem; }
+
+.lib-rail { position: sticky; top: calc(var(--header-h) + 1rem); max-height: calc(100vh - var(--header-h) - 2rem); overflow: auto; display: grid; gap: 1.5rem; align-content: start; padding-right: .25rem; scrollbar-width: thin; }
+.lib-rail__head, .lib-rail__apply, .lib-scrim { display: none; }
+.lib-sec { display: grid; gap: .5rem; align-content: start; }
+.lib-sec__h { font: 600 .72rem/1 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 .25rem; }
+.lib-list { display: grid; gap: 1px; max-height: 17rem; overflow: auto; }
+.lib-opt { display: flex; align-items: center; gap: .6rem; min-height: 2.25rem; padding: .35rem .6rem; border: 0; border-radius: var(--r-sm); background: none; color: var(--ink-2); font: 500 .9rem/1.2 var(--font-body); text-align: left; cursor: pointer; transition: background .15s, color .15s; }
+.lib-opt:hover:not(:disabled) { background: var(--paper-3); color: var(--ink); }
+.lib-opt[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.lib-opt:disabled { opacity: .4; cursor: default; }
+.lib-opt:focus-visible { outline: 0; box-shadow: var(--ring); }
+.lib-opt__t { flex: 1; min-width: 0; }
+.lib-opt__n, .chip__n { font: 500 .72rem/1 var(--font-mono); opacity: .65; }
+.chip__n { margin-left: .4rem; }
+.lib-rail .chips { gap: .4rem; }
+.lib-rail .chip.is-on, .lib-active .chip.is-on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+.lib-bar { position: sticky; top: var(--header-h); z-index: 20; display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; padding: .75rem 0; background: color-mix(in oklab, var(--paper) 92%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.lib-count { margin: 0; font: 500 .9rem/1.2 var(--font-body); color: var(--ink-2); }
+.lib-filterbtn { display: none; }
+.lib-bar__tools { margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.lib-sel { display: inline-flex; align-items: center; gap: .4rem; font: 500 .8rem/1 var(--font-body); color: var(--ink-3); }
+.lib-sel .select { min-height: 2.25rem; padding-block: .3rem; font-size: .85rem; width: auto; max-width: 11rem; }
+.lib-active { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.lib-active[hidden] { display: none; }
+
+.lib-results { display: grid; gap: 2.5rem; min-width: 0; }
+.lib-group { display: grid; gap: 1rem; }
+.lib-group__head { display: flex; align-items: end; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.lib-group__head h2 { display: flex; align-items: center; gap: .5rem; margin: 0 0 .25rem; }
+.lib-group__head p { margin: 0; max-width: 40rem; }
+.lib-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1.25rem; align-items: start; }
+.lib-grid.is-compact { grid-template-columns: repeat(auto-fill, minmax(min(100%, 13.5rem), 1fr)); gap: .9rem; }
+.lib-more { display: grid; place-items: center; padding: 1.5rem 0; }
+.lib-fixes { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; margin-top: .75rem; }
+
+.lcard { position: relative; display: grid; border: 1px solid var(--line); border-radius: var(--r); background: var(--card); box-shadow: var(--sh-1); overflow: hidden; transition: box-shadow .2s, transform .2s, border-color .2s; }
+.lcard:hover, .lcard:focus-within { box-shadow: var(--sh-2); border-color: var(--line-2); }
+.lcard__link { display: grid; color: inherit; text-decoration: none; outline: 0; }
+.lcard__link:focus-visible { box-shadow: inset var(--ring); }
+.lcard__media { display: grid; place-items: center; background: var(--paper-2); padding: .75rem; border-bottom: 1px solid var(--line); }
+.lcard__media .thumb { width: min(100%, calc(21rem * var(--ratio, 1.7))); border-radius: var(--r-xs); overflow: hidden; box-shadow: var(--sh-1); }
+.lcard__body { display: grid; gap: .35rem; padding: .9rem 1rem .5rem; }
+.lcard__name { margin: 0; font: 650 1.02rem/1.25 var(--font-display); letter-spacing: -.01em; }
+.lcard__blurb { margin: 0; font: 400 .85rem/1.45 var(--font-body); color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.lcard__meta { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .25rem; }
+.lcard__actions { display: flex; gap: .4rem; padding: .25rem 1rem 1rem; opacity: 0; transition: opacity .15s; }
+.lcard:hover .lcard__actions, .lcard:focus-within .lcard__actions { opacity: 1; }
+.lib-grid.is-compact .lcard__blurb, .lib-grid.is-compact .lcard__meta { display: none; }
+mark { background: color-mix(in oklab, var(--accent) 22%, transparent); color: inherit; border-radius: 3px; padding: 0 .1em; }
+
+@media (hover: none) { .lcard__actions { opacity: 1; } }
+@media (max-width: 62rem) {
+  .lib-body { grid-template-columns: minmax(0, 1fr); }
+  .lib-filterbtn { display: inline-flex; }
+  .lib-bar__tools { margin-left: 0; width: 100%; }
+  .lib-rail { position: fixed; inset: auto 0 0 0; z-index: 70; max-height: 84vh; padding: 1rem var(--gutter) 0; background: var(--card); border-radius: var(--r-lg) var(--r-lg) 0 0; box-shadow: var(--sh-3); transform: translateY(105%); visibility: hidden; transition: transform .3s cubic-bezier(.2, .8, .2, 1), visibility 0s .3s; }
+  .lib.is-sheet .lib-rail { transform: none; visibility: visible; transition: transform .3s cubic-bezier(.2, .8, .2, 1); }
+  .lib-rail__head { display: flex; align-items: center; justify-content: space-between; }
+  .lib-rail__head h2 { margin: 0; }
+  .lib-rail__apply { display: block; position: sticky; bottom: 0; padding: .75rem 0 1rem; background: linear-gradient(transparent, var(--card) 35%); }
+  .lib-scrim { display: block; position: fixed; inset: 0; z-index: 65; background: rgb(22 18 14 / .4); opacity: 0; pointer-events: none; transition: opacity .25s; }
+  .lib.is-sheet .lib-scrim { opacity: 1; pointer-events: auto; }
+  .lib-bar { top: var(--header-h); }
+}
+@media (max-width: 40rem) { .lib-sel span { display: none; } .lib-sel .select { max-width: 9rem; } }
+@media (prefers-reduced-motion: reduce) { .lib-rail, .lcard, .lib-scrim { transition: none; } }
+
+/* Category rail: every category in collapsible groups */
+.lib-cats { display: grid; gap: .25rem; }
+.lib-cat { border-top: 1px solid var(--line); padding-top: .3rem; }
+.lib-cat > summary { display: flex; align-items: center; gap: .55rem; min-height: 2.5rem; padding: .35rem .6rem; border-radius: var(--r-sm); font: 650 .92rem/1.2 var(--font-body); color: var(--ink); cursor: pointer; list-style: none; }
+.lib-cat > summary::-webkit-details-marker { display: none; }
+.lib-cat > summary:hover { background: var(--paper-3); }
+.lib-cat > summary:focus-visible { outline: 0; box-shadow: var(--ring); }
+.lib-cat > summary::after { content: ''; width: .42rem; height: .42rem; margin-left: .2rem; border-right: 2px solid var(--ink-3); border-bottom: 2px solid var(--ink-3); transform: rotate(-45deg); transition: transform .2s; }
+.lib-cat[open] > summary::after { transform: rotate(45deg); }
+.lib-cat__t { flex: 1; min-width: 0; }
+.lib-cat > .lib-list { max-height: none; overflow: visible; padding-left: .4rem; margin-top: .15rem; }
+.lib-opt .al-icon { flex: none; opacity: .75; }
+.lib-opt.is-soon { color: var(--ink-3); }
+.lib-opt.is-soon .al-icon { opacity: .4; }
+.lib-soon { font: 500 .62rem/1 var(--font-mono); letter-spacing: .05em; text-transform: uppercase; padding: .22rem .42rem; border-radius: 999px; background: var(--paper-3); color: var(--ink-3); }
+.lib-opt[aria-pressed="true"] .lib-soon { background: rgb(255 255 255 / .2); color: inherit; }
+.lib-sec .input { min-height: 2.5rem; }

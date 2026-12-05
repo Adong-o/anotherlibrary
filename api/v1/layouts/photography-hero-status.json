@@ -1,0 +1,78 @@
+{
+  "id": "photography-hero-status",
+  "name": "Editorial with live status",
+  "family": "photography",
+  "category": "Photographers",
+  "group": "business",
+  "blurb": "A giant editorial headline with an open-now chip, then a letterboxed photo that drifts slowly under a row of numbers. Made for photographers.",
+  "tags": [
+    "hero",
+    "editorial",
+    "status",
+    "letterbox",
+    "motion",
+    "photography"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "photography-nav-bar",
+    "photography-nav-center",
+    "photography-hero-marquee",
+    "photography-hero-stamp",
+    "photography-hero-ticket",
+    "photography-hero-curtain",
+    "photography-hero-collage",
+    "photography-hero-stripes",
+    "photography-menu-ledger",
+    "photography-menu-picker",
+    "photography-menu-cards",
+    "photography-menu-board"
+  ],
+  "links": {
+    "self": "layouts/photography-hero-status.json",
+    "prompt": "prompts/photography-hero-status.md",
+    "promptShort": "prompts/photography-hero-status.short.md"
+  }
+}

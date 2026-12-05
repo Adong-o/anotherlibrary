@@ -1,0 +1,78 @@
+{
+  "id": "clinic-hero-stamp",
+  "name": "Split with a turning stamp",
+  "family": "clinic",
+  "category": "Clinics and doctors",
+  "group": "business",
+  "blurb": "Headline, checklist and actions beside a tall photo wearing a slowly turning round stamp of the shop's promises. Made for clinics and doctors.",
+  "tags": [
+    "hero",
+    "split",
+    "stamp",
+    "badge",
+    "motion",
+    "clinic"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "clinic-nav-bar",
+    "clinic-nav-center",
+    "clinic-hero-marquee",
+    "clinic-hero-ticket",
+    "clinic-hero-curtain",
+    "clinic-hero-collage",
+    "clinic-hero-status",
+    "clinic-hero-stripes",
+    "clinic-menu-ledger",
+    "clinic-menu-picker",
+    "clinic-menu-cards",
+    "clinic-menu-board"
+  ],
+  "links": {
+    "self": "layouts/clinic-hero-stamp.json",
+    "prompt": "prompts/clinic-hero-stamp.md",
+    "promptShort": "prompts/clinic-hero-stamp.short.md"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "stats-accent-band",
+  "name": "Accent band with three figures",
+  "family": "stats",
+  "category": "Stats",
+  "group": "marketing",
+  "blurb": "A full-width band in the accent color with three oversized figures divided by thin rules: the loudest single moment on a quiet page.",
+  "tags": [
+    "band",
+    "accent",
+    "bold"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "stats-row",
+    "stats-split-cards",
+    "stats-trend-cards"
+  ],
+  "links": {
+    "self": "layouts/stats-accent-band.json",
+    "prompt": "prompts/stats-accent-band.md",
+    "promptShort": "prompts/stats-accent-band.short.md"
+  }
+}

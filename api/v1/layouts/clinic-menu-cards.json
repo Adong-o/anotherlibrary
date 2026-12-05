@@ -1,0 +1,78 @@
+{
+  "id": "clinic-menu-cards",
+  "name": "Service cards with lift",
+  "family": "clinic",
+  "category": "Clinics and doctors",
+  "group": "business",
+  "blurb": "Three by two cards with an icon, a short description, price and length; the most booked one is marked, and each card lifts on hover. Made for clinics and doctors.",
+  "tags": [
+    "services",
+    "cards",
+    "grid",
+    "icons",
+    "motion",
+    "clinic"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "clinic-nav-bar",
+    "clinic-nav-center",
+    "clinic-hero-marquee",
+    "clinic-hero-stamp",
+    "clinic-hero-ticket",
+    "clinic-hero-curtain",
+    "clinic-hero-collage",
+    "clinic-hero-status",
+    "clinic-hero-stripes",
+    "clinic-menu-ledger",
+    "clinic-menu-picker",
+    "clinic-menu-board"
+  ],
+  "links": {
+    "self": "layouts/clinic-menu-cards.json",
+    "prompt": "prompts/clinic-menu-cards.md",
+    "promptShort": "prompts/clinic-menu-cards.short.md"
+  }
+}

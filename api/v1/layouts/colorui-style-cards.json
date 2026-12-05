@@ -1,0 +1,72 @@
+{
+  "id": "colorui-style-cards",
+  "name": "Component style cards",
+  "family": "colorui",
+  "category": "Color and style pickers",
+  "group": "components",
+  "blurb": "Pick the shape of the interface: Sharp, Soft or Pill. Each card previews a button, a field and a toggle drawn with that corner style, so the choice is clear before you commit.",
+  "tags": [
+    "style",
+    "radius",
+    "radio-cards",
+    "preview"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "colorui-swatch-grid",
+    "colorui-theme-cards",
+    "colorui-appearance",
+    "colorui-gradient-presets",
+    "colorui-font-cards",
+    "colorui-picker-panel",
+    "colorui-contrast",
+    "colorui-shades"
+  ],
+  "links": {
+    "self": "layouts/colorui-style-cards.json",
+    "prompt": "prompts/colorui-style-cards.md",
+    "promptShort": "prompts/colorui-style-cards.short.md"
+  }
+}

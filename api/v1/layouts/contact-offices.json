@@ -1,0 +1,69 @@
+{
+  "id": "contact-offices",
+  "name": "Offices with photos",
+  "family": "contact",
+  "category": "Contact",
+  "group": "marketing",
+  "blurb": "Three offices as photo cards with city, address, opening hours and a directions link. Real photographs of buildings and workspaces give the page a physical, trustworthy feel.",
+  "tags": [
+    "offices",
+    "locations",
+    "photo",
+    "hours"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "contact-split-form",
+    "contact-support-cards",
+    "contact-centered-form",
+    "contact-topic-picker",
+    "contact-big-email"
+  ],
+  "links": {
+    "self": "layouts/contact-offices.json",
+    "prompt": "prompts/contact-offices.md",
+    "promptShort": "prompts/contact-offices.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "florist-menu-cards",
+  "name": "Service cards with lift",
+  "family": "florist",
+  "category": "Florists and gift shops",
+  "group": "business",
+  "blurb": "Three by two cards with an icon, a short description, price and length; the most booked one is marked, and each card lifts on hover. Made for florists and gift shops.",
+  "tags": [
+    "services",
+    "cards",
+    "grid",
+    "icons",
+    "motion",
+    "florist"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "florist-nav-bar",
+    "florist-nav-center",
+    "florist-hero-marquee",
+    "florist-hero-stamp",
+    "florist-hero-ticket",
+    "florist-hero-curtain",
+    "florist-hero-collage",
+    "florist-hero-status",
+    "florist-hero-stripes",
+    "florist-menu-ledger",
+    "florist-menu-picker",
+    "florist-menu-board"
+  ],
+  "links": {
+    "self": "layouts/florist-menu-cards.json",
+    "prompt": "prompts/florist-menu-cards.md",
+    "promptShort": "prompts/florist-menu-cards.short.md"
+  }
+}

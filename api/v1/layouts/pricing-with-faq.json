@@ -1,0 +1,72 @@
+{
+  "id": "pricing-with-faq",
+  "name": "Two plans beside billing questions",
+  "family": "pricing",
+  "category": "Pricing",
+  "group": "marketing",
+  "blurb": "Two plan cards (Free and Pro) on the left under the headline and a billing FAQ built from native details on the right. Answers the usual objections where the decision happens.",
+  "tags": [
+    "two-plans",
+    "faq",
+    "details",
+    "split"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pricing-tiers-toggle",
+    "pricing-three-plain",
+    "pricing-single-plan",
+    "pricing-four-tiers",
+    "pricing-compare-table",
+    "pricing-usage-steps",
+    "pricing-rows",
+    "pricing-service-packages"
+  ],
+  "links": {
+    "self": "layouts/pricing-with-faq.json",
+    "prompt": "prompts/pricing-with-faq.md",
+    "promptShort": "prompts/pricing-with-faq.short.md"
+  }
+}

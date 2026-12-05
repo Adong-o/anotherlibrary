@@ -1,0 +1,78 @@
+{
+  "id": "venue-gallery-mosaic",
+  "name": "Mosaic with sliding captions",
+  "family": "venue",
+  "category": "Venues and coworking",
+  "group": "business",
+  "blurb": "Seven photographs in a tight mosaic of big and small tiles; hovering one zooms it and slides its caption up from the bottom. Made for venues and coworking.",
+  "tags": [
+    "gallery",
+    "mosaic",
+    "grid",
+    "captions",
+    "motion",
+    "venue"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "venue-nav-bar",
+    "venue-nav-center",
+    "venue-hero-marquee",
+    "venue-hero-stamp",
+    "venue-hero-ticket",
+    "venue-hero-curtain",
+    "venue-hero-collage",
+    "venue-hero-status",
+    "venue-hero-stripes",
+    "venue-menu-ledger",
+    "venue-menu-picker",
+    "venue-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/venue-gallery-mosaic.json",
+    "prompt": "prompts/venue-gallery-mosaic.md",
+    "promptShort": "prompts/venue-gallery-mosaic.short.md"
+  }
+}

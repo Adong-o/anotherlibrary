@@ -1,0 +1,68 @@
+{
+  "id": "kpis-rings",
+  "name": "Ring gauges",
+  "family": "kpis",
+  "category": "Stat cards and KPIs",
+  "group": "components",
+  "blurb": "Circular usage gauges drawn with a conic gradient, one value in the center and a status color that moves from accent to warning to danger as usage climbs.",
+  "tags": [
+    "gauge",
+    "ring",
+    "status"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "kpis-stat-row",
+    "kpis-sparkline",
+    "kpis-goal",
+    "kpis-icon-tiles",
+    "kpis-compare"
+  ],
+  "links": {
+    "self": "layouts/kpis-rings.json",
+    "prompt": "prompts/kpis-rings.md",
+    "promptShort": "prompts/kpis-rings.short.md"
+  }
+}

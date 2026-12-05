@@ -1,0 +1,71 @@
+{
+  "id": "testimonials-video",
+  "name": "Video story with quote",
+  "family": "testimonials",
+  "category": "Testimonials",
+  "group": "marketing",
+  "blurb": "A customer film poster with a round play button and a duration chip beside the pull quote, the person and a read-the-story link. Point the button at your player.",
+  "tags": [
+    "video",
+    "poster",
+    "case-study",
+    "photo"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "testimonials-big-quote",
+    "testimonials-three-cards",
+    "testimonials-masonry",
+    "testimonials-marquee",
+    "testimonials-carousel",
+    "testimonials-rating-list",
+    "testimonials-metric-strip"
+  ],
+  "links": {
+    "self": "layouts/testimonials-video.json",
+    "prompt": "prompts/testimonials-video.md",
+    "promptShort": "prompts/testimonials-video.short.md"
+  }
+}

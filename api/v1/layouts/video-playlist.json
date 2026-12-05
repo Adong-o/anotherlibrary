@@ -1,0 +1,67 @@
+{
+  "id": "video-playlist",
+  "name": "Player with playlist",
+  "family": "video",
+  "category": "Video sections",
+  "group": "marketing",
+  "blurb": "A large featured poster beside a list of four episodes, each with a thumbnail, title and running time, the current one marked. Below the poster on tablets and phones.",
+  "tags": [
+    "playlist",
+    "episodes",
+    "thumbnails",
+    "series"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "video-centered-player",
+    "video-split-copy",
+    "video-testimonial-trio"
+  ],
+  "links": {
+    "self": "layouts/video-playlist.json",
+    "prompt": "prompts/video-playlist.md",
+    "promptShort": "prompts/video-playlist.short.md"
+  }
+}

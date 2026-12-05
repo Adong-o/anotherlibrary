@@ -1,0 +1,78 @@
+{
+  "id": "restaurant-proof-stats",
+  "name": "Numbers on a patterned band",
+  "family": "restaurant",
+  "category": "Restaurants and cafes",
+  "group": "business",
+  "blurb": "Four big numbers on a solid accent band with the shop's own pattern faint behind them, each rising in turn under a growing rule. Made for restaurants and cafes.",
+  "tags": [
+    "stats",
+    "numbers",
+    "band",
+    "pattern",
+    "motion",
+    "restaurant"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "restaurant-nav-bar",
+    "restaurant-nav-center",
+    "restaurant-hero-marquee",
+    "restaurant-hero-stamp",
+    "restaurant-hero-ticket",
+    "restaurant-hero-curtain",
+    "restaurant-hero-collage",
+    "restaurant-hero-status",
+    "restaurant-hero-stripes",
+    "restaurant-menu-ledger",
+    "restaurant-menu-picker",
+    "restaurant-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/restaurant-proof-stats.json",
+    "prompt": "prompts/restaurant-proof-stats.md",
+    "promptShort": "prompts/restaurant-proof-stats.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "school-hero-curtain",
+  "name": "Curtain reveal with info bar",
+  "family": "school",
+  "category": "Schools and nurseries",
+  "group": "business",
+  "blurb": "A full photograph opens like a curtain behind a centered headline, with hours, address and phone in a bar along the bottom. Made for schools and nurseries.",
+  "tags": [
+    "hero",
+    "full-bleed",
+    "reveal",
+    "info-bar",
+    "motion",
+    "school"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "school-nav-bar",
+    "school-nav-center",
+    "school-hero-marquee",
+    "school-hero-stamp",
+    "school-hero-ticket",
+    "school-hero-collage",
+    "school-hero-status",
+    "school-hero-stripes",
+    "school-menu-ledger",
+    "school-menu-picker",
+    "school-menu-cards",
+    "school-menu-board"
+  ],
+  "links": {
+    "self": "layouts/school-hero-curtain.json",
+    "prompt": "prompts/school-hero-curtain.md",
+    "promptShort": "prompts/school-hero-curtain.short.md"
+  }
+}

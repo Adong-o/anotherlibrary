@@ -1,0 +1,78 @@
+{
+  "id": "festival-faq-two",
+  "name": "Questions with a contact card",
+  "family": "festival",
+  "category": "Festivals and ticketing",
+  "group": "business",
+  "blurb": "Four plain answers in an accordion beside a card with the phone number, email and the time we usually reply. Made for festivals and ticketing.",
+  "tags": [
+    "faq",
+    "accordion",
+    "contact",
+    "details",
+    "motion",
+    "festival"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "festival-nav-bar",
+    "festival-nav-center",
+    "festival-hero-marquee",
+    "festival-hero-stamp",
+    "festival-hero-ticket",
+    "festival-hero-curtain",
+    "festival-hero-collage",
+    "festival-hero-status",
+    "festival-hero-stripes",
+    "festival-menu-ledger",
+    "festival-menu-picker",
+    "festival-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/festival-faq-two.json",
+    "prompt": "prompts/festival-faq-two.md",
+    "promptShort": "prompts/festival-faq-two.short.md"
+  }
+}

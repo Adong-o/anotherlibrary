@@ -1,0 +1,78 @@
+{
+  "id": "club-gallery-strip",
+  "name": "Film strip you can swipe",
+  "family": "club",
+  "category": "Clubs and community groups",
+  "group": "business",
+  "blurb": "A numbered strip of tall photographs with captions that scrolls sideways and snaps; each frame lifts and brightens as you reach it. Made for clubs and community groups.",
+  "tags": [
+    "gallery",
+    "strip",
+    "scroll-snap",
+    "lookbook",
+    "motion",
+    "club"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "club-nav-bar",
+    "club-nav-center",
+    "club-hero-marquee",
+    "club-hero-stamp",
+    "club-hero-ticket",
+    "club-hero-curtain",
+    "club-hero-collage",
+    "club-hero-status",
+    "club-hero-stripes",
+    "club-menu-ledger",
+    "club-menu-picker",
+    "club-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/club-gallery-strip.json",
+    "prompt": "prompts/club-gallery-strip.md",
+    "promptShort": "prompts/club-gallery-strip.short.md"
+  }
+}

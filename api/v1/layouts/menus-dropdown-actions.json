@@ -1,0 +1,68 @@
+{
+  "id": "menus-dropdown-actions",
+  "name": "Actions dropdown",
+  "family": "menus",
+  "category": "Menus and dropdowns",
+  "group": "components",
+  "blurb": "A button that opens a floating action menu with icons, keyboard shortcut hints, a separator and a red destructive item at the bottom, built on a native details element.",
+  "tags": [
+    "dropdown",
+    "actions",
+    "shortcuts"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "menus-user-menu",
+    "menus-context-menu",
+    "menus-select",
+    "menus-view-options",
+    "menus-flyout"
+  ],
+  "links": {
+    "self": "layouts/menus-dropdown-actions.json",
+    "prompt": "prompts/menus-dropdown-actions.md",
+    "promptShort": "prompts/menus-dropdown-actions.short.md"
+  }
+}

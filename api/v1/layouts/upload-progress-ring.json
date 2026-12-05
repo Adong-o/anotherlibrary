@@ -1,0 +1,72 @@
+{
+  "id": "upload-progress-ring",
+  "name": "Single upload with progress ring",
+  "family": "upload",
+  "category": "File uploads",
+  "group": "components",
+  "blurb": "One large upload in progress: a circular progress ring with the percentage in the middle, the file name, bytes sent and speed, and Pause and Cancel buttons. The ring is a plain SVG circle drawn with a dash.",
+  "tags": [
+    "progress-ring",
+    "upload",
+    "pause",
+    "svg"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "upload-dropzone",
+    "upload-queue",
+    "upload-avatar",
+    "upload-image-grid",
+    "upload-attachments",
+    "upload-csv-import",
+    "upload-cover-banner",
+    "upload-document-slots"
+  ],
+  "links": {
+    "self": "layouts/upload-progress-ring.json",
+    "prompt": "prompts/upload-progress-ring.md",
+    "promptShort": "prompts/upload-progress-ring.short.md"
+  }
+}

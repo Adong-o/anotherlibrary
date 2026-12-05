@@ -1,0 +1,78 @@
+{
+  "id": "logistics-nav-bar",
+  "name": "Sticky bar with menu",
+  "family": "logistics",
+  "category": "Logistics and freight",
+  "group": "business",
+  "blurb": "A sticky bar with the brand mark, section links that underline on hover, the phone number and a booking button; a menu drawer on phones. Made for logistics and freight.",
+  "tags": [
+    "navigation",
+    "sticky",
+    "header",
+    "menu",
+    "motion",
+    "logistics"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "logistics-nav-center",
+    "logistics-hero-marquee",
+    "logistics-hero-stamp",
+    "logistics-hero-ticket",
+    "logistics-hero-curtain",
+    "logistics-hero-collage",
+    "logistics-hero-status",
+    "logistics-hero-stripes",
+    "logistics-menu-ledger",
+    "logistics-menu-picker",
+    "logistics-menu-cards",
+    "logistics-menu-board"
+  ],
+  "links": {
+    "self": "layouts/logistics-nav-bar.json",
+    "prompt": "prompts/logistics-nav-bar.md",
+    "promptShort": "prompts/logistics-nav-bar.short.md"
+  }
+}

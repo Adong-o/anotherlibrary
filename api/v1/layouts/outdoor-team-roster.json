@@ -1,0 +1,78 @@
+{
+  "id": "outdoor-team-roster",
+  "name": "Roster with next free times",
+  "family": "outdoor",
+  "category": "Outdoor and adventure",
+  "group": "business",
+  "blurb": "A row of portrait cards with each person's name, speciality and next free time, and a link to book with them by name. Made for outdoor and adventure.",
+  "tags": [
+    "team",
+    "roster",
+    "portraits",
+    "booking",
+    "motion",
+    "outdoor"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "outdoor-nav-bar",
+    "outdoor-nav-center",
+    "outdoor-hero-marquee",
+    "outdoor-hero-stamp",
+    "outdoor-hero-ticket",
+    "outdoor-hero-curtain",
+    "outdoor-hero-collage",
+    "outdoor-hero-status",
+    "outdoor-hero-stripes",
+    "outdoor-menu-ledger",
+    "outdoor-menu-picker",
+    "outdoor-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/outdoor-team-roster.json",
+    "prompt": "prompts/outdoor-team-roster.md",
+    "promptShort": "prompts/outdoor-team-roster.short.md"
+  }
+}

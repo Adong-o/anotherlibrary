@@ -1,0 +1,79 @@
+{
+  "id": "portfolio-footer-sign",
+  "name": "Sign-off footer",
+  "family": "portfolio",
+  "category": "Portfolio and personal",
+  "group": "business",
+  "blurb": "Your email address as the closing headline, set as large as the page allows, with an arrow that nudges and an underline that sweeps in on hover. Page links, a back-to-top button and a status line sit beneath.",
+  "tags": [
+    "footer",
+    "email",
+    "giant-type",
+    "sign-off",
+    "availability",
+    "back-to-top",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "portfolio-nav-pill",
+    "portfolio-nav-index",
+    "portfolio-hero-giant",
+    "portfolio-hero-roles",
+    "portfolio-hero-card",
+    "portfolio-hero-terminal",
+    "portfolio-work-index",
+    "portfolio-work-grid",
+    "portfolio-work-rail",
+    "portfolio-work-case",
+    "portfolio-about-sticky",
+    "portfolio-about-timeline"
+  ],
+  "links": {
+    "self": "layouts/portfolio-footer-sign.json",
+    "prompt": "prompts/portfolio-footer-sign.md",
+    "promptShort": "prompts/portfolio-footer-sign.short.md"
+  }
+}

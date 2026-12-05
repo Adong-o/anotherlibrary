@@ -1,0 +1,78 @@
+{
+  "id": "trades-gallery-reel",
+  "name": "Two reels in opposite directions",
+  "family": "trades",
+  "category": "Plumbers, electricians and trades",
+  "group": "business",
+  "blurb": "Two rows of photographs that drift past in opposite directions and slow to a stop under the pointer; a swipeable pair of rows when still. Made for plumbers, electricians and trades.",
+  "tags": [
+    "gallery",
+    "reel",
+    "marquee",
+    "photos",
+    "motion",
+    "trades"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "trades-nav-bar",
+    "trades-nav-center",
+    "trades-hero-marquee",
+    "trades-hero-stamp",
+    "trades-hero-ticket",
+    "trades-hero-curtain",
+    "trades-hero-collage",
+    "trades-hero-status",
+    "trades-hero-stripes",
+    "trades-menu-ledger",
+    "trades-menu-picker",
+    "trades-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/trades-gallery-reel.json",
+    "prompt": "prompts/trades-gallery-reel.md",
+    "promptShort": "prompts/trades-gallery-reel.short.md"
+  }
+}

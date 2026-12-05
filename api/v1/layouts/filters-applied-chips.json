@@ -1,0 +1,71 @@
+{
+  "id": "filters-applied-chips",
+  "name": "Removable filter chips",
+  "family": "filters",
+  "category": "Filters and search",
+  "group": "components",
+  "blurb": "The applied-filters strip under a results header: each chip removes itself when pressed, a live counter shows how many remain, Clear all empties the row and Restore brings everything back. All CSS and native inputs.",
+  "tags": [
+    "applied-filters",
+    "chips",
+    "clear-all",
+    "counter"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "filters-chip-bar",
+    "filters-facet-sidebar",
+    "filters-price-histogram",
+    "filters-sort-view-toolbar",
+    "filters-swatches-sizes",
+    "filters-search-sheet",
+    "filters-dropdown-bar"
+  ],
+  "links": {
+    "self": "layouts/filters-applied-chips.json",
+    "prompt": "prompts/filters-applied-chips.md",
+    "promptShort": "prompts/filters-applied-chips.short.md"
+  }
+}

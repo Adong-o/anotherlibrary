@@ -1,0 +1,78 @@
+{
+  "id": "sports-team-lineup",
+  "name": "Line-up of big names",
+  "family": "sports",
+  "category": "Sports clubs",
+  "group": "business",
+  "blurb": "The team set as huge names in a list; hovering a row slides it over, tints it and pops that person's portrait out beside the name. Made for sports clubs.",
+  "tags": [
+    "team",
+    "typographic",
+    "hover",
+    "portraits",
+    "motion",
+    "sports"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "sports-nav-bar",
+    "sports-nav-center",
+    "sports-hero-marquee",
+    "sports-hero-stamp",
+    "sports-hero-ticket",
+    "sports-hero-curtain",
+    "sports-hero-collage",
+    "sports-hero-status",
+    "sports-hero-stripes",
+    "sports-menu-ledger",
+    "sports-menu-picker",
+    "sports-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/sports-team-lineup.json",
+    "prompt": "prompts/sports-team-lineup.md",
+    "promptShort": "prompts/sports-team-lineup.short.md"
+  }
+}

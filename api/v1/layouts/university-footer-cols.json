@@ -1,0 +1,78 @@
+{
+  "id": "university-footer-cols",
+  "name": "Four column footer",
+  "family": "university",
+  "category": "Universities and courses",
+  "group": "business",
+  "blurb": "A calm four column footer: the brand and a promise, quick links, opening hours and contact details, with a slim legal row below. Made for universities and courses.",
+  "tags": [
+    "footer",
+    "columns",
+    "links",
+    "hours",
+    "compact",
+    "university"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "university-nav-bar",
+    "university-nav-center",
+    "university-hero-marquee",
+    "university-hero-stamp",
+    "university-hero-ticket",
+    "university-hero-curtain",
+    "university-hero-collage",
+    "university-hero-status",
+    "university-hero-stripes",
+    "university-menu-ledger",
+    "university-menu-picker",
+    "university-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/university-footer-cols.json",
+    "prompt": "prompts/university-footer-cols.md",
+    "promptShort": "prompts/university-footer-cols.short.md"
+  }
+}

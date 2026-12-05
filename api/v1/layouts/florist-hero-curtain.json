@@ -1,0 +1,78 @@
+{
+  "id": "florist-hero-curtain",
+  "name": "Curtain reveal with info bar",
+  "family": "florist",
+  "category": "Florists and gift shops",
+  "group": "business",
+  "blurb": "A full photograph opens like a curtain behind a centered headline, with hours, address and phone in a bar along the bottom. Made for florists and gift shops.",
+  "tags": [
+    "hero",
+    "full-bleed",
+    "reveal",
+    "info-bar",
+    "motion",
+    "florist"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "florist-nav-bar",
+    "florist-nav-center",
+    "florist-hero-marquee",
+    "florist-hero-stamp",
+    "florist-hero-ticket",
+    "florist-hero-collage",
+    "florist-hero-status",
+    "florist-hero-stripes",
+    "florist-menu-ledger",
+    "florist-menu-picker",
+    "florist-menu-cards",
+    "florist-menu-board"
+  ],
+  "links": {
+    "self": "layouts/florist-hero-curtain.json",
+    "prompt": "prompts/florist-hero-curtain.md",
+    "promptShort": "prompts/florist-hero-curtain.short.md"
+  }
+}

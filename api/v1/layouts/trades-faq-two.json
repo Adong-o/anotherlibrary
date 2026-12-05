@@ -1,0 +1,78 @@
+{
+  "id": "trades-faq-two",
+  "name": "Questions with a contact card",
+  "family": "trades",
+  "category": "Plumbers, electricians and trades",
+  "group": "business",
+  "blurb": "Four plain answers in an accordion beside a card with the phone number, email and the time we usually reply. Made for plumbers, electricians and trades.",
+  "tags": [
+    "faq",
+    "accordion",
+    "contact",
+    "details",
+    "motion",
+    "trades"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "trades-nav-bar",
+    "trades-nav-center",
+    "trades-hero-marquee",
+    "trades-hero-stamp",
+    "trades-hero-ticket",
+    "trades-hero-curtain",
+    "trades-hero-collage",
+    "trades-hero-status",
+    "trades-hero-stripes",
+    "trades-menu-ledger",
+    "trades-menu-picker",
+    "trades-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/trades-faq-two.json",
+    "prompt": "prompts/trades-faq-two.md",
+    "promptShort": "prompts/trades-faq-two.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "vet-proof-stats",
+  "name": "Numbers on a patterned band",
+  "family": "vet",
+  "category": "Vets and pet care",
+  "group": "business",
+  "blurb": "Four big numbers on a solid accent band with the shop's own pattern faint behind them, each rising in turn under a growing rule. Made for vets and pet care.",
+  "tags": [
+    "stats",
+    "numbers",
+    "band",
+    "pattern",
+    "motion",
+    "vet"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "vet-nav-bar",
+    "vet-nav-center",
+    "vet-hero-marquee",
+    "vet-hero-stamp",
+    "vet-hero-ticket",
+    "vet-hero-curtain",
+    "vet-hero-collage",
+    "vet-hero-status",
+    "vet-hero-stripes",
+    "vet-menu-ledger",
+    "vet-menu-picker",
+    "vet-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/vet-proof-stats.json",
+    "prompt": "prompts/vet-proof-stats.md",
+    "promptShort": "prompts/vet-proof-stats.short.md"
+  }
+}

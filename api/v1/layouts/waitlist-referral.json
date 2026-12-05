@@ -1,0 +1,66 @@
+{
+  "id": "waitlist-referral",
+  "name": "Referral progress card",
+  "family": "waitlist",
+  "category": "Waitlist and launch",
+  "group": "marketing",
+  "blurb": "The after-sign-up screen: your place in line, a progress bar to the next reward, a share link field and three reward tiers with the first one unlocked. Turns a waitlist into a loop.",
+  "tags": [
+    "referral",
+    "progress",
+    "rewards",
+    "share-link"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "waitlist-countdown",
+    "waitlist-early-access"
+  ],
+  "links": {
+    "self": "layouts/waitlist-referral.json",
+    "prompt": "prompts/waitlist-referral.md",
+    "promptShort": "prompts/waitlist-referral.short.md"
+  }
+}

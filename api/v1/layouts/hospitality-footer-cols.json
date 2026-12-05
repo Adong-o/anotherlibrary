@@ -1,0 +1,78 @@
+{
+  "id": "hospitality-footer-cols",
+  "name": "Four column footer",
+  "family": "hospitality",
+  "category": "Hotels, travel and events",
+  "group": "business",
+  "blurb": "A calm four column footer: the brand and a promise, quick links, opening hours and contact details, with a slim legal row below. Made for hotels, travel and events.",
+  "tags": [
+    "footer",
+    "columns",
+    "links",
+    "hours",
+    "compact",
+    "hospitality"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "hospitality-nav-bar",
+    "hospitality-nav-center",
+    "hospitality-hero-marquee",
+    "hospitality-hero-stamp",
+    "hospitality-hero-ticket",
+    "hospitality-hero-curtain",
+    "hospitality-hero-collage",
+    "hospitality-hero-status",
+    "hospitality-hero-stripes",
+    "hospitality-menu-ledger",
+    "hospitality-menu-picker",
+    "hospitality-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/hospitality-footer-cols.json",
+    "prompt": "prompts/hospitality-footer-cols.md",
+    "promptShort": "prompts/hospitality-footer-cols.short.md"
+  }
+}

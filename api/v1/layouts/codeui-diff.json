@@ -1,0 +1,72 @@
+{
+  "id": "codeui-diff",
+  "name": "Code diff view",
+  "family": "codeui",
+  "category": "Code blocks and terminals",
+  "group": "components",
+  "blurb": "A unified diff: a file header with the change count, a hunk line, and rows with old and new line numbers where added lines are tinted green and removed lines red. Each row also carries a plus or minus sign.",
+  "tags": [
+    "diff",
+    "git",
+    "review",
+    "changes"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "codeui-code-block",
+    "codeui-terminal",
+    "codeui-install-tabs",
+    "codeui-file-tabs",
+    "codeui-api-response",
+    "codeui-quick-commands",
+    "codeui-request-response",
+    "codeui-error-trace"
+  ],
+  "links": {
+    "self": "layouts/codeui-diff.json",
+    "prompt": "prompts/codeui-diff.md",
+    "promptShort": "prompts/codeui-diff.short.md"
+  }
+}

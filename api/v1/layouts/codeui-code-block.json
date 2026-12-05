@@ -1,0 +1,72 @@
+{
+  "id": "codeui-code-block",
+  "name": "Code block with line numbers",
+  "family": "codeui",
+  "category": "Code blocks and terminals",
+  "group": "components",
+  "blurb": "A code card with a file name and a Copy button in a header bar, line numbers drawn by CSS counters, and a readable colour scheme for keywords, strings, comments and numbers. Scrolls sideways, never wraps badly.",
+  "tags": [
+    "code",
+    "syntax",
+    "line-numbers",
+    "copy"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "codeui-terminal",
+    "codeui-install-tabs",
+    "codeui-diff",
+    "codeui-file-tabs",
+    "codeui-api-response",
+    "codeui-quick-commands",
+    "codeui-request-response",
+    "codeui-error-trace"
+  ],
+  "links": {
+    "self": "layouts/codeui-code-block.json",
+    "prompt": "prompts/codeui-code-block.md",
+    "promptShort": "prompts/codeui-code-block.short.md"
+  }
+}

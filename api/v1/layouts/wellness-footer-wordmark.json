@@ -1,0 +1,78 @@
+{
+  "id": "wellness-footer-wordmark",
+  "name": "Footer with a giant wordmark",
+  "family": "wellness",
+  "category": "Health, beauty and fitness",
+  "group": "business",
+  "blurb": "Contact, hours and links in tidy columns above the shop's name set as a huge wordmark that rises into view and bleeds off the bottom edge. Made for health, beauty and fitness.",
+  "tags": [
+    "footer",
+    "wordmark",
+    "columns",
+    "type",
+    "motion",
+    "wellness"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "wellness-nav-bar",
+    "wellness-nav-center",
+    "wellness-hero-marquee",
+    "wellness-hero-stamp",
+    "wellness-hero-ticket",
+    "wellness-hero-curtain",
+    "wellness-hero-collage",
+    "wellness-hero-status",
+    "wellness-hero-stripes",
+    "wellness-menu-ledger",
+    "wellness-menu-picker",
+    "wellness-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/wellness-footer-wordmark.json",
+    "prompt": "prompts/wellness-footer-wordmark.md",
+    "promptShort": "prompts/wellness-footer-wordmark.short.md"
+  }
+}

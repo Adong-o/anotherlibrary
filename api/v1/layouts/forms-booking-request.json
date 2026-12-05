@@ -1,0 +1,71 @@
+{
+  "id": "forms-booking-request",
+  "name": "Booking request form",
+  "family": "forms",
+  "category": "Forms and inputs",
+  "group": "components",
+  "blurb": "A booking form with a service select, native date picker, time select, party size and notes, followed by a price summary with a total and one Request booking button. Works for clinics, studios and trades.",
+  "tags": [
+    "booking",
+    "date",
+    "summary",
+    "service"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "forms-wizard-steps",
+    "forms-profile-settings",
+    "forms-checkout-details",
+    "forms-survey-scale",
+    "forms-inline-edit",
+    "forms-feedback-faces",
+    "forms-onboarding-checklist"
+  ],
+  "links": {
+    "self": "layouts/forms-booking-request.json",
+    "prompt": "prompts/forms-booking-request.md",
+    "promptShort": "prompts/forms-booking-request.short.md"
+  }
+}

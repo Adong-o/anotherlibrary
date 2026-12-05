@@ -1,0 +1,78 @@
+{
+  "id": "yoga-proof-wall",
+  "name": "Rating and a wall of quotes",
+  "family": "yoga",
+  "category": "Yoga and retreats",
+  "group": "business",
+  "blurb": "A large rating with stars and the review count above three quote cards at staggered heights that bob gently. Made for yoga and retreats.",
+  "tags": [
+    "reviews",
+    "rating",
+    "quotes",
+    "cards",
+    "motion",
+    "yoga"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "yoga-nav-bar",
+    "yoga-nav-center",
+    "yoga-hero-marquee",
+    "yoga-hero-stamp",
+    "yoga-hero-ticket",
+    "yoga-hero-curtain",
+    "yoga-hero-collage",
+    "yoga-hero-status",
+    "yoga-hero-stripes",
+    "yoga-menu-ledger",
+    "yoga-menu-picker",
+    "yoga-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/yoga-proof-wall.json",
+    "prompt": "prompts/yoga-proof-wall.md",
+    "promptShort": "prompts/yoga-proof-wall.short.md"
+  }
+}

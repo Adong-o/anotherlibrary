@@ -1,0 +1,71 @@
+{
+  "id": "tree-outline-nav",
+  "name": "Table of contents outline",
+  "family": "tree",
+  "category": "Trees and file lists",
+  "group": "components",
+  "blurb": "An on this page outline: top level headings with indented sub headings, a guide line down the side and the current section marked with an accent bar. Sticky friendly and readable at any width.",
+  "tags": [
+    "toc",
+    "outline",
+    "docs",
+    "navigation"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tree-file-explorer",
+    "tree-category-picker",
+    "tree-folder-picker",
+    "tree-org-chart",
+    "tree-nested-checklist",
+    "tree-miller-columns",
+    "tree-page-tree"
+  ],
+  "links": {
+    "self": "layouts/tree-outline-nav.json",
+    "prompt": "prompts/tree-outline-nav.md",
+    "promptShort": "prompts/tree-outline-nav.short.md"
+  }
+}

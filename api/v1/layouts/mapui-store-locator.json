@@ -1,0 +1,71 @@
+{
+  "id": "mapui-store-locator",
+  "name": "Store locator with list",
+  "family": "mapui",
+  "category": "Map panels",
+  "group": "components",
+  "blurb": "A store finder: a search field with a locate button and four stores as selectable rows on one side, a map with a pin for each on the other. Choosing a row, or a pin, highlights both. The map sits on top on phones.",
+  "tags": [
+    "store-locator",
+    "list",
+    "pins",
+    "search"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "mapui-place-card",
+    "mapui-directions",
+    "mapui-delivery-tracker",
+    "mapui-search-overlay",
+    "mapui-listing-map",
+    "mapui-location-card",
+    "mapui-coverage"
+  ],
+  "links": {
+    "self": "layouts/mapui-store-locator.json",
+    "prompt": "prompts/mapui-store-locator.md",
+    "promptShort": "prompts/mapui-store-locator.short.md"
+  }
+}

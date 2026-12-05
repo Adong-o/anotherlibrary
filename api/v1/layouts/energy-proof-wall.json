@@ -1,0 +1,78 @@
+{
+  "id": "energy-proof-wall",
+  "name": "Rating and a wall of quotes",
+  "family": "energy",
+  "category": "Energy and solar",
+  "group": "business",
+  "blurb": "A large rating with stars and the review count above three quote cards at staggered heights that bob gently. Made for energy and solar.",
+  "tags": [
+    "reviews",
+    "rating",
+    "quotes",
+    "cards",
+    "motion",
+    "energy"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "energy-nav-bar",
+    "energy-nav-center",
+    "energy-hero-marquee",
+    "energy-hero-stamp",
+    "energy-hero-ticket",
+    "energy-hero-curtain",
+    "energy-hero-collage",
+    "energy-hero-status",
+    "energy-hero-stripes",
+    "energy-menu-ledger",
+    "energy-menu-picker",
+    "energy-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/energy-proof-wall.json",
+    "prompt": "prompts/energy-proof-wall.md",
+    "promptShort": "prompts/energy-proof-wall.short.md"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "gallery-hover-captions",
+  "name": "Grid with sliding captions",
+  "family": "gallery",
+  "category": "Galleries",
+  "group": "marketing",
+  "blurb": "A tidy three-by-two grid of equal photographs. A title and category slide up over each picture on hover or keyboard focus, and stay visible on touch screens.",
+  "tags": [
+    "grid",
+    "captions",
+    "hover",
+    "links"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "gallery-masonry",
+    "gallery-thumb-picker",
+    "gallery-mosaic",
+    "gallery-filmstrip"
+  ],
+  "links": {
+    "self": "layouts/gallery-hover-captions.json",
+    "prompt": "prompts/gallery-hover-captions.md",
+    "promptShort": "prompts/gallery-hover-captions.short.md"
+  }
+}

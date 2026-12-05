@@ -1,0 +1,78 @@
+{
+  "id": "bar-gallery-reel",
+  "name": "Two reels in opposite directions",
+  "family": "bar",
+  "category": "Bars and breweries",
+  "group": "business",
+  "blurb": "Two rows of photographs that drift past in opposite directions and slow to a stop under the pointer; a swipeable pair of rows when still. Made for bars and breweries.",
+  "tags": [
+    "gallery",
+    "reel",
+    "marquee",
+    "photos",
+    "motion",
+    "bar"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bar-nav-bar",
+    "bar-nav-center",
+    "bar-hero-marquee",
+    "bar-hero-stamp",
+    "bar-hero-ticket",
+    "bar-hero-curtain",
+    "bar-hero-collage",
+    "bar-hero-status",
+    "bar-hero-stripes",
+    "bar-menu-ledger",
+    "bar-menu-picker",
+    "bar-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/bar-gallery-reel.json",
+    "prompt": "prompts/bar-gallery-reel.md",
+    "promptShort": "prompts/bar-gallery-reel.short.md"
+  }
+}

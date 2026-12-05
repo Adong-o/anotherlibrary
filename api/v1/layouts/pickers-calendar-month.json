@@ -1,0 +1,72 @@
+{
+  "id": "pickers-calendar-month",
+  "name": "Month calendar",
+  "family": "pickers",
+  "category": "Date and time pickers",
+  "group": "components",
+  "blurb": "A single-date calendar table for one month: Monday-first weekday headers, days from the neighbouring months dimmed, today ringed, the chosen day filled and a Confirm button. Days are radio inputs.",
+  "tags": [
+    "calendar",
+    "date",
+    "table",
+    "radio"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pickers-stay-range",
+    "pickers-time-slots",
+    "pickers-month-year",
+    "pickers-week-strip",
+    "pickers-emoji-grid",
+    "pickers-people-multiselect",
+    "pickers-timezone-list",
+    "pickers-date-fields"
+  ],
+  "links": {
+    "self": "layouts/pickers-calendar-month.json",
+    "prompt": "prompts/pickers-calendar-month.md",
+    "promptShort": "prompts/pickers-calendar-month.short.md"
+  }
+}

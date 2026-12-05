@@ -1,0 +1,78 @@
+{
+  "id": "wedding-gallery-mosaic",
+  "name": "Mosaic with sliding captions",
+  "family": "wedding",
+  "category": "Weddings and events",
+  "group": "business",
+  "blurb": "Seven photographs in a tight mosaic of big and small tiles; hovering one zooms it and slides its caption up from the bottom. Made for weddings and events.",
+  "tags": [
+    "gallery",
+    "mosaic",
+    "grid",
+    "captions",
+    "motion",
+    "wedding"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "wedding-nav-bar",
+    "wedding-nav-center",
+    "wedding-hero-marquee",
+    "wedding-hero-stamp",
+    "wedding-hero-ticket",
+    "wedding-hero-curtain",
+    "wedding-hero-collage",
+    "wedding-hero-status",
+    "wedding-hero-stripes",
+    "wedding-menu-ledger",
+    "wedding-menu-picker",
+    "wedding-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/wedding-gallery-mosaic.json",
+    "prompt": "prompts/wedding-gallery-mosaic.md",
+    "promptShort": "prompts/wedding-gallery-mosaic.short.md"
+  }
+}

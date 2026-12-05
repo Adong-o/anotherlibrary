@@ -1,0 +1,78 @@
+{
+  "id": "bookshop-nav-center",
+  "name": "Centered brand, split links",
+  "family": "bookshop",
+  "category": "Bookshops and libraries",
+  "group": "business",
+  "blurb": "The brand sits in the middle with three links on each side and a booking button on the far right; one tidy menu on a phone. Made for bookshops and libraries.",
+  "tags": [
+    "navigation",
+    "centered",
+    "header",
+    "split",
+    "motion",
+    "bookshop"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bookshop-nav-bar",
+    "bookshop-hero-marquee",
+    "bookshop-hero-stamp",
+    "bookshop-hero-ticket",
+    "bookshop-hero-curtain",
+    "bookshop-hero-collage",
+    "bookshop-hero-status",
+    "bookshop-hero-stripes",
+    "bookshop-menu-ledger",
+    "bookshop-menu-picker",
+    "bookshop-menu-cards",
+    "bookshop-menu-board"
+  ],
+  "links": {
+    "self": "layouts/bookshop-nav-center.json",
+    "prompt": "prompts/bookshop-nav-center.md",
+    "promptShort": "prompts/bookshop-nav-center.short.md"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "empty-404-photo",
+  "name": "404 beside a photograph",
+  "family": "empty",
+  "category": "Empty and error states",
+  "group": "components",
+  "blurb": "A split 404: a short, friendly message with two buttons on one side and a full-height landscape photograph on the other. Stacks with the photo below the copy on phones.",
+  "tags": [
+    "404",
+    "photo",
+    "split",
+    "editorial"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "empty-404-numerals",
+    "empty-404-search",
+    "empty-maintenance",
+    "empty-500",
+    "empty-403",
+    "empty-offline",
+    "empty-blank-slate",
+    "empty-no-results",
+    "empty-inbox-zero",
+    "empty-link-expired"
+  ],
+  "links": {
+    "self": "layouts/empty-404-photo.json",
+    "prompt": "prompts/empty-404-photo.md",
+    "promptShort": "prompts/empty-404-photo.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "gym-visit-hours",
+  "name": "Find us: map and hours",
+  "family": "gym",
+  "category": "Gyms and studios",
+  "group": "business",
+  "blurb": "An illustrated street map with a pulsing pin on one side and the address, opening hours and ways to get in touch on the other. Made for gyms and studios.",
+  "tags": [
+    "visit",
+    "map",
+    "hours",
+    "contact",
+    "motion",
+    "gym"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "gym-nav-bar",
+    "gym-nav-center",
+    "gym-hero-marquee",
+    "gym-hero-stamp",
+    "gym-hero-ticket",
+    "gym-hero-curtain",
+    "gym-hero-collage",
+    "gym-hero-status",
+    "gym-hero-stripes",
+    "gym-menu-ledger",
+    "gym-menu-picker",
+    "gym-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/gym-visit-hours.json",
+    "prompt": "prompts/gym-visit-hours.md",
+    "promptShort": "prompts/gym-visit-hours.short.md"
+  }
+}

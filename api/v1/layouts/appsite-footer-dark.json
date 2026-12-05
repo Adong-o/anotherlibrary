@@ -1,0 +1,69 @@
+{
+  "id": "appsite-footer-dark",
+  "name": "Dark footer with a big promise and store buttons",
+  "family": "appsite-footer",
+  "category": "App site footers",
+  "group": "appsite",
+  "blurb": "An inverted footer with one very large line, an app icon that rocks gently inside a turning ring, both store buttons, and a thin row with the name, the section links and the copyright.",
+  "tags": [
+    "footer",
+    "dark",
+    "app",
+    "download",
+    "big-type",
+    "store",
+    "icon",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "appsite-footer-store"
+  ],
+  "links": {
+    "self": "layouts/appsite-footer-dark.json",
+    "prompt": "prompts/appsite-footer-dark.md",
+    "promptShort": "prompts/appsite-footer-dark.short.md"
+  }
+}

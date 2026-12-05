@@ -1,0 +1,67 @@
+{
+  "id": "steppers-checkout",
+  "name": "Checkout breadcrumb",
+  "family": "steppers",
+  "category": "Steppers and wizards",
+  "group": "components",
+  "blurb": "A checkout progress bar of four labeled stages with chevrons between them; on phones it collapses into a Step 2 of 4 label with a thin progress line.",
+  "tags": [
+    "checkout",
+    "breadcrumb",
+    "compact"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "steppers-horizontal",
+    "steppers-vertical",
+    "steppers-wizard",
+    "steppers-dots"
+  ],
+  "links": {
+    "self": "layouts/steppers-checkout.json",
+    "prompt": "prompts/steppers-checkout.md",
+    "promptShort": "prompts/steppers-checkout.short.md"
+  }
+}

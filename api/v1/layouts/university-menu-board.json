@@ -1,0 +1,78 @@
+{
+  "id": "university-menu-board",
+  "name": "Chalkboard menu",
+  "family": "university",
+  "category": "Universities and courses",
+  "group": "business",
+  "blurb": "An inverted board in two columns, with double rules, small caps names and prices flush right, written onto the board line by line. Made for universities and courses.",
+  "tags": [
+    "menu",
+    "board",
+    "inverted",
+    "prices",
+    "motion",
+    "university"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "university-nav-bar",
+    "university-nav-center",
+    "university-hero-marquee",
+    "university-hero-stamp",
+    "university-hero-ticket",
+    "university-hero-curtain",
+    "university-hero-collage",
+    "university-hero-status",
+    "university-hero-stripes",
+    "university-menu-ledger",
+    "university-menu-picker",
+    "university-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/university-menu-board.json",
+    "prompt": "prompts/university-menu-board.md",
+    "promptShort": "prompts/university-menu-board.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "wellness-nav-bar",
+  "name": "Sticky bar with menu",
+  "family": "wellness",
+  "category": "Health, beauty and fitness",
+  "group": "business",
+  "blurb": "A sticky bar with the brand mark, section links that underline on hover, the phone number and a booking button; a menu drawer on phones. Made for health, beauty and fitness.",
+  "tags": [
+    "navigation",
+    "sticky",
+    "header",
+    "menu",
+    "motion",
+    "wellness"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "wellness-nav-center",
+    "wellness-hero-marquee",
+    "wellness-hero-stamp",
+    "wellness-hero-ticket",
+    "wellness-hero-curtain",
+    "wellness-hero-collage",
+    "wellness-hero-status",
+    "wellness-hero-stripes",
+    "wellness-menu-ledger",
+    "wellness-menu-picker",
+    "wellness-menu-cards",
+    "wellness-menu-board"
+  ],
+  "links": {
+    "self": "layouts/wellness-nav-bar.json",
+    "prompt": "prompts/wellness-nav-bar.md",
+    "promptShort": "prompts/wellness-nav-bar.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "tutoring-hero-stamp",
+  "name": "Split with a turning stamp",
+  "family": "tutoring",
+  "category": "Tutoring and academies",
+  "group": "business",
+  "blurb": "Headline, checklist and actions beside a tall photo wearing a slowly turning round stamp of the shop's promises. Made for tutoring and academies.",
+  "tags": [
+    "hero",
+    "split",
+    "stamp",
+    "badge",
+    "motion",
+    "tutoring"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tutoring-nav-bar",
+    "tutoring-nav-center",
+    "tutoring-hero-marquee",
+    "tutoring-hero-ticket",
+    "tutoring-hero-curtain",
+    "tutoring-hero-collage",
+    "tutoring-hero-status",
+    "tutoring-hero-stripes",
+    "tutoring-menu-ledger",
+    "tutoring-menu-picker",
+    "tutoring-menu-cards",
+    "tutoring-menu-board"
+  ],
+  "links": {
+    "self": "layouts/tutoring-hero-stamp.json",
+    "prompt": "prompts/tutoring-hero-stamp.md",
+    "promptShort": "prompts/tutoring-hero-stamp.short.md"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "cta-centered-band",
+  "name": "Centered band",
+  "family": "cta",
+  "category": "Call to action",
+  "group": "marketing",
+  "blurb": "A calm centered closing band on a softly tinted surface: one headline, one supporting line and two actions between hairline borders.",
+  "tags": [
+    "centered",
+    "band",
+    "two-actions"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cta-split-card",
+    "cta-inline-email",
+    "cta-big-type",
+    "cta-with-mock",
+    "cta-photo-full",
+    "cta-social-proof",
+    "cta-two-paths"
+  ],
+  "links": {
+    "self": "layouts/cta-centered-band.json",
+    "prompt": "prompts/cta-centered-band.md",
+    "promptShort": "prompts/cta-centered-band.short.md"
+  }
+}

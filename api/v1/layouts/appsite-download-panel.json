@@ -1,0 +1,70 @@
+{
+  "id": "appsite-download-panel",
+  "name": "Bold download panel with a scan code and a peeking phone",
+  "family": "appsite-download",
+  "category": "Download sections",
+  "group": "appsite",
+  "blurb": "A large panel in the accent colour with a big headline, two store buttons and a small print line, a white card with a code to scan (on wide screens) and a phone rising from the bottom edge. Soft circles drift behind it.",
+  "tags": [
+    "download",
+    "cta",
+    "app",
+    "store",
+    "qr",
+    "panel",
+    "phone",
+    "accent",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "appsite-download-band"
+  ],
+  "links": {
+    "self": "layouts/appsite-download-panel.json",
+    "prompt": "prompts/appsite-download-panel.md",
+    "promptShort": "prompts/appsite-download-panel.short.md"
+  }
+}

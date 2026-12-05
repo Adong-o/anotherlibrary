@@ -1,0 +1,78 @@
+{
+  "id": "architecture-hero-stripes",
+  "name": "Centered with sliding stripes",
+  "family": "architecture",
+  "category": "Architecture and interiors",
+  "group": "business",
+  "blurb": "A centered headline over a round photograph, framed by bands of the shop's own pattern that slide slowly sideways. Made for architecture and interiors.",
+  "tags": [
+    "hero",
+    "centered",
+    "pattern",
+    "round-photo",
+    "motion",
+    "architecture"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "architecture-nav-bar",
+    "architecture-nav-center",
+    "architecture-hero-marquee",
+    "architecture-hero-stamp",
+    "architecture-hero-ticket",
+    "architecture-hero-curtain",
+    "architecture-hero-collage",
+    "architecture-hero-status",
+    "architecture-menu-ledger",
+    "architecture-menu-picker",
+    "architecture-menu-cards",
+    "architecture-menu-board"
+  ],
+  "links": {
+    "self": "layouts/architecture-hero-stripes.json",
+    "prompt": "prompts/architecture-hero-stripes.md",
+    "promptShort": "prompts/architecture-hero-stripes.short.md"
+  }
+}

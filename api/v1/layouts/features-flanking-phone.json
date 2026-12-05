@@ -1,0 +1,73 @@
+{
+  "id": "features-flanking-phone",
+  "name": "Phone between two columns",
+  "family": "features",
+  "category": "Features",
+  "group": "marketing",
+  "blurb": "A phone view in the middle with three features either side: right-aligned on the left, left-aligned on the right. The phone moves above and the columns pair up on smaller screens.",
+  "tags": [
+    "symmetric",
+    "phone",
+    "mobile-app",
+    "three-column"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "features-grid",
+    "features-alternating",
+    "features-bento",
+    "features-sticky-list",
+    "features-tabs-showcase",
+    "features-numbered",
+    "features-photo-cards",
+    "features-checklist-card",
+    "features-divider-list"
+  ],
+  "links": {
+    "self": "layouts/features-flanking-phone.json",
+    "prompt": "prompts/features-flanking-phone.md",
+    "promptShort": "prompts/features-flanking-phone.short.md"
+  }
+}

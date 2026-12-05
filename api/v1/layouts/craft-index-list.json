@@ -1,0 +1,78 @@
+{
+  "id": "craft-index-list",
+  "name": "Numbered index",
+  "family": "craft",
+  "category": "Makers, pottery and craft",
+  "group": "business",
+  "blurb": "Large numbered rows with a one line description and an arrow; the row under the pointer slides, tints and reveals its action. Made for makers, pottery and craft.",
+  "tags": [
+    "services",
+    "index",
+    "numbered",
+    "rows",
+    "motion",
+    "craft"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "craft-nav-bar",
+    "craft-nav-center",
+    "craft-hero-marquee",
+    "craft-hero-stamp",
+    "craft-hero-ticket",
+    "craft-hero-curtain",
+    "craft-hero-collage",
+    "craft-hero-status",
+    "craft-hero-stripes",
+    "craft-menu-ledger",
+    "craft-menu-picker",
+    "craft-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/craft-index-list.json",
+    "prompt": "prompts/craft-index-list.md",
+    "promptShort": "prompts/craft-index-list.short.md"
+  }
+}

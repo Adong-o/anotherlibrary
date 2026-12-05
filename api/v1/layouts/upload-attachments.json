@@ -1,0 +1,72 @@
+{
+  "id": "upload-attachments",
+  "name": "Inline attachments",
+  "family": "upload",
+  "category": "File uploads",
+  "group": "components",
+  "blurb": "A compact message form with an Attach files button and removable file chips beneath the text area. Each chip shows an icon, a name and a size, and a tick on its cross removes it. Chips wrap on narrow screens.",
+  "tags": [
+    "attachments",
+    "chips",
+    "form",
+    "remove"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "upload-dropzone",
+    "upload-queue",
+    "upload-avatar",
+    "upload-image-grid",
+    "upload-progress-ring",
+    "upload-csv-import",
+    "upload-cover-banner",
+    "upload-document-slots"
+  ],
+  "links": {
+    "self": "layouts/upload-attachments.json",
+    "prompt": "prompts/upload-attachments.md",
+    "promptShort": "prompts/upload-attachments.short.md"
+  }
+}

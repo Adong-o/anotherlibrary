@@ -1,0 +1,78 @@
+{
+  "id": "music-menu-cards",
+  "name": "Service cards with lift",
+  "family": "music",
+  "category": "Bands and musicians",
+  "group": "business",
+  "blurb": "Three by two cards with an icon, a short description, price and length; the most booked one is marked, and each card lifts on hover. Made for bands and musicians.",
+  "tags": [
+    "services",
+    "cards",
+    "grid",
+    "icons",
+    "motion",
+    "music"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "music-nav-bar",
+    "music-nav-center",
+    "music-hero-marquee",
+    "music-hero-stamp",
+    "music-hero-ticket",
+    "music-hero-curtain",
+    "music-hero-collage",
+    "music-hero-status",
+    "music-hero-stripes",
+    "music-menu-ledger",
+    "music-menu-picker",
+    "music-menu-board"
+  ],
+  "links": {
+    "self": "layouts/music-menu-cards.json",
+    "prompt": "prompts/music-menu-cards.md",
+    "promptShort": "prompts/music-menu-cards.short.md"
+  }
+}

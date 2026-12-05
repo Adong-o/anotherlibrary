@@ -1,0 +1,69 @@
+{
+  "id": "lists-media",
+  "name": "Media list with thumbnails",
+  "family": "lists",
+  "category": "Lists and rows",
+  "group": "components",
+  "blurb": "A video or article list: a real photo thumbnail with a duration chip, a two-line clamped title and a quiet meta line, stacking tidily at any width.",
+  "tags": [
+    "media",
+    "thumbnails",
+    "photos"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "lists-settings",
+    "lists-contacts",
+    "lists-checklist",
+    "lists-files",
+    "lists-notifications",
+    "lists-ranked"
+  ],
+  "links": {
+    "self": "layouts/lists-media.json",
+    "prompt": "prompts/lists-media.md",
+    "promptShort": "prompts/lists-media.short.md"
+  }
+}

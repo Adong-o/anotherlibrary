@@ -1,0 +1,78 @@
+{
+  "id": "logistics-hero-ticket",
+  "name": "Booking ticket",
+  "family": "logistics",
+  "category": "Logistics and freight",
+  "group": "business",
+  "blurb": "The hero is a ticket: a photo and headline on one side, next free times and a price on the stub, split by a perforation. Made for logistics and freight.",
+  "tags": [
+    "hero",
+    "ticket",
+    "booking",
+    "slots",
+    "motion",
+    "logistics"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "logistics-nav-bar",
+    "logistics-nav-center",
+    "logistics-hero-marquee",
+    "logistics-hero-stamp",
+    "logistics-hero-curtain",
+    "logistics-hero-collage",
+    "logistics-hero-status",
+    "logistics-hero-stripes",
+    "logistics-menu-ledger",
+    "logistics-menu-picker",
+    "logistics-menu-cards",
+    "logistics-menu-board"
+  ],
+  "links": {
+    "self": "layouts/logistics-hero-ticket.json",
+    "prompt": "prompts/logistics-hero-ticket.md",
+    "promptShort": "prompts/logistics-hero-ticket.short.md"
+  }
+}

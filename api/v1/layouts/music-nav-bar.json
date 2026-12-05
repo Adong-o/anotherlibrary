@@ -1,0 +1,78 @@
+{
+  "id": "music-nav-bar",
+  "name": "Sticky bar with menu",
+  "family": "music",
+  "category": "Bands and musicians",
+  "group": "business",
+  "blurb": "A sticky bar with the brand mark, section links that underline on hover, the phone number and a booking button; a menu drawer on phones. Made for bands and musicians.",
+  "tags": [
+    "navigation",
+    "sticky",
+    "header",
+    "menu",
+    "motion",
+    "music"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "music-nav-center",
+    "music-hero-marquee",
+    "music-hero-stamp",
+    "music-hero-ticket",
+    "music-hero-curtain",
+    "music-hero-collage",
+    "music-hero-status",
+    "music-hero-stripes",
+    "music-menu-ledger",
+    "music-menu-picker",
+    "music-menu-cards",
+    "music-menu-board"
+  ],
+  "links": {
+    "self": "layouts/music-nav-bar.json",
+    "prompt": "prompts/music-nav-bar.md",
+    "promptShort": "prompts/music-nav-bar.short.md"
+  }
+}

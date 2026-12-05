@@ -1,0 +1,78 @@
+{
+  "id": "vet-hero-stamp",
+  "name": "Split with a turning stamp",
+  "family": "vet",
+  "category": "Vets and pet care",
+  "group": "business",
+  "blurb": "Headline, checklist and actions beside a tall photo wearing a slowly turning round stamp of the shop's promises. Made for vets and pet care.",
+  "tags": [
+    "hero",
+    "split",
+    "stamp",
+    "badge",
+    "motion",
+    "vet"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "vet-nav-bar",
+    "vet-nav-center",
+    "vet-hero-marquee",
+    "vet-hero-ticket",
+    "vet-hero-curtain",
+    "vet-hero-collage",
+    "vet-hero-status",
+    "vet-hero-stripes",
+    "vet-menu-ledger",
+    "vet-menu-picker",
+    "vet-menu-cards",
+    "vet-menu-board"
+  ],
+  "links": {
+    "self": "layouts/vet-hero-stamp.json",
+    "prompt": "prompts/vet-hero-stamp.md",
+    "promptShort": "prompts/vet-hero-stamp.short.md"
+  }
+}

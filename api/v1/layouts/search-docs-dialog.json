@@ -1,0 +1,72 @@
+{
+  "id": "search-docs-dialog",
+  "name": "Docs search dialog",
+  "family": "search",
+  "category": "Search boxes",
+  "group": "components",
+  "blurb": "A documentation search: a header button with a slash-key hint opens a native popover dialog showing results grouped by section, each hit with a hash icon and its page path. Esc closes it.",
+  "tags": [
+    "search",
+    "dialog",
+    "docs",
+    "popover"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "search-bar-pill",
+    "search-autocomplete",
+    "search-scoped-tabs",
+    "search-results-page",
+    "search-expandable",
+    "search-recent-trending",
+    "search-product-instant",
+    "search-multi-field"
+  ],
+  "links": {
+    "self": "layouts/search-docs-dialog.json",
+    "prompt": "prompts/search-docs-dialog.md",
+    "promptShort": "prompts/search-docs-dialog.short.md"
+  }
+}

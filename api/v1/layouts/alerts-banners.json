@@ -1,0 +1,68 @@
+{
+  "id": "alerts-banners",
+  "name": "Full-width banners",
+  "family": "alerts",
+  "category": "Alerts and callouts",
+  "group": "components",
+  "blurb": "Edge-to-edge page banners with an action and a working dismiss button that hides the bar with a hidden checkbox, no JavaScript.",
+  "tags": [
+    "banner",
+    "dismissible",
+    "actions"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "alerts-inline",
+    "alerts-callouts",
+    "alerts-error-summary",
+    "alerts-compact",
+    "alerts-announcement"
+  ],
+  "links": {
+    "self": "layouts/alerts-banners.json",
+    "prompt": "prompts/alerts-banners.md",
+    "promptShort": "prompts/alerts-banners.short.md"
+  }
+}

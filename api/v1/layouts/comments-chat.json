@@ -1,0 +1,67 @@
+{
+  "id": "comments-chat",
+  "name": "Chat conversation",
+  "family": "comments",
+  "category": "Comments and threads",
+  "group": "components",
+  "blurb": "A messaging window with a header showing an online dot, incoming and outgoing bubbles with timestamps, an animated typing indicator and a message field.",
+  "tags": [
+    "chat",
+    "bubbles",
+    "messaging"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "comments-thread",
+    "comments-composer",
+    "comments-reviews",
+    "comments-activity"
+  ],
+  "links": {
+    "self": "layouts/comments-chat.json",
+    "prompt": "prompts/comments-chat.md",
+    "promptShort": "prompts/comments-chat.short.md"
+  }
+}

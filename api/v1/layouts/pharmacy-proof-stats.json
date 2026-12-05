@@ -1,0 +1,78 @@
+{
+  "id": "pharmacy-proof-stats",
+  "name": "Numbers on a patterned band",
+  "family": "pharmacy",
+  "category": "Pharmacies",
+  "group": "business",
+  "blurb": "Four big numbers on a solid accent band with the shop's own pattern faint behind them, each rising in turn under a growing rule. Made for pharmacies.",
+  "tags": [
+    "stats",
+    "numbers",
+    "band",
+    "pattern",
+    "motion",
+    "pharmacy"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pharmacy-nav-bar",
+    "pharmacy-nav-center",
+    "pharmacy-hero-marquee",
+    "pharmacy-hero-stamp",
+    "pharmacy-hero-ticket",
+    "pharmacy-hero-curtain",
+    "pharmacy-hero-collage",
+    "pharmacy-hero-status",
+    "pharmacy-hero-stripes",
+    "pharmacy-menu-ledger",
+    "pharmacy-menu-picker",
+    "pharmacy-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/pharmacy-proof-stats.json",
+    "prompt": "prompts/pharmacy-proof-stats.md",
+    "promptShort": "prompts/pharmacy-proof-stats.short.md"
+  }
+}

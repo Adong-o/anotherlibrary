@@ -1,0 +1,67 @@
+{
+  "id": "shop-footer-columns",
+  "name": "Shop footer with help columns and payments",
+  "family": "shop-footer",
+  "category": "Shop footers",
+  "group": "commerce",
+  "blurb": "The brand and a promise on the left, three columns of links to the shop, to help with shipping and returns and to the reviews and sign up, then the ways to pay, a secure checkout note and a link back to the top.",
+  "tags": [
+    "footer",
+    "links",
+    "help",
+    "payments",
+    "columns",
+    "sitemap"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "shop-footer-wordmark"
+  ],
+  "links": {
+    "self": "layouts/shop-footer-columns.json",
+    "prompt": "prompts/shop-footer-columns.md",
+    "promptShort": "prompts/shop-footer-columns.short.md"
+  }
+}

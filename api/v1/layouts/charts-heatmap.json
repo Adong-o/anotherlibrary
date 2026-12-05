@@ -1,0 +1,76 @@
+{
+  "id": "charts-heatmap",
+  "name": "Activity heatmap",
+  "family": "charts",
+  "category": "Charts and graphs",
+  "group": "components",
+  "blurb": "Eighteen weeks of daily activity as a grid of small squares in five steps of one accent hue, month labels above, Monday, Wednesday and Friday on the side, a Less to More scale and a count on every square.",
+  "tags": [
+    "heatmap",
+    "calendar",
+    "activity",
+    "sequential"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "charts-columns",
+    "charts-grouped",
+    "charts-line-area",
+    "charts-multi-line",
+    "charts-stacked-area",
+    "charts-bars-ranked",
+    "charts-bars-stacked",
+    "charts-donut",
+    "charts-scatter",
+    "charts-gauge",
+    "charts-usage-meters",
+    "charts-bullet-goals"
+  ],
+  "links": {
+    "self": "layouts/charts-heatmap.json",
+    "prompt": "prompts/charts-heatmap.md",
+    "promptShort": "prompts/charts-heatmap.short.md"
+  }
+}

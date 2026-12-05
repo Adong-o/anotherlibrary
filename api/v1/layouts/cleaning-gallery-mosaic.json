@@ -1,0 +1,78 @@
+{
+  "id": "cleaning-gallery-mosaic",
+  "name": "Mosaic with sliding captions",
+  "family": "cleaning",
+  "category": "Cleaning and home services",
+  "group": "business",
+  "blurb": "Seven photographs in a tight mosaic of big and small tiles; hovering one zooms it and slides its caption up from the bottom. Made for cleaning and home services.",
+  "tags": [
+    "gallery",
+    "mosaic",
+    "grid",
+    "captions",
+    "motion",
+    "cleaning"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cleaning-nav-bar",
+    "cleaning-nav-center",
+    "cleaning-hero-marquee",
+    "cleaning-hero-stamp",
+    "cleaning-hero-ticket",
+    "cleaning-hero-curtain",
+    "cleaning-hero-collage",
+    "cleaning-hero-status",
+    "cleaning-hero-stripes",
+    "cleaning-menu-ledger",
+    "cleaning-menu-picker",
+    "cleaning-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/cleaning-gallery-mosaic.json",
+    "prompt": "prompts/cleaning-gallery-mosaic.md",
+    "promptShort": "prompts/cleaning-gallery-mosaic.short.md"
+  }
+}

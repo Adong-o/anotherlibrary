@@ -1,0 +1,67 @@
+{
+  "id": "ratings-stars-input",
+  "name": "Star rating input",
+  "family": "ratings",
+  "category": "Ratings and feedback",
+  "group": "components",
+  "blurb": "A five star rating built from radio inputs: hovering lights the stars up to the pointer, the chosen value stays filled and a line below names the score.",
+  "tags": [
+    "stars",
+    "radio",
+    "input"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "ratings-summary",
+    "ratings-nps",
+    "ratings-faces",
+    "ratings-helpful"
+  ],
+  "links": {
+    "self": "layouts/ratings-stars-input.json",
+    "prompt": "prompts/ratings-stars-input.md",
+    "promptShort": "prompts/ratings-stars-input.short.md"
+  }
+}

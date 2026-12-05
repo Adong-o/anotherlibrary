@@ -1,0 +1,78 @@
+{
+  "id": "club-team-spotlight",
+  "name": "Spotlight and the rest",
+  "family": "club",
+  "category": "Clubs and community groups",
+  "group": "business",
+  "blurb": "One person gets the stage with a large portrait, a quote and their specialities; the others sit beside as a compact list. Made for clubs and community groups.",
+  "tags": [
+    "team",
+    "featured",
+    "portrait",
+    "quote",
+    "motion",
+    "club"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "club-nav-bar",
+    "club-nav-center",
+    "club-hero-marquee",
+    "club-hero-stamp",
+    "club-hero-ticket",
+    "club-hero-curtain",
+    "club-hero-collage",
+    "club-hero-status",
+    "club-hero-stripes",
+    "club-menu-ledger",
+    "club-menu-picker",
+    "club-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/club-team-spotlight.json",
+    "prompt": "prompts/club-team-spotlight.md",
+    "promptShort": "prompts/club-team-spotlight.short.md"
+  }
+}

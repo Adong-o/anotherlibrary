@@ -1,0 +1,69 @@
+{
+  "id": "shop-nav-boutique",
+  "name": "Boutique header with announcement bar",
+  "family": "shop-nav",
+  "category": "Shop headers",
+  "group": "commerce",
+  "blurb": "A dark announcement bar over a centred brand, with the shop links on the left and search, account and a bag with an item count on the right. On a phone the links fold into a menu and the brand stays in the middle.",
+  "tags": [
+    "header",
+    "announcement",
+    "centered-brand",
+    "bag",
+    "search",
+    "mobile-menu",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "shop-nav-search",
+    "shop-nav-mega"
+  ],
+  "links": {
+    "self": "layouts/shop-nav-boutique.json",
+    "prompt": "prompts/shop-nav-boutique.md",
+    "promptShort": "prompts/shop-nav-boutique.short.md"
+  }
+}

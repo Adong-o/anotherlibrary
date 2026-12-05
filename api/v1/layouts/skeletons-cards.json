@@ -1,0 +1,68 @@
+{
+  "id": "skeletons-cards",
+  "name": "Card grid loading",
+  "family": "skeletons",
+  "category": "Loading states",
+  "group": "components",
+  "blurb": "Three placeholder cards with an image block, three text lines and a small author row, reflowing from three columns to one while content loads.",
+  "tags": [
+    "cards",
+    "grid",
+    "loading"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "skeletons-list",
+    "skeletons-table",
+    "skeletons-profile",
+    "skeletons-article",
+    "skeletons-dashboard"
+  ],
+  "links": {
+    "self": "layouts/skeletons-cards.json",
+    "prompt": "prompts/skeletons-cards.md",
+    "promptShort": "prompts/skeletons-cards.short.md"
+  }
+}

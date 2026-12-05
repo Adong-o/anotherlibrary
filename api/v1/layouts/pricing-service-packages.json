@@ -1,0 +1,72 @@
+{
+  "id": "pricing-service-packages",
+  "name": "Service packages with deposit",
+  "family": "pricing",
+  "category": "Pricing",
+  "group": "marketing",
+  "blurb": "Three project packages for a service business: a photo, a starting price, a timeline, what is included and a button, with a deposit and payment note underneath.",
+  "tags": [
+    "packages",
+    "photo",
+    "service",
+    "deposit"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pricing-tiers-toggle",
+    "pricing-three-plain",
+    "pricing-single-plan",
+    "pricing-four-tiers",
+    "pricing-compare-table",
+    "pricing-usage-steps",
+    "pricing-rows",
+    "pricing-with-faq"
+  ],
+  "links": {
+    "self": "layouts/pricing-service-packages.json",
+    "prompt": "prompts/pricing-service-packages.md",
+    "promptShort": "prompts/pricing-service-packages.short.md"
+  }
+}

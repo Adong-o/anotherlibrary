@@ -1,0 +1,78 @@
+{
+  "id": "restaurant-visit-hours",
+  "name": "Find us: map and hours",
+  "family": "restaurant",
+  "category": "Restaurants and cafes",
+  "group": "business",
+  "blurb": "An illustrated street map with a pulsing pin on one side and the address, opening hours and ways to get in touch on the other. Made for restaurants and cafes.",
+  "tags": [
+    "visit",
+    "map",
+    "hours",
+    "contact",
+    "motion",
+    "restaurant"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "restaurant-nav-bar",
+    "restaurant-nav-center",
+    "restaurant-hero-marquee",
+    "restaurant-hero-stamp",
+    "restaurant-hero-ticket",
+    "restaurant-hero-curtain",
+    "restaurant-hero-collage",
+    "restaurant-hero-status",
+    "restaurant-hero-stripes",
+    "restaurant-menu-ledger",
+    "restaurant-menu-picker",
+    "restaurant-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/restaurant-visit-hours.json",
+    "prompt": "prompts/restaurant-visit-hours.md",
+    "promptShort": "prompts/restaurant-visit-hours.short.md"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "shop-footer-wordmark",
+  "name": "Dark footer with sign up and giant wordmark",
+  "family": "shop-footer",
+  "category": "Shop footers",
+  "group": "commerce",
+  "blurb": "An inverted footer: a short sign up pitch with an email field, three link columns, ways to pay, and the shop name set so large it spans the whole width and is cropped by the bottom edge.",
+  "tags": [
+    "footer",
+    "dark",
+    "newsletter",
+    "wordmark",
+    "big-type",
+    "payments",
+    "links"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "shop-footer-columns"
+  ],
+  "links": {
+    "self": "layouts/shop-footer-wordmark.json",
+    "prompt": "prompts/shop-footer-wordmark.md",
+    "promptShort": "prompts/shop-footer-wordmark.short.md"
+  }
+}

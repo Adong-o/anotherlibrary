@@ -1,0 +1,67 @@
+{
+  "id": "video-split-copy",
+  "name": "Copy beside the film",
+  "family": "video",
+  "category": "Video sections",
+  "group": "marketing",
+  "blurb": "Text on one side with a kicker, headline, three checks and a watch-the-full-demo link, a poster with a play button and running time on the other. The film comes first on phones.",
+  "tags": [
+    "split",
+    "poster",
+    "checklist",
+    "demo"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "video-centered-player",
+    "video-playlist",
+    "video-testimonial-trio"
+  ],
+  "links": {
+    "self": "layouts/video-split-copy.json",
+    "prompt": "prompts/video-split-copy.md",
+    "promptShort": "prompts/video-split-copy.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "bakery-footer-cols",
+  "name": "Four column footer",
+  "family": "bakery",
+  "category": "Bakeries and patisseries",
+  "group": "business",
+  "blurb": "A calm four column footer: the brand and a promise, quick links, opening hours and contact details, with a slim legal row below. Made for bakeries and patisseries.",
+  "tags": [
+    "footer",
+    "columns",
+    "links",
+    "hours",
+    "compact",
+    "bakery"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bakery-nav-bar",
+    "bakery-nav-center",
+    "bakery-hero-marquee",
+    "bakery-hero-stamp",
+    "bakery-hero-ticket",
+    "bakery-hero-curtain",
+    "bakery-hero-collage",
+    "bakery-hero-status",
+    "bakery-hero-stripes",
+    "bakery-menu-ledger",
+    "bakery-menu-picker",
+    "bakery-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/bakery-footer-cols.json",
+    "prompt": "prompts/bakery-footer-cols.md",
+    "promptShort": "prompts/bakery-footer-cols.short.md"
+  }
+}

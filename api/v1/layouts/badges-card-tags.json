@@ -1,0 +1,67 @@
+{
+  "id": "badges-card-tags",
+  "name": "Badges on photo cards",
+  "family": "badges",
+  "category": "Badges, tags and chips",
+  "group": "components",
+  "blurb": "Product photo cards that carry a New pill, a round discount sticker and a low-stock label in three different corners over real photographs.",
+  "tags": [
+    "photo",
+    "cards",
+    "overlay"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "badges-status",
+    "badges-tag-input",
+    "badges-counters",
+    "badges-issue-labels"
+  ],
+  "links": {
+    "self": "layouts/badges-card-tags.json",
+    "prompt": "prompts/badges-card-tags.md",
+    "promptShort": "prompts/badges-card-tags.short.md"
+  }
+}

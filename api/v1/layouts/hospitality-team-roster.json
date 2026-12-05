@@ -1,0 +1,78 @@
+{
+  "id": "hospitality-team-roster",
+  "name": "Roster with next free times",
+  "family": "hospitality",
+  "category": "Hotels, travel and events",
+  "group": "business",
+  "blurb": "A row of portrait cards with each person's name, speciality and next free time, and a link to book with them by name. Made for hotels, travel and events.",
+  "tags": [
+    "team",
+    "roster",
+    "portraits",
+    "booking",
+    "motion",
+    "hospitality"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "hospitality-nav-bar",
+    "hospitality-nav-center",
+    "hospitality-hero-marquee",
+    "hospitality-hero-stamp",
+    "hospitality-hero-ticket",
+    "hospitality-hero-curtain",
+    "hospitality-hero-collage",
+    "hospitality-hero-status",
+    "hospitality-hero-stripes",
+    "hospitality-menu-ledger",
+    "hospitality-menu-picker",
+    "hospitality-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/hospitality-team-roster.json",
+    "prompt": "prompts/hospitality-team-roster.md",
+    "promptShort": "prompts/hospitality-team-roster.short.md"
+  }
+}

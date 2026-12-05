@@ -1,0 +1,72 @@
+{
+  "id": "toolbars-text-format",
+  "name": "Rich text toolbar",
+  "family": "toolbars",
+  "category": "Toolbars and editors",
+  "group": "components",
+  "blurb": "A rich text toolbar above an editable document: a text style menu, bold, italic, underline and strike toggles, list toggles, link and image buttons and undo and redo. It scrolls sideways on a narrow screen.",
+  "tags": [
+    "editor",
+    "formatting",
+    "toolbar",
+    "toggle"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "toolbars-selection-bubble",
+    "toolbars-bulk-actions",
+    "toolbars-app-header",
+    "toolbars-markdown-editor",
+    "toolbars-slash-menu",
+    "toolbars-image-rail",
+    "toolbars-floating-dock",
+    "toolbars-composer"
+  ],
+  "links": {
+    "self": "layouts/toolbars-text-format.json",
+    "prompt": "prompts/toolbars-text-format.md",
+    "promptShort": "prompts/toolbars-text-format.short.md"
+  }
+}

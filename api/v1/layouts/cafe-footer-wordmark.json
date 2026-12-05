@@ -1,0 +1,78 @@
+{
+  "id": "cafe-footer-wordmark",
+  "name": "Footer with a giant wordmark",
+  "family": "cafe",
+  "category": "Cafes and bakeries",
+  "group": "business",
+  "blurb": "Contact, hours and links in tidy columns above the shop's name set as a huge wordmark that rises into view and bleeds off the bottom edge. Made for cafes and bakeries.",
+  "tags": [
+    "footer",
+    "wordmark",
+    "columns",
+    "type",
+    "motion",
+    "cafe"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cafe-nav-bar",
+    "cafe-nav-center",
+    "cafe-hero-marquee",
+    "cafe-hero-stamp",
+    "cafe-hero-ticket",
+    "cafe-hero-curtain",
+    "cafe-hero-collage",
+    "cafe-hero-status",
+    "cafe-hero-stripes",
+    "cafe-menu-ledger",
+    "cafe-menu-picker",
+    "cafe-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/cafe-footer-wordmark.json",
+    "prompt": "prompts/cafe-footer-wordmark.md",
+    "promptShort": "prompts/cafe-footer-wordmark.short.md"
+  }
+}

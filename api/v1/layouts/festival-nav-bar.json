@@ -1,0 +1,78 @@
+{
+  "id": "festival-nav-bar",
+  "name": "Sticky bar with menu",
+  "family": "festival",
+  "category": "Festivals and ticketing",
+  "group": "business",
+  "blurb": "A sticky bar with the brand mark, section links that underline on hover, the phone number and a booking button; a menu drawer on phones. Made for festivals and ticketing.",
+  "tags": [
+    "navigation",
+    "sticky",
+    "header",
+    "menu",
+    "motion",
+    "festival"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "festival-nav-center",
+    "festival-hero-marquee",
+    "festival-hero-stamp",
+    "festival-hero-ticket",
+    "festival-hero-curtain",
+    "festival-hero-collage",
+    "festival-hero-status",
+    "festival-hero-stripes",
+    "festival-menu-ledger",
+    "festival-menu-picker",
+    "festival-menu-cards",
+    "festival-menu-board"
+  ],
+  "links": {
+    "self": "layouts/festival-nav-bar.json",
+    "prompt": "prompts/festival-nav-bar.md",
+    "promptShort": "prompts/festival-nav-bar.short.md"
+  }
+}

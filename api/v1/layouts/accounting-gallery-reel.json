@@ -1,0 +1,78 @@
+{
+  "id": "accounting-gallery-reel",
+  "name": "Two reels in opposite directions",
+  "family": "accounting",
+  "category": "Accounting and advisors",
+  "group": "business",
+  "blurb": "Two rows of photographs that drift past in opposite directions and slow to a stop under the pointer; a swipeable pair of rows when still. Made for accounting and advisors.",
+  "tags": [
+    "gallery",
+    "reel",
+    "marquee",
+    "photos",
+    "motion",
+    "accounting"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "accounting-nav-bar",
+    "accounting-nav-center",
+    "accounting-hero-marquee",
+    "accounting-hero-stamp",
+    "accounting-hero-ticket",
+    "accounting-hero-curtain",
+    "accounting-hero-collage",
+    "accounting-hero-status",
+    "accounting-hero-stripes",
+    "accounting-menu-ledger",
+    "accounting-menu-picker",
+    "accounting-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/accounting-gallery-reel.json",
+    "prompt": "prompts/accounting-gallery-reel.md",
+    "promptShort": "prompts/accounting-gallery-reel.short.md"
+  }
+}

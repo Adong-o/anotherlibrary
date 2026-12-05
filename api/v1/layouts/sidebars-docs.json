@@ -1,0 +1,72 @@
+{
+  "id": "sidebars-docs",
+  "name": "Documentation navigation",
+  "family": "sidebars",
+  "category": "Sidebars",
+  "group": "components",
+  "blurb": "A docs sidebar: a version picker, three titled sections and a thin guide line down the left of each link list. The current page gets an accent bar and bolder text. Reads well on a narrow screen.",
+  "tags": [
+    "docs",
+    "navigation",
+    "sections",
+    "version"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "sidebars-nav-basic",
+    "sidebars-collapsible",
+    "sidebars-icon-rail",
+    "sidebars-workspace",
+    "sidebars-settings",
+    "sidebars-mail-folders",
+    "sidebars-two-level",
+    "sidebars-details"
+  ],
+  "links": {
+    "self": "layouts/sidebars-docs.json",
+    "prompt": "prompts/sidebars-docs.md",
+    "promptShort": "prompts/sidebars-docs.short.md"
+  }
+}

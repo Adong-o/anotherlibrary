@@ -1,0 +1,78 @@
+{
+  "id": "jewelry-team-spotlight",
+  "name": "Spotlight and the rest",
+  "family": "jewelry",
+  "category": "Jewelers",
+  "group": "business",
+  "blurb": "One person gets the stage with a large portrait, a quote and their specialities; the others sit beside as a compact list. Made for jewelers.",
+  "tags": [
+    "team",
+    "featured",
+    "portrait",
+    "quote",
+    "motion",
+    "jewelry"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "jewelry-nav-bar",
+    "jewelry-nav-center",
+    "jewelry-hero-marquee",
+    "jewelry-hero-stamp",
+    "jewelry-hero-ticket",
+    "jewelry-hero-curtain",
+    "jewelry-hero-collage",
+    "jewelry-hero-status",
+    "jewelry-hero-stripes",
+    "jewelry-menu-ledger",
+    "jewelry-menu-picker",
+    "jewelry-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/jewelry-team-spotlight.json",
+    "prompt": "prompts/jewelry-team-spotlight.md",
+    "promptShort": "prompts/jewelry-team-spotlight.short.md"
+  }
+}

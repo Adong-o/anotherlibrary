@@ -1,0 +1,78 @@
+{
+  "id": "insurance-menu-flash",
+  "name": "Flash sheet of tilted tiles",
+  "family": "insurance",
+  "category": "Insurance",
+  "group": "business",
+  "blurb": "A sheet of tiles pinned at slight angles, each with a numbered photo, a name and a price tag, that straighten and lift on hover. Made for insurance.",
+  "tags": [
+    "catalogue",
+    "tiles",
+    "photos",
+    "tilt",
+    "motion",
+    "insurance"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "insurance-nav-bar",
+    "insurance-nav-center",
+    "insurance-hero-marquee",
+    "insurance-hero-stamp",
+    "insurance-hero-ticket",
+    "insurance-hero-curtain",
+    "insurance-hero-collage",
+    "insurance-hero-status",
+    "insurance-hero-stripes",
+    "insurance-menu-ledger",
+    "insurance-menu-picker",
+    "insurance-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/insurance-menu-flash.json",
+    "prompt": "prompts/insurance-menu-flash.md",
+    "promptShort": "prompts/insurance-menu-flash.short.md"
+  }
+}

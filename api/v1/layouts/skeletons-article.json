@@ -1,0 +1,68 @@
+{
+  "id": "skeletons-article",
+  "name": "Article loading",
+  "family": "skeletons",
+  "category": "Loading states",
+  "group": "components",
+  "blurb": "A reading page placeholder with a two-line headline, an author and date row, a wide hero image block and several paragraphs of different lengths.",
+  "tags": [
+    "article",
+    "text",
+    "hero"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "skeletons-cards",
+    "skeletons-list",
+    "skeletons-table",
+    "skeletons-profile",
+    "skeletons-dashboard"
+  ],
+  "links": {
+    "self": "layouts/skeletons-article.json",
+    "prompt": "prompts/skeletons-article.md",
+    "promptShort": "prompts/skeletons-article.short.md"
+  }
+}

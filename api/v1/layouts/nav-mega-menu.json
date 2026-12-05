@@ -1,0 +1,71 @@
+{
+  "id": "nav-mega-menu",
+  "name": "Mega menu",
+  "family": "nav",
+  "category": "Navigation",
+  "group": "marketing",
+  "blurb": "Brand, links and actions with a Product dropdown that opens a full-width panel: six icon links with one-line descriptions and a highlighted what-is-new card. A plain menu on phones.",
+  "tags": [
+    "mega-menu",
+    "dropdown",
+    "icons",
+    "featured-card"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "nav-simple",
+    "nav-centered-toggle",
+    "nav-app-search",
+    "nav-announce-centered",
+    "nav-floating-pill",
+    "nav-two-tier",
+    "nav-fullscreen-menu"
+  ],
+  "links": {
+    "self": "layouts/nav-mega-menu.json",
+    "prompt": "prompts/nav-mega-menu.md",
+    "promptShort": "prompts/nav-mega-menu.short.md"
+  }
+}

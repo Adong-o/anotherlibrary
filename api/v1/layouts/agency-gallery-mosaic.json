@@ -1,0 +1,78 @@
+{
+  "id": "agency-gallery-mosaic",
+  "name": "Mosaic with sliding captions",
+  "family": "agency",
+  "category": "Creative agencies",
+  "group": "business",
+  "blurb": "Seven photographs in a tight mosaic of big and small tiles; hovering one zooms it and slides its caption up from the bottom. Made for creative agencies.",
+  "tags": [
+    "gallery",
+    "mosaic",
+    "grid",
+    "captions",
+    "motion",
+    "agency"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "agency-nav-bar",
+    "agency-nav-center",
+    "agency-hero-marquee",
+    "agency-hero-stamp",
+    "agency-hero-ticket",
+    "agency-hero-curtain",
+    "agency-hero-collage",
+    "agency-hero-status",
+    "agency-hero-stripes",
+    "agency-menu-ledger",
+    "agency-menu-picker",
+    "agency-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/agency-gallery-mosaic.json",
+    "prompt": "prompts/agency-gallery-mosaic.md",
+    "promptShort": "prompts/agency-gallery-mosaic.short.md"
+  }
+}

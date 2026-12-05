@@ -1,0 +1,78 @@
+{
+  "id": "law-menu-ledger",
+  "name": "Price ledger with leaders",
+  "family": "law",
+  "category": "Law firms",
+  "group": "business",
+  "blurb": "A two column price list in the style of a printed menu: names, dotted leaders, prices and a line of detail, with each row drawing in. Made for law firms.",
+  "tags": [
+    "services",
+    "prices",
+    "menu",
+    "ledger",
+    "motion",
+    "law"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "law-nav-bar",
+    "law-nav-center",
+    "law-hero-marquee",
+    "law-hero-stamp",
+    "law-hero-ticket",
+    "law-hero-curtain",
+    "law-hero-collage",
+    "law-hero-status",
+    "law-hero-stripes",
+    "law-menu-picker",
+    "law-menu-cards",
+    "law-menu-board"
+  ],
+  "links": {
+    "self": "layouts/law-menu-ledger.json",
+    "prompt": "prompts/law-menu-ledger.md",
+    "promptShort": "prompts/law-menu-ledger.short.md"
+  }
+}

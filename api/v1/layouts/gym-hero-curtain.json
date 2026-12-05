@@ -1,0 +1,78 @@
+{
+  "id": "gym-hero-curtain",
+  "name": "Curtain reveal with info bar",
+  "family": "gym",
+  "category": "Gyms and studios",
+  "group": "business",
+  "blurb": "A full photograph opens like a curtain behind a centered headline, with hours, address and phone in a bar along the bottom. Made for gyms and studios.",
+  "tags": [
+    "hero",
+    "full-bleed",
+    "reveal",
+    "info-bar",
+    "motion",
+    "gym"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "gym-nav-bar",
+    "gym-nav-center",
+    "gym-hero-marquee",
+    "gym-hero-stamp",
+    "gym-hero-ticket",
+    "gym-hero-collage",
+    "gym-hero-status",
+    "gym-hero-stripes",
+    "gym-menu-ledger",
+    "gym-menu-picker",
+    "gym-menu-cards",
+    "gym-menu-board"
+  ],
+  "links": {
+    "self": "layouts/gym-hero-curtain.json",
+    "prompt": "prompts/gym-hero-curtain.md",
+    "promptShort": "prompts/gym-hero-curtain.short.md"
+  }
+}

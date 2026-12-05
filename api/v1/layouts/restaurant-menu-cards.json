@@ -1,0 +1,78 @@
+{
+  "id": "restaurant-menu-cards",
+  "name": "Service cards with lift",
+  "family": "restaurant",
+  "category": "Restaurants and cafes",
+  "group": "business",
+  "blurb": "Three by two cards with an icon, a short description, price and length; the most booked one is marked, and each card lifts on hover. Made for restaurants and cafes.",
+  "tags": [
+    "services",
+    "cards",
+    "grid",
+    "icons",
+    "motion",
+    "restaurant"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "restaurant-nav-bar",
+    "restaurant-nav-center",
+    "restaurant-hero-marquee",
+    "restaurant-hero-stamp",
+    "restaurant-hero-ticket",
+    "restaurant-hero-curtain",
+    "restaurant-hero-collage",
+    "restaurant-hero-status",
+    "restaurant-hero-stripes",
+    "restaurant-menu-ledger",
+    "restaurant-menu-picker",
+    "restaurant-menu-board"
+  ],
+  "links": {
+    "self": "layouts/restaurant-menu-cards.json",
+    "prompt": "prompts/restaurant-menu-cards.md",
+    "promptShort": "prompts/restaurant-menu-cards.short.md"
+  }
+}

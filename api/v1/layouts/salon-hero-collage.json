@@ -1,0 +1,78 @@
+{
+  "id": "salon-hero-collage",
+  "name": "Tilted collage with stickers",
+  "family": "salon",
+  "category": "Salons and spas",
+  "group": "business",
+  "blurb": "Three tilted photographs pinned like a mood board, with a rating sticker and an open-now chip, beside a confident headline. Made for salons and spas.",
+  "tags": [
+    "hero",
+    "collage",
+    "stickers",
+    "tilt",
+    "motion",
+    "salon"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "salon-nav-bar",
+    "salon-nav-center",
+    "salon-hero-marquee",
+    "salon-hero-stamp",
+    "salon-hero-ticket",
+    "salon-hero-curtain",
+    "salon-hero-status",
+    "salon-hero-stripes",
+    "salon-menu-ledger",
+    "salon-menu-picker",
+    "salon-menu-cards",
+    "salon-menu-board"
+  ],
+  "links": {
+    "self": "layouts/salon-hero-collage.json",
+    "prompt": "prompts/salon-hero-collage.md",
+    "promptShort": "prompts/salon-hero-collage.short.md"
+  }
+}

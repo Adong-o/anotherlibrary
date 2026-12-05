@@ -1,0 +1,71 @@
+{
+  "id": "carousels-story-cards",
+  "name": "Tall story cards",
+  "family": "carousels",
+  "category": "Carousels",
+  "group": "components",
+  "blurb": "Portrait story cards on photos with a category and title at the bottom, scrolling sideways with snap points. The whole card is one link and the next card always peeks in.",
+  "tags": [
+    "carousel",
+    "stories",
+    "portrait",
+    "photo"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "carousels-snap-cards",
+    "carousels-hero-slides",
+    "carousels-testimonial-fade",
+    "carousels-gallery-thumbs",
+    "carousels-product-peek",
+    "carousels-card-stack",
+    "carousels-paged-grid"
+  ],
+  "links": {
+    "self": "layouts/carousels-story-cards.json",
+    "prompt": "prompts/carousels-story-cards.md",
+    "promptShort": "prompts/carousels-story-cards.short.md"
+  }
+}

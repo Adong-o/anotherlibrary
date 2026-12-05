@@ -1,0 +1,78 @@
+{
+  "id": "jewelry-footer-wordmark",
+  "name": "Footer with a giant wordmark",
+  "family": "jewelry",
+  "category": "Jewelers",
+  "group": "business",
+  "blurb": "Contact, hours and links in tidy columns above the shop's name set as a huge wordmark that rises into view and bleeds off the bottom edge. Made for jewelers.",
+  "tags": [
+    "footer",
+    "wordmark",
+    "columns",
+    "type",
+    "motion",
+    "jewelry"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "jewelry-nav-bar",
+    "jewelry-nav-center",
+    "jewelry-hero-marquee",
+    "jewelry-hero-stamp",
+    "jewelry-hero-ticket",
+    "jewelry-hero-curtain",
+    "jewelry-hero-collage",
+    "jewelry-hero-status",
+    "jewelry-hero-stripes",
+    "jewelry-menu-ledger",
+    "jewelry-menu-picker",
+    "jewelry-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/jewelry-footer-wordmark.json",
+    "prompt": "prompts/jewelry-footer-wordmark.md",
+    "promptShort": "prompts/jewelry-footer-wordmark.short.md"
+  }
+}

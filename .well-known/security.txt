@@ -1,0 +1,4 @@
+Contact: mailto:adongoabc@proton.me
+Expires: 2027-12-04T19:26:10.000Z
+Preferred-Languages: en
+Canonical: https://library.adongo.me/.well-known/security.txt

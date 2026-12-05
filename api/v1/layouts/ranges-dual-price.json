@@ -1,0 +1,72 @@
+{
+  "id": "ranges-dual-price",
+  "name": "Dual handle price range",
+  "family": "ranges",
+  "category": "Range sliders",
+  "group": "components",
+  "blurb": "A price range with two handles over a histogram of how many stays cost what. Each handle is its own range input, so both can be dragged or moved with the arrow keys. Includes a scale and a search button.",
+  "tags": [
+    "range",
+    "dual",
+    "histogram",
+    "price"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "ranges-volume",
+    "ranges-classic",
+    "ranges-stepped-plan",
+    "ranges-marks",
+    "ranges-mixer",
+    "ranges-adjust",
+    "ranges-properties",
+    "ranges-risk"
+  ],
+  "links": {
+    "self": "layouts/ranges-dual-price.json",
+    "prompt": "prompts/ranges-dual-price.md",
+    "promptShort": "prompts/ranges-dual-price.short.md"
+  }
+}

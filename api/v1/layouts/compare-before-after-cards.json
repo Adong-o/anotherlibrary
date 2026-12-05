@@ -1,0 +1,68 @@
+{
+  "id": "compare-before-after-cards",
+  "name": "Before and after cards",
+  "family": "compare",
+  "category": "Comparison",
+  "group": "marketing",
+  "blurb": "Two cards side by side: the old way with muted crosses and the new way with accent checks and a stronger border. Makes the switch obvious without a table; stacks on phones.",
+  "tags": [
+    "before-after",
+    "cards",
+    "lists",
+    "two-column"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "compare-us-vs-them",
+    "compare-photo-before-after",
+    "compare-grouped-matrix",
+    "compare-pros-cons"
+  ],
+  "links": {
+    "self": "layouts/compare-before-after-cards.json",
+    "prompt": "prompts/compare-before-after-cards.md",
+    "promptShort": "prompts/compare-before-after-cards.short.md"
+  }
+}

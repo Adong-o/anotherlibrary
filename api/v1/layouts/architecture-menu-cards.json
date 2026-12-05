@@ -1,0 +1,78 @@
+{
+  "id": "architecture-menu-cards",
+  "name": "Service cards with lift",
+  "family": "architecture",
+  "category": "Architecture and interiors",
+  "group": "business",
+  "blurb": "Three by two cards with an icon, a short description, price and length; the most booked one is marked, and each card lifts on hover. Made for architecture and interiors.",
+  "tags": [
+    "services",
+    "cards",
+    "grid",
+    "icons",
+    "motion",
+    "architecture"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "architecture-nav-bar",
+    "architecture-nav-center",
+    "architecture-hero-marquee",
+    "architecture-hero-stamp",
+    "architecture-hero-ticket",
+    "architecture-hero-curtain",
+    "architecture-hero-collage",
+    "architecture-hero-status",
+    "architecture-hero-stripes",
+    "architecture-menu-ledger",
+    "architecture-menu-picker",
+    "architecture-menu-board"
+  ],
+  "links": {
+    "self": "layouts/architecture-menu-cards.json",
+    "prompt": "prompts/architecture-menu-cards.md",
+    "promptShort": "prompts/architecture-menu-cards.short.md"
+  }
+}

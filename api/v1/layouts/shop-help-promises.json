@@ -1,0 +1,69 @@
+{
+  "id": "shop-help-promises",
+  "name": "Four promises with questions",
+  "family": "shop-help",
+  "category": "Shipping, returns and help",
+  "group": "commerce",
+  "blurb": "Four large numbers for what the shop promises (two days, thirty days, free over sixty, a year of repairs) beside five questions that open one at a time, so the answers sit next to the reason to trust them.",
+  "tags": [
+    "help",
+    "faq",
+    "shipping",
+    "returns",
+    "promises",
+    "stats",
+    "accordion",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "shop-help-tabs"
+  ],
+  "links": {
+    "self": "layouts/shop-help-promises.json",
+    "prompt": "prompts/shop-help-promises.md",
+    "promptShort": "prompts/shop-help-promises.short.md"
+  }
+}

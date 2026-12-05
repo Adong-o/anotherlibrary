@@ -1,0 +1,78 @@
+{
+  "id": "jewelry-hero-collage",
+  "name": "Tilted collage with stickers",
+  "family": "jewelry",
+  "category": "Jewelers",
+  "group": "business",
+  "blurb": "Three tilted photographs pinned like a mood board, with a rating sticker and an open-now chip, beside a confident headline. Made for jewelers.",
+  "tags": [
+    "hero",
+    "collage",
+    "stickers",
+    "tilt",
+    "motion",
+    "jewelry"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "jewelry-nav-bar",
+    "jewelry-nav-center",
+    "jewelry-hero-marquee",
+    "jewelry-hero-stamp",
+    "jewelry-hero-ticket",
+    "jewelry-hero-curtain",
+    "jewelry-hero-status",
+    "jewelry-hero-stripes",
+    "jewelry-menu-ledger",
+    "jewelry-menu-picker",
+    "jewelry-menu-cards",
+    "jewelry-menu-board"
+  ],
+  "links": {
+    "self": "layouts/jewelry-hero-collage.json",
+    "prompt": "prompts/jewelry-hero-collage.md",
+    "promptShort": "prompts/jewelry-hero-collage.short.md"
+  }
+}

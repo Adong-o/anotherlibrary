@@ -1,0 +1,78 @@
+{
+  "id": "pharmacy-menu-ledger",
+  "name": "Price ledger with leaders",
+  "family": "pharmacy",
+  "category": "Pharmacies",
+  "group": "business",
+  "blurb": "A two column price list in the style of a printed menu: names, dotted leaders, prices and a line of detail, with each row drawing in. Made for pharmacies.",
+  "tags": [
+    "services",
+    "prices",
+    "menu",
+    "ledger",
+    "motion",
+    "pharmacy"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pharmacy-nav-bar",
+    "pharmacy-nav-center",
+    "pharmacy-hero-marquee",
+    "pharmacy-hero-stamp",
+    "pharmacy-hero-ticket",
+    "pharmacy-hero-curtain",
+    "pharmacy-hero-collage",
+    "pharmacy-hero-status",
+    "pharmacy-hero-stripes",
+    "pharmacy-menu-picker",
+    "pharmacy-menu-cards",
+    "pharmacy-menu-board"
+  ],
+  "links": {
+    "self": "layouts/pharmacy-menu-ledger.json",
+    "prompt": "prompts/pharmacy-menu-ledger.md",
+    "promptShort": "prompts/pharmacy-menu-ledger.short.md"
+  }
+}

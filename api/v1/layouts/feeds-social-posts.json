@@ -1,0 +1,73 @@
+{
+  "id": "feeds-social-posts",
+  "name": "Social post feed",
+  "family": "feeds",
+  "category": "Activity feeds",
+  "group": "components",
+  "blurb": "A short post stream: avatar, name, handle and time, the text, an optional rounded photo and reply, repost, like and share actions. The like is a checkbox that fills the heart and adds one to its count.",
+  "tags": [
+    "social",
+    "posts",
+    "like",
+    "photo"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "feeds-activity-timeline",
+    "feeds-audit-log",
+    "feeds-stories-feed",
+    "feeds-notification-center",
+    "feeds-commit-history",
+    "feeds-changelog",
+    "feeds-order-tracking",
+    "feeds-live-ticker",
+    "feeds-grouped-activity"
+  ],
+  "links": {
+    "self": "layouts/feeds-social-posts.json",
+    "prompt": "prompts/feeds-social-posts.md",
+    "promptShort": "prompts/feeds-social-posts.short.md"
+  }
+}

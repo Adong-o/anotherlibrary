@@ -1,0 +1,78 @@
+{
+  "id": "tutoring-menu-ledger",
+  "name": "Price ledger with leaders",
+  "family": "tutoring",
+  "category": "Tutoring and academies",
+  "group": "business",
+  "blurb": "A two column price list in the style of a printed menu: names, dotted leaders, prices and a line of detail, with each row drawing in. Made for tutoring and academies.",
+  "tags": [
+    "services",
+    "prices",
+    "menu",
+    "ledger",
+    "motion",
+    "tutoring"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tutoring-nav-bar",
+    "tutoring-nav-center",
+    "tutoring-hero-marquee",
+    "tutoring-hero-stamp",
+    "tutoring-hero-ticket",
+    "tutoring-hero-curtain",
+    "tutoring-hero-collage",
+    "tutoring-hero-status",
+    "tutoring-hero-stripes",
+    "tutoring-menu-picker",
+    "tutoring-menu-cards",
+    "tutoring-menu-board"
+  ],
+  "links": {
+    "self": "layouts/tutoring-menu-ledger.json",
+    "prompt": "prompts/tutoring-menu-ledger.md",
+    "promptShort": "prompts/tutoring-menu-ledger.short.md"
+  }
+}

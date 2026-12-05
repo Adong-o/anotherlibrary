@@ -1,0 +1,6 @@
+# anotherlibrary: everything is public and free to read, index and learn from.
+User-agent: *
+Allow: /
+
+Sitemap: https://library.adongo.me/sitemap.xml
+# Plain-text map for AI assistants: https://library.adongo.me/llms.txt

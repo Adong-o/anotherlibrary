@@ -1,0 +1,72 @@
+{
+  "id": "pricing-compare-table",
+  "name": "Plan comparison table",
+  "family": "pricing",
+  "category": "Pricing",
+  "group": "marketing",
+  "blurb": "A full feature matrix: plan names with price and button across the top, grouped rows with check, minus or value cells, the recommended column tinted. Scrolls inside its own frame on phones with a pinned first column.",
+  "tags": [
+    "table",
+    "matrix",
+    "sticky-column",
+    "comparison"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pricing-tiers-toggle",
+    "pricing-three-plain",
+    "pricing-single-plan",
+    "pricing-four-tiers",
+    "pricing-usage-steps",
+    "pricing-rows",
+    "pricing-service-packages",
+    "pricing-with-faq"
+  ],
+  "links": {
+    "self": "layouts/pricing-compare-table.json",
+    "prompt": "prompts/pricing-compare-table.md",
+    "promptShort": "prompts/pricing-compare-table.short.md"
+  }
+}

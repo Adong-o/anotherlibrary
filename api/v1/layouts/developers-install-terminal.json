@@ -1,0 +1,72 @@
+{
+  "id": "developers-install-terminal",
+  "name": "Install in one line, with a live terminal",
+  "family": "developers",
+  "category": "Developer sections",
+  "group": "marketing",
+  "blurb": "A headline and two buttons beside a dark terminal. Pick npm, pnpm, yarn or bun and the command changes; the install log writes itself line by line and ends on a blinking prompt. Click the command to select all of it.",
+  "tags": [
+    "install",
+    "terminal",
+    "package-manager",
+    "tabs",
+    "cli"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "developers-code-tabs",
+    "developers-request-response",
+    "developers-sdk-grid",
+    "developers-changelog",
+    "developers-benchmarks",
+    "developers-live-feed",
+    "developers-status-uptime"
+  ],
+  "links": {
+    "self": "layouts/developers-install-terminal.json",
+    "prompt": "prompts/developers-install-terminal.md",
+    "promptShort": "prompts/developers-install-terminal.short.md"
+  }
+}

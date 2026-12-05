@@ -1,0 +1,78 @@
+{
+  "id": "museum-menu-ledger",
+  "name": "Price ledger with leaders",
+  "family": "museum",
+  "category": "Museums and galleries",
+  "group": "business",
+  "blurb": "A two column price list in the style of a printed menu: names, dotted leaders, prices and a line of detail, with each row drawing in. Made for museums and galleries.",
+  "tags": [
+    "services",
+    "prices",
+    "menu",
+    "ledger",
+    "motion",
+    "museum"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "museum-nav-bar",
+    "museum-nav-center",
+    "museum-hero-marquee",
+    "museum-hero-stamp",
+    "museum-hero-ticket",
+    "museum-hero-curtain",
+    "museum-hero-collage",
+    "museum-hero-status",
+    "museum-hero-stripes",
+    "museum-menu-picker",
+    "museum-menu-cards",
+    "museum-menu-board"
+  ],
+  "links": {
+    "self": "layouts/museum-menu-ledger.json",
+    "prompt": "prompts/museum-menu-ledger.md",
+    "promptShort": "prompts/museum-menu-ledger.short.md"
+  }
+}

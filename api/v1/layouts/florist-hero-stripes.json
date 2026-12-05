@@ -1,0 +1,78 @@
+{
+  "id": "florist-hero-stripes",
+  "name": "Centered with sliding stripes",
+  "family": "florist",
+  "category": "Florists and gift shops",
+  "group": "business",
+  "blurb": "A centered headline over a round photograph, framed by bands of the shop's own pattern that slide slowly sideways. Made for florists and gift shops.",
+  "tags": [
+    "hero",
+    "centered",
+    "pattern",
+    "round-photo",
+    "motion",
+    "florist"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "florist-nav-bar",
+    "florist-nav-center",
+    "florist-hero-marquee",
+    "florist-hero-stamp",
+    "florist-hero-ticket",
+    "florist-hero-curtain",
+    "florist-hero-collage",
+    "florist-hero-status",
+    "florist-menu-ledger",
+    "florist-menu-picker",
+    "florist-menu-cards",
+    "florist-menu-board"
+  ],
+  "links": {
+    "self": "layouts/florist-hero-stripes.json",
+    "prompt": "prompts/florist-hero-stripes.md",
+    "promptShort": "prompts/florist-hero-stripes.short.md"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "gallery-thumb-picker",
+  "name": "Large view with thumbnails",
+  "family": "gallery",
+  "category": "Galleries",
+  "group": "marketing",
+  "blurb": "One large photograph with a row of four thumbnails underneath; choosing a thumbnail swaps the large view. Built from radio inputs, so it works by keyboard and without a script.",
+  "tags": [
+    "picker",
+    "thumbnails",
+    "radio",
+    "showcase"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "gallery-masonry",
+    "gallery-hover-captions",
+    "gallery-mosaic",
+    "gallery-filmstrip"
+  ],
+  "links": {
+    "self": "layouts/gallery-thumb-picker.json",
+    "prompt": "prompts/gallery-thumb-picker.md",
+    "promptShort": "prompts/gallery-thumb-picker.short.md"
+  }
+}

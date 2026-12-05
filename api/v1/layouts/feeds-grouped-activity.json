@@ -1,0 +1,73 @@
+{
+  "id": "feeds-grouped-activity",
+  "name": "Grouped activity with details",
+  "family": "feeds",
+  "category": "Activity feeds",
+  "group": "components",
+  "blurb": "A calm activity digest: events from several people are folded into one row with an avatar stack and a summary line, and a native details toggle opens the individual entries. Only one group opens at a time.",
+  "tags": [
+    "grouped",
+    "digest",
+    "details",
+    "avatars"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "feeds-activity-timeline",
+    "feeds-audit-log",
+    "feeds-social-posts",
+    "feeds-stories-feed",
+    "feeds-notification-center",
+    "feeds-commit-history",
+    "feeds-changelog",
+    "feeds-order-tracking",
+    "feeds-live-ticker"
+  ],
+  "links": {
+    "self": "layouts/feeds-grouped-activity.json",
+    "prompt": "prompts/feeds-grouped-activity.md",
+    "promptShort": "prompts/feeds-grouped-activity.short.md"
+  }
+}

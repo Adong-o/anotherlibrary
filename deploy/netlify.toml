@@ -1,0 +1,20 @@
+# Netlify: copy this file to the project root as netlify.toml, then connect the repository (build and publish settings are below).
+# Netlify serves 404.html for unknown pages and reads the _headers file the build writes. The live API (search, code, zips) is not part of this setup;
+# the static JSON in /api/v1/*.json, the CLI and the website all work without it.
+[build]
+  command = "npm ci && npm run build:site"
+  publish = "dist/site"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[redirects]]
+  from = "https://anotherlibrary.netlify.app/*"
+  to = "https://library.adongo.me/:splat"
+  status = 301
+  force = true

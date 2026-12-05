@@ -1,0 +1,78 @@
+{
+  "id": "outdoor-footer-wordmark",
+  "name": "Footer with a giant wordmark",
+  "family": "outdoor",
+  "category": "Outdoor and adventure",
+  "group": "business",
+  "blurb": "Contact, hours and links in tidy columns above the shop's name set as a huge wordmark that rises into view and bleeds off the bottom edge. Made for outdoor and adventure.",
+  "tags": [
+    "footer",
+    "wordmark",
+    "columns",
+    "type",
+    "motion",
+    "outdoor"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "outdoor-nav-bar",
+    "outdoor-nav-center",
+    "outdoor-hero-marquee",
+    "outdoor-hero-stamp",
+    "outdoor-hero-ticket",
+    "outdoor-hero-curtain",
+    "outdoor-hero-collage",
+    "outdoor-hero-status",
+    "outdoor-hero-stripes",
+    "outdoor-menu-ledger",
+    "outdoor-menu-picker",
+    "outdoor-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/outdoor-footer-wordmark.json",
+    "prompt": "prompts/outdoor-footer-wordmark.md",
+    "promptShort": "prompts/outdoor-footer-wordmark.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "agency-gallery-reel",
+  "name": "Two reels in opposite directions",
+  "family": "agency",
+  "category": "Creative agencies",
+  "group": "business",
+  "blurb": "Two rows of photographs that drift past in opposite directions and slow to a stop under the pointer; a swipeable pair of rows when still. Made for creative agencies.",
+  "tags": [
+    "gallery",
+    "reel",
+    "marquee",
+    "photos",
+    "motion",
+    "agency"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "agency-nav-bar",
+    "agency-nav-center",
+    "agency-hero-marquee",
+    "agency-hero-stamp",
+    "agency-hero-ticket",
+    "agency-hero-curtain",
+    "agency-hero-collage",
+    "agency-hero-status",
+    "agency-hero-stripes",
+    "agency-menu-ledger",
+    "agency-menu-picker",
+    "agency-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/agency-gallery-reel.json",
+    "prompt": "prompts/agency-gallery-reel.md",
+    "promptShort": "prompts/agency-gallery-reel.short.md"
+  }
+}

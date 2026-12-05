@@ -1,0 +1,78 @@
+{
+  "id": "film-cta-marquee",
+  "name": "Giant marquee call to action",
+  "family": "film",
+  "category": "Film and video studios",
+  "group": "business",
+  "blurb": "A dark band where the booking line scrolls huge in solid and outlined type, with a short pitch and two buttons sitting under it. Made for film and video studios.",
+  "tags": [
+    "cta",
+    "marquee",
+    "type",
+    "dark",
+    "motion",
+    "film"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "film-nav-bar",
+    "film-nav-center",
+    "film-hero-marquee",
+    "film-hero-stamp",
+    "film-hero-ticket",
+    "film-hero-curtain",
+    "film-hero-collage",
+    "film-hero-status",
+    "film-hero-stripes",
+    "film-menu-ledger",
+    "film-menu-picker",
+    "film-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/film-cta-marquee.json",
+    "prompt": "prompts/film-cta-marquee.md",
+    "promptShort": "prompts/film-cta-marquee.short.md"
+  }
+}

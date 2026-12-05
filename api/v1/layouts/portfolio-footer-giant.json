@@ -1,0 +1,79 @@
+{
+  "id": "portfolio-footer-giant",
+  "name": "Giant name footer",
+  "family": "portfolio",
+  "category": "Portfolio and personal",
+  "group": "business",
+  "blurb": "A closing question with one button, four links and a back-to-top circle, then your full name across the whole width of the page in outline type that lifts as you reach the bottom.",
+  "tags": [
+    "footer",
+    "giant-type",
+    "name",
+    "outline",
+    "back-to-top",
+    "scroll-driven",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "portfolio-nav-pill",
+    "portfolio-nav-index",
+    "portfolio-hero-giant",
+    "portfolio-hero-roles",
+    "portfolio-hero-card",
+    "portfolio-hero-terminal",
+    "portfolio-work-index",
+    "portfolio-work-grid",
+    "portfolio-work-rail",
+    "portfolio-work-case",
+    "portfolio-about-sticky",
+    "portfolio-about-timeline"
+  ],
+  "links": {
+    "self": "layouts/portfolio-footer-giant.json",
+    "prompt": "prompts/portfolio-footer-giant.md",
+    "promptShort": "prompts/portfolio-footer-giant.short.md"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "appsite-nav-bar",
+  "name": "App header with icon, rating and download button",
+  "family": "appsite-nav",
+  "category": "App site headers",
+  "group": "appsite",
+  "blurb": "The app icon and name on the left, four links in the middle, and on the right a rating chip and a Download button that glints now and then. On a phone it keeps the button and folds the links into a menu. Frosted and sticky.",
+  "tags": [
+    "header",
+    "app",
+    "download",
+    "rating",
+    "sticky",
+    "frosted",
+    "mobile-menu",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "appsite-nav-platform"
+  ],
+  "links": {
+    "self": "layouts/appsite-nav-bar.json",
+    "prompt": "prompts/appsite-nav-bar.md",
+    "promptShort": "prompts/appsite-nav-bar.short.md"
+  }
+}

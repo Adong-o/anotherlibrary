@@ -1,0 +1,78 @@
+{
+  "id": "winery-gallery-mosaic",
+  "name": "Mosaic with sliding captions",
+  "family": "winery",
+  "category": "Wineries and vineyards",
+  "group": "business",
+  "blurb": "Seven photographs in a tight mosaic of big and small tiles; hovering one zooms it and slides its caption up from the bottom. Made for wineries and vineyards.",
+  "tags": [
+    "gallery",
+    "mosaic",
+    "grid",
+    "captions",
+    "motion",
+    "winery"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "winery-nav-bar",
+    "winery-nav-center",
+    "winery-hero-marquee",
+    "winery-hero-stamp",
+    "winery-hero-ticket",
+    "winery-hero-curtain",
+    "winery-hero-collage",
+    "winery-hero-status",
+    "winery-hero-stripes",
+    "winery-menu-ledger",
+    "winery-menu-picker",
+    "winery-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/winery-gallery-mosaic.json",
+    "prompt": "prompts/winery-gallery-mosaic.md",
+    "promptShort": "prompts/winery-gallery-mosaic.short.md"
+  }
+}

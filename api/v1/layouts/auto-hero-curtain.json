@@ -1,0 +1,78 @@
+{
+  "id": "auto-hero-curtain",
+  "name": "Curtain reveal with info bar",
+  "family": "auto",
+  "category": "Auto repair and dealers",
+  "group": "business",
+  "blurb": "A full photograph opens like a curtain behind a centered headline, with hours, address and phone in a bar along the bottom. Made for auto repair and dealers.",
+  "tags": [
+    "hero",
+    "full-bleed",
+    "reveal",
+    "info-bar",
+    "motion",
+    "auto"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "auto-nav-bar",
+    "auto-nav-center",
+    "auto-hero-marquee",
+    "auto-hero-stamp",
+    "auto-hero-ticket",
+    "auto-hero-collage",
+    "auto-hero-status",
+    "auto-hero-stripes",
+    "auto-menu-ledger",
+    "auto-menu-picker",
+    "auto-menu-cards",
+    "auto-menu-board"
+  ],
+  "links": {
+    "self": "layouts/auto-hero-curtain.json",
+    "prompt": "prompts/auto-hero-curtain.md",
+    "promptShort": "prompts/auto-hero-curtain.short.md"
+  }
+}

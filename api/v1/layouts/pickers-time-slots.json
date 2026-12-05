@@ -1,0 +1,72 @@
+{
+  "id": "pickers-time-slots",
+  "name": "Day and time slots",
+  "family": "pickers",
+  "category": "Date and time pickers",
+  "group": "components",
+  "blurb": "A booking time picker: a five-day strip with weekday and date, then morning and afternoon slots as chips, booked ones struck through and disabled, and a Book this time button.",
+  "tags": [
+    "time",
+    "slots",
+    "booking",
+    "radio"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pickers-calendar-month",
+    "pickers-stay-range",
+    "pickers-month-year",
+    "pickers-week-strip",
+    "pickers-emoji-grid",
+    "pickers-people-multiselect",
+    "pickers-timezone-list",
+    "pickers-date-fields"
+  ],
+  "links": {
+    "self": "layouts/pickers-time-slots.json",
+    "prompt": "prompts/pickers-time-slots.md",
+    "promptShort": "prompts/pickers-time-slots.short.md"
+  }
+}

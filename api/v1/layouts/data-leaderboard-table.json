@@ -1,0 +1,73 @@
+{
+  "id": "data-leaderboard-table",
+  "name": "Ranked leaderboard rows",
+  "family": "data",
+  "category": "Tables, lists and activity",
+  "group": "components",
+  "blurb": "A sales ranking with a numbered rank (the leader in an accent disc), avatar, name and segment, a revenue bar scaled to the leader, deals closed and quota attainment badges that turn green at one hundred percent.",
+  "tags": [
+    "ranking",
+    "leaderboard",
+    "quota",
+    "bars"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "data-grid-sticky",
+    "data-expandable-orders",
+    "data-comparison-matrix",
+    "data-pivot-heat",
+    "data-grouped-tasks",
+    "data-key-value",
+    "data-timesheet",
+    "data-transactions",
+    "data-status-uptime"
+  ],
+  "links": {
+    "self": "layouts/data-leaderboard-table.json",
+    "prompt": "prompts/data-leaderboard-table.md",
+    "promptShort": "prompts/data-leaderboard-table.short.md"
+  }
+}

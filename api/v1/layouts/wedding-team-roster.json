@@ -1,0 +1,78 @@
+{
+  "id": "wedding-team-roster",
+  "name": "Roster with next free times",
+  "family": "wedding",
+  "category": "Weddings and events",
+  "group": "business",
+  "blurb": "A row of portrait cards with each person's name, speciality and next free time, and a link to book with them by name. Made for weddings and events.",
+  "tags": [
+    "team",
+    "roster",
+    "portraits",
+    "booking",
+    "motion",
+    "wedding"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "wedding-nav-bar",
+    "wedding-nav-center",
+    "wedding-hero-marquee",
+    "wedding-hero-stamp",
+    "wedding-hero-ticket",
+    "wedding-hero-curtain",
+    "wedding-hero-collage",
+    "wedding-hero-status",
+    "wedding-hero-stripes",
+    "wedding-menu-ledger",
+    "wedding-menu-picker",
+    "wedding-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/wedding-team-roster.json",
+    "prompt": "prompts/wedding-team-roster.md",
+    "promptShort": "prompts/wedding-team-roster.short.md"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "toolbars-bulk-actions",
+  "name": "Bulk action bar",
+  "family": "toolbars",
+  "category": "Toolbars and editors",
+  "group": "components",
+  "blurb": "A file list with checkboxes and a dark action bar that appears when something is selected, counting the picked rows live and offering Archive, Move and Delete. The count is pure CSS.",
+  "tags": [
+    "bulk",
+    "selection",
+    "actions",
+    "counter"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "toolbars-text-format",
+    "toolbars-selection-bubble",
+    "toolbars-app-header",
+    "toolbars-markdown-editor",
+    "toolbars-slash-menu",
+    "toolbars-image-rail",
+    "toolbars-floating-dock",
+    "toolbars-composer"
+  ],
+  "links": {
+    "self": "layouts/toolbars-bulk-actions.json",
+    "prompt": "prompts/toolbars-bulk-actions.md",
+    "promptShort": "prompts/toolbars-bulk-actions.short.md"
+  }
+}

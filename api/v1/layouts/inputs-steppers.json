@@ -1,0 +1,69 @@
+{
+  "id": "inputs-steppers",
+  "name": "Number and quantity steppers",
+  "family": "inputs",
+  "category": "Inputs and selects",
+  "group": "components",
+  "blurb": "Quantity steppers with minus and plus buttons, a guests picker with two labeled rows, a weight field with a unit and a min and max price pair.",
+  "tags": [
+    "number",
+    "stepper",
+    "quantity"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "inputs-states",
+    "inputs-affixes",
+    "inputs-floating",
+    "inputs-composer",
+    "inputs-selects",
+    "inputs-password"
+  ],
+  "links": {
+    "self": "layouts/inputs-steppers.json",
+    "prompt": "prompts/inputs-steppers.md",
+    "promptShort": "prompts/inputs-steppers.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "cafe-nav-bar",
+  "name": "Sticky bar with menu",
+  "family": "cafe",
+  "category": "Cafes and bakeries",
+  "group": "business",
+  "blurb": "A sticky bar with the brand mark, section links that underline on hover, the phone number and a booking button; a menu drawer on phones. Made for cafes and bakeries.",
+  "tags": [
+    "navigation",
+    "sticky",
+    "header",
+    "menu",
+    "motion",
+    "cafe"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cafe-nav-center",
+    "cafe-hero-marquee",
+    "cafe-hero-stamp",
+    "cafe-hero-ticket",
+    "cafe-hero-curtain",
+    "cafe-hero-collage",
+    "cafe-hero-status",
+    "cafe-hero-stripes",
+    "cafe-menu-ledger",
+    "cafe-menu-picker",
+    "cafe-menu-cards",
+    "cafe-menu-board"
+  ],
+  "links": {
+    "self": "layouts/cafe-nav-bar.json",
+    "prompt": "prompts/cafe-nav-bar.md",
+    "promptShort": "prompts/cafe-nav-bar.short.md"
+  }
+}

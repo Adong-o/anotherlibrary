@@ -1,0 +1,78 @@
+{
+  "id": "hospitality-cta-gift",
+  "name": "Gift card with a shine",
+  "family": "hospitality",
+  "category": "Hotels, travel and events",
+  "group": "business",
+  "blurb": "A call to give a gift card: a tilted card with the brand, amount chips and a sheen that sweeps across it, beside the pitch and a button. Made for hotels, travel and events.",
+  "tags": [
+    "cta",
+    "gift",
+    "card",
+    "amounts",
+    "motion",
+    "hospitality"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "hospitality-nav-bar",
+    "hospitality-nav-center",
+    "hospitality-hero-marquee",
+    "hospitality-hero-stamp",
+    "hospitality-hero-ticket",
+    "hospitality-hero-curtain",
+    "hospitality-hero-collage",
+    "hospitality-hero-status",
+    "hospitality-hero-stripes",
+    "hospitality-menu-ledger",
+    "hospitality-menu-picker",
+    "hospitality-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/hospitality-cta-gift.json",
+    "prompt": "prompts/hospitality-cta-gift.md",
+    "promptShort": "prompts/hospitality-cta-gift.short.md"
+  }
+}

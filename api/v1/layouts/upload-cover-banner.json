@@ -1,0 +1,72 @@
+{
+  "id": "upload-cover-banner",
+  "name": "Cover image uploader",
+  "family": "upload",
+  "category": "File uploads",
+  "group": "components",
+  "blurb": "A wide cover photo for a profile or page with a Change cover button (opens the file picker) and a Remove button laid over the image, and a line of size guidance beneath. The buttons wrap on small screens.",
+  "tags": [
+    "cover",
+    "banner",
+    "image",
+    "change"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "upload-dropzone",
+    "upload-queue",
+    "upload-avatar",
+    "upload-image-grid",
+    "upload-attachments",
+    "upload-progress-ring",
+    "upload-csv-import",
+    "upload-document-slots"
+  ],
+  "links": {
+    "self": "layouts/upload-cover-banner.json",
+    "prompt": "prompts/upload-cover-banner.md",
+    "promptShort": "prompts/upload-cover-banner.short.md"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "toasts-trigger",
+  "name": "Toast opened by a button",
+  "family": "toasts",
+  "category": "Toasts and notices",
+  "group": "components",
+  "blurb": "A working toast: the button opens a native popover docked bottom right, and its own close button dismisses it, with no JavaScript.",
+  "tags": [
+    "popover",
+    "trigger",
+    "interactive"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "toasts-stack",
+    "toasts-undo-progress",
+    "toasts-snackbar",
+    "toasts-rich"
+  ],
+  "links": {
+    "self": "layouts/toasts-trigger.json",
+    "prompt": "prompts/toasts-trigger.md",
+    "promptShort": "prompts/toasts-trigger.short.md"
+  }
+}

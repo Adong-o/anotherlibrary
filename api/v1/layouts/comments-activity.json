@@ -1,0 +1,67 @@
+{
+  "id": "comments-activity",
+  "name": "Activity feed with reactions",
+  "family": "comments",
+  "category": "Comments and threads",
+  "group": "components",
+  "blurb": "A task activity log on a vertical timeline: a status change event, a comment with a file attachment and reaction chips, and a reply field at the end.",
+  "tags": [
+    "activity",
+    "reactions",
+    "attachments"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "comments-thread",
+    "comments-composer",
+    "comments-chat",
+    "comments-reviews"
+  ],
+  "links": {
+    "self": "layouts/comments-activity.json",
+    "prompt": "prompts/comments-activity.md",
+    "promptShort": "prompts/comments-activity.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "bakery-nav-center",
+  "name": "Centered brand, split links",
+  "family": "bakery",
+  "category": "Bakeries and patisseries",
+  "group": "business",
+  "blurb": "The brand sits in the middle with three links on each side and a booking button on the far right; one tidy menu on a phone. Made for bakeries and patisseries.",
+  "tags": [
+    "navigation",
+    "centered",
+    "header",
+    "split",
+    "motion",
+    "bakery"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bakery-nav-bar",
+    "bakery-hero-marquee",
+    "bakery-hero-stamp",
+    "bakery-hero-ticket",
+    "bakery-hero-curtain",
+    "bakery-hero-collage",
+    "bakery-hero-status",
+    "bakery-hero-stripes",
+    "bakery-menu-ledger",
+    "bakery-menu-picker",
+    "bakery-menu-cards",
+    "bakery-menu-board"
+  ],
+  "links": {
+    "self": "layouts/bakery-nav-center.json",
+    "prompt": "prompts/bakery-nav-center.md",
+    "promptShort": "prompts/bakery-nav-center.short.md"
+  }
+}

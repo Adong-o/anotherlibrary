@@ -1,0 +1,78 @@
+{
+  "id": "museum-faq-two",
+  "name": "Questions with a contact card",
+  "family": "museum",
+  "category": "Museums and galleries",
+  "group": "business",
+  "blurb": "Four plain answers in an accordion beside a card with the phone number, email and the time we usually reply. Made for museums and galleries.",
+  "tags": [
+    "faq",
+    "accordion",
+    "contact",
+    "details",
+    "motion",
+    "museum"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "museum-nav-bar",
+    "museum-nav-center",
+    "museum-hero-marquee",
+    "museum-hero-stamp",
+    "museum-hero-ticket",
+    "museum-hero-curtain",
+    "museum-hero-collage",
+    "museum-hero-status",
+    "museum-hero-stripes",
+    "museum-menu-ledger",
+    "museum-menu-picker",
+    "museum-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/museum-faq-two.json",
+    "prompt": "prompts/museum-faq-two.md",
+    "promptShort": "prompts/museum-faq-two.short.md"
+  }
+}

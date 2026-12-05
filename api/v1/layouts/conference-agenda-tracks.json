@@ -1,0 +1,81 @@
+{
+  "id": "conference-agenda-tracks",
+  "name": "Agenda grid by room and time",
+  "family": "conference",
+  "category": "Conferences and meetups",
+  "group": "business",
+  "blurb": "Rooms across the top and times down the side, with keynotes, the workshop and the meals spanning the whole width. Each room has a colour. On a phone the grid becomes one list per time, labelled with its room.",
+  "tags": [
+    "agenda",
+    "schedule",
+    "grid",
+    "tracks",
+    "tabs",
+    "events",
+    "interactive",
+    "motion",
+    "conference"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "conference-nav-bar",
+    "conference-nav-center",
+    "conference-hero-marquee",
+    "conference-hero-stamp",
+    "conference-hero-ticket",
+    "conference-hero-curtain",
+    "conference-hero-collage",
+    "conference-hero-status",
+    "conference-hero-stripes",
+    "conference-menu-ledger",
+    "conference-menu-picker",
+    "conference-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/conference-agenda-tracks.json",
+    "prompt": "prompts/conference-agenda-tracks.md",
+    "promptShort": "prompts/conference-agenda-tracks.short.md"
+  }
+}

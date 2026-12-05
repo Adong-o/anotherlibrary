@@ -1,0 +1,78 @@
+{
+  "id": "club-hero-curtain",
+  "name": "Curtain reveal with info bar",
+  "family": "club",
+  "category": "Clubs and community groups",
+  "group": "business",
+  "blurb": "A full photograph opens like a curtain behind a centered headline, with hours, address and phone in a bar along the bottom. Made for clubs and community groups.",
+  "tags": [
+    "hero",
+    "full-bleed",
+    "reveal",
+    "info-bar",
+    "motion",
+    "club"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "club-nav-bar",
+    "club-nav-center",
+    "club-hero-marquee",
+    "club-hero-stamp",
+    "club-hero-ticket",
+    "club-hero-collage",
+    "club-hero-status",
+    "club-hero-stripes",
+    "club-menu-ledger",
+    "club-menu-picker",
+    "club-menu-cards",
+    "club-menu-board"
+  ],
+  "links": {
+    "self": "layouts/club-hero-curtain.json",
+    "prompt": "prompts/club-hero-curtain.md",
+    "promptShort": "prompts/club-hero-curtain.short.md"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "command-nested",
+  "name": "Nested palette",
+  "family": "command",
+  "category": "Command palettes",
+  "group": "components",
+  "blurb": "A second-level palette: a Projects chip sits inside the search field showing where you are, the list shows five projects with a status dot, and the footer explains that Backspace goes back one level.",
+  "tags": [
+    "palette",
+    "nested",
+    "breadcrumb",
+    "projects"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "command-basic",
+    "command-shortcuts",
+    "command-preview-pane",
+    "command-ask-ai",
+    "command-recents",
+    "command-workspace-switcher",
+    "command-dialog"
+  ],
+  "links": {
+    "self": "layouts/command-nested.json",
+    "prompt": "prompts/command-nested.md",
+    "promptShort": "prompts/command-nested.short.md"
+  }
+}

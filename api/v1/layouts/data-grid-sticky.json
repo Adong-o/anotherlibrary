@@ -1,0 +1,73 @@
+{
+  "id": "data-grid-sticky",
+  "name": "Data grid with sticky header and column",
+  "family": "data",
+  "category": "Tables, lists and activity",
+  "group": "components",
+  "blurb": "A dense account grid that scrolls both ways inside its card: the header row and the first column stay put, sort buttons sit in the headers with the sorted one marked, and usage shows as a thin bar.",
+  "tags": [
+    "grid",
+    "sticky",
+    "sortable",
+    "scroll"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "data-expandable-orders",
+    "data-comparison-matrix",
+    "data-pivot-heat",
+    "data-grouped-tasks",
+    "data-key-value",
+    "data-timesheet",
+    "data-leaderboard-table",
+    "data-transactions",
+    "data-status-uptime"
+  ],
+  "links": {
+    "self": "layouts/data-grid-sticky.json",
+    "prompt": "prompts/data-grid-sticky.md",
+    "promptShort": "prompts/data-grid-sticky.short.md"
+  }
+}

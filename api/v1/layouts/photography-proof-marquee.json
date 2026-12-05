@@ -1,0 +1,78 @@
+{
+  "id": "photography-proof-marquee",
+  "name": "Ribbon of short reviews",
+  "family": "photography",
+  "category": "Photographers",
+  "group": "business",
+  "blurb": "A rating line, then a ribbon of one line reviews with stars and names sliding past in a loop; a swipeable row without motion. Made for photographers.",
+  "tags": [
+    "reviews",
+    "ribbon",
+    "marquee",
+    "quotes",
+    "motion",
+    "photography"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "photography-nav-bar",
+    "photography-nav-center",
+    "photography-hero-marquee",
+    "photography-hero-stamp",
+    "photography-hero-ticket",
+    "photography-hero-curtain",
+    "photography-hero-collage",
+    "photography-hero-status",
+    "photography-hero-stripes",
+    "photography-menu-ledger",
+    "photography-menu-picker",
+    "photography-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/photography-proof-marquee.json",
+    "prompt": "prompts/photography-proof-marquee.md",
+    "promptShort": "prompts/photography-proof-marquee.short.md"
+  }
+}

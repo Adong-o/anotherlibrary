@@ -1,0 +1,78 @@
+{
+  "id": "tutoring-team-spotlight",
+  "name": "Spotlight and the rest",
+  "family": "tutoring",
+  "category": "Tutoring and academies",
+  "group": "business",
+  "blurb": "One person gets the stage with a large portrait, a quote and their specialities; the others sit beside as a compact list. Made for tutoring and academies.",
+  "tags": [
+    "team",
+    "featured",
+    "portrait",
+    "quote",
+    "motion",
+    "tutoring"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tutoring-nav-bar",
+    "tutoring-nav-center",
+    "tutoring-hero-marquee",
+    "tutoring-hero-stamp",
+    "tutoring-hero-ticket",
+    "tutoring-hero-curtain",
+    "tutoring-hero-collage",
+    "tutoring-hero-status",
+    "tutoring-hero-stripes",
+    "tutoring-menu-ledger",
+    "tutoring-menu-picker",
+    "tutoring-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/tutoring-team-spotlight.json",
+    "prompt": "prompts/tutoring-team-spotlight.md",
+    "promptShort": "prompts/tutoring-team-spotlight.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "insurance-gallery-strip",
+  "name": "Film strip you can swipe",
+  "family": "insurance",
+  "category": "Insurance",
+  "group": "business",
+  "blurb": "A numbered strip of tall photographs with captions that scrolls sideways and snaps; each frame lifts and brightens as you reach it. Made for insurance.",
+  "tags": [
+    "gallery",
+    "strip",
+    "scroll-snap",
+    "lookbook",
+    "motion",
+    "insurance"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "insurance-nav-bar",
+    "insurance-nav-center",
+    "insurance-hero-marquee",
+    "insurance-hero-stamp",
+    "insurance-hero-ticket",
+    "insurance-hero-curtain",
+    "insurance-hero-collage",
+    "insurance-hero-status",
+    "insurance-hero-stripes",
+    "insurance-menu-ledger",
+    "insurance-menu-picker",
+    "insurance-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/insurance-gallery-strip.json",
+    "prompt": "prompts/insurance-gallery-strip.md",
+    "promptShort": "prompts/insurance-gallery-strip.short.md"
+  }
+}

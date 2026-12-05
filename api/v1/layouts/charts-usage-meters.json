@@ -1,0 +1,76 @@
+{
+  "id": "charts-usage-meters",
+  "name": "Usage meters with limits",
+  "family": "charts",
+  "category": "Charts and graphs",
+  "group": "components",
+  "blurb": "Plan usage as three thin meters whose fill and tinted track change with severity: accent while fine, warning near the limit and danger at the limit, each with an icon and a label so colour is never alone.",
+  "tags": [
+    "meter",
+    "usage",
+    "limits",
+    "status"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "charts-columns",
+    "charts-grouped",
+    "charts-line-area",
+    "charts-multi-line",
+    "charts-stacked-area",
+    "charts-bars-ranked",
+    "charts-bars-stacked",
+    "charts-donut",
+    "charts-heatmap",
+    "charts-scatter",
+    "charts-gauge",
+    "charts-bullet-goals"
+  ],
+  "links": {
+    "self": "layouts/charts-usage-meters.json",
+    "prompt": "prompts/charts-usage-meters.md",
+    "promptShort": "prompts/charts-usage-meters.short.md"
+  }
+}

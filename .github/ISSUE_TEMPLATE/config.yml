@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask or say hello
+    url: mailto:adongoabc@proton.me
+    about: Questions, ideas and anything that is not a bug or a design

@@ -1,0 +1,76 @@
+{
+  "id": "elements-divider-set",
+  "name": "Dividers",
+  "family": "elements",
+  "category": "UI elements",
+  "group": "components",
+  "blurb": "Six separators in one card: a hairline, a dashed rule, a rule with a centred or, a rule with a left label, a fading gradient line and vertical dividers between inline stats.",
+  "tags": [
+    "divider",
+    "separator",
+    "rule",
+    "label"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "elements-breadcrumb-chevron",
+    "elements-breadcrumb-collapsed",
+    "elements-loaders",
+    "elements-button-groups",
+    "elements-speed-dial",
+    "elements-bottom-nav",
+    "elements-tag-input",
+    "elements-keyboard-cheatsheet",
+    "elements-scroll-area",
+    "elements-status-dots",
+    "elements-flip-card",
+    "elements-resizable-split"
+  ],
+  "links": {
+    "self": "layouts/elements-divider-set.json",
+    "prompt": "prompts/elements-divider-set.md",
+    "promptShort": "prompts/elements-divider-set.short.md"
+  }
+}

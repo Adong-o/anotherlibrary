@@ -1,0 +1,67 @@
+{
+  "id": "video-centered-player",
+  "name": "Centered player with chapters",
+  "family": "video",
+  "category": "Video sections",
+  "group": "marketing",
+  "blurb": "A heading, a wide poster with a round play button and duration chip, and a row of chapter links with timestamps underneath. The classic product-film section, centered and calm.",
+  "tags": [
+    "player",
+    "poster",
+    "chapters",
+    "centered"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "video-split-copy",
+    "video-playlist",
+    "video-testimonial-trio"
+  ],
+  "links": {
+    "self": "layouts/video-centered-player.json",
+    "prompt": "prompts/video-centered-player.md",
+    "promptShort": "prompts/video-centered-player.short.md"
+  }
+}

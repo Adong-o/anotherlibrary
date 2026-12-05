@@ -1,0 +1,74 @@
+{
+  "id": "construction-hero-stats",
+  "name": "Photo with stat tiles",
+  "family": "construction",
+  "category": "Construction and trades",
+  "group": "business",
+  "blurb": "A dark site photo, a headline at the bottom left and four glass stat tiles that anchor the section.",
+  "tags": [
+    "photo",
+    "stats",
+    "glass",
+    "trust"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "construction-hero-photo",
+    "construction-hero-split",
+    "construction-hero-quote",
+    "construction-hero-mosaic",
+    "construction-hero-stripe",
+    "construction-services-cards",
+    "construction-services-split",
+    "construction-services-tiles",
+    "construction-services-tabs",
+    "construction-services-menu"
+  ],
+  "links": {
+    "self": "layouts/construction-hero-stats.json",
+    "prompt": "prompts/construction-hero-stats.md",
+    "promptShort": "prompts/construction-hero-stats.short.md"
+  }
+}

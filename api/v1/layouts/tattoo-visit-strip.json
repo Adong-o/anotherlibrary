@@ -1,0 +1,78 @@
+{
+  "id": "tattoo-visit-strip",
+  "name": "Three facts strip",
+  "family": "tattoo",
+  "category": "Tattoo studios",
+  "group": "business",
+  "blurb": "A slim band of three facts with icon tiles: opening hours, address and phone, each lifting slightly as the page loads. Made for tattoo studios.",
+  "tags": [
+    "visit",
+    "hours",
+    "strip",
+    "contact",
+    "compact",
+    "tattoo"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tattoo-nav-bar",
+    "tattoo-nav-center",
+    "tattoo-hero-marquee",
+    "tattoo-hero-stamp",
+    "tattoo-hero-ticket",
+    "tattoo-hero-curtain",
+    "tattoo-hero-collage",
+    "tattoo-hero-status",
+    "tattoo-hero-stripes",
+    "tattoo-menu-ledger",
+    "tattoo-menu-picker",
+    "tattoo-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/tattoo-visit-strip.json",
+    "prompt": "prompts/tattoo-visit-strip.md",
+    "promptShort": "prompts/tattoo-visit-strip.short.md"
+  }
+}

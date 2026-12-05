@@ -1,0 +1,81 @@
+{
+  "id": "realestate-search-listings",
+  "name": "Homes you can filter, with save hearts",
+  "family": "realestate",
+  "category": "Estate agents",
+  "group": "business",
+  "blurb": "Six property cards with a price, a status tag, bedrooms, bathrooms and size. Chips narrow the list to homes for sale, to let or sold, a heart saves a home, and each card opens a viewing request. Made for estate agents.",
+  "tags": [
+    "listings",
+    "real-estate",
+    "filters",
+    "cards",
+    "save",
+    "grid",
+    "interactive",
+    "motion",
+    "realestate"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "realestate-nav-bar",
+    "realestate-nav-center",
+    "realestate-hero-marquee",
+    "realestate-hero-stamp",
+    "realestate-hero-ticket",
+    "realestate-hero-curtain",
+    "realestate-hero-collage",
+    "realestate-hero-status",
+    "realestate-hero-stripes",
+    "realestate-menu-ledger",
+    "realestate-menu-picker",
+    "realestate-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/realestate-search-listings.json",
+    "prompt": "prompts/realestate-search-listings.md",
+    "promptShort": "prompts/realestate-search-listings.short.md"
+  }
+}

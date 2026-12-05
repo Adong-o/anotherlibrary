@@ -1,0 +1,78 @@
+{
+  "id": "outdoor-nav-bar",
+  "name": "Sticky bar with menu",
+  "family": "outdoor",
+  "category": "Outdoor and adventure",
+  "group": "business",
+  "blurb": "A sticky bar with the brand mark, section links that underline on hover, the phone number and a booking button; a menu drawer on phones. Made for outdoor and adventure.",
+  "tags": [
+    "navigation",
+    "sticky",
+    "header",
+    "menu",
+    "motion",
+    "outdoor"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "outdoor-nav-center",
+    "outdoor-hero-marquee",
+    "outdoor-hero-stamp",
+    "outdoor-hero-ticket",
+    "outdoor-hero-curtain",
+    "outdoor-hero-collage",
+    "outdoor-hero-status",
+    "outdoor-hero-stripes",
+    "outdoor-menu-ledger",
+    "outdoor-menu-picker",
+    "outdoor-menu-cards",
+    "outdoor-menu-board"
+  ],
+  "links": {
+    "self": "layouts/outdoor-nav-bar.json",
+    "prompt": "prompts/outdoor-nav-bar.md",
+    "promptShort": "prompts/outdoor-nav-bar.short.md"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "modal-preferences",
+  "name": "Notification preferences",
+  "family": "modal",
+  "category": "Modals and drawers",
+  "group": "components",
+  "blurb": "A settings dialog with four notification channels as switch rows (email, push, SMS, weekly digest), each with a one-line explanation, plus Cancel and Save preferences buttons.",
+  "tags": [
+    "dialog",
+    "settings",
+    "switch",
+    "notifications"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "modal-confirm",
+    "modal-form-create",
+    "modal-share",
+    "modal-upgrade",
+    "modal-lightbox",
+    "modal-delete-typed",
+    "modal-tour",
+    "modal-success",
+    "modal-subscribe-split",
+    "modal-action-sheet"
+  ],
+  "links": {
+    "self": "layouts/modal-preferences.json",
+    "prompt": "prompts/modal-preferences.md",
+    "promptShort": "prompts/modal-preferences.short.md"
+  }
+}

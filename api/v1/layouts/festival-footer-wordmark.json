@@ -1,0 +1,78 @@
+{
+  "id": "festival-footer-wordmark",
+  "name": "Footer with a giant wordmark",
+  "family": "festival",
+  "category": "Festivals and ticketing",
+  "group": "business",
+  "blurb": "Contact, hours and links in tidy columns above the shop's name set as a huge wordmark that rises into view and bleeds off the bottom edge. Made for festivals and ticketing.",
+  "tags": [
+    "footer",
+    "wordmark",
+    "columns",
+    "type",
+    "motion",
+    "festival"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "festival-nav-bar",
+    "festival-nav-center",
+    "festival-hero-marquee",
+    "festival-hero-stamp",
+    "festival-hero-ticket",
+    "festival-hero-curtain",
+    "festival-hero-collage",
+    "festival-hero-status",
+    "festival-hero-stripes",
+    "festival-menu-ledger",
+    "festival-menu-picker",
+    "festival-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/festival-footer-wordmark.json",
+    "prompt": "prompts/festival-footer-wordmark.md",
+    "promptShort": "prompts/festival-footer-wordmark.short.md"
+  }
+}

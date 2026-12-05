@@ -1,0 +1,72 @@
+{
+  "id": "codeui-quick-commands",
+  "name": "Quick commands list",
+  "family": "codeui",
+  "category": "Code blocks and terminals",
+  "group": "components",
+  "blurb": "A docs style list of common commands: a plain description on the left, the command in a mono chip on the right and a small copy button on each row. A paragraph above shows inline code and a keyboard key.",
+  "tags": [
+    "commands",
+    "inline-code",
+    "kbd",
+    "docs"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "codeui-code-block",
+    "codeui-terminal",
+    "codeui-install-tabs",
+    "codeui-diff",
+    "codeui-file-tabs",
+    "codeui-api-response",
+    "codeui-request-response",
+    "codeui-error-trace"
+  ],
+  "links": {
+    "self": "layouts/codeui-quick-commands.json",
+    "prompt": "prompts/codeui-quick-commands.md",
+    "promptShort": "prompts/codeui-quick-commands.short.md"
+  }
+}

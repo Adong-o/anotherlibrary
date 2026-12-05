@@ -1,0 +1,78 @@
+{
+  "id": "realestate-footer-wordmark",
+  "name": "Footer with a giant wordmark",
+  "family": "realestate",
+  "category": "Estate agents",
+  "group": "business",
+  "blurb": "Contact, hours and links in tidy columns above the shop's name set as a huge wordmark that rises into view and bleeds off the bottom edge. Made for estate agents.",
+  "tags": [
+    "footer",
+    "wordmark",
+    "columns",
+    "type",
+    "motion",
+    "realestate"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "realestate-nav-bar",
+    "realestate-nav-center",
+    "realestate-hero-marquee",
+    "realestate-hero-stamp",
+    "realestate-hero-ticket",
+    "realestate-hero-curtain",
+    "realestate-hero-collage",
+    "realestate-hero-status",
+    "realestate-hero-stripes",
+    "realestate-menu-ledger",
+    "realestate-menu-picker",
+    "realestate-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/realestate-footer-wordmark.json",
+    "prompt": "prompts/realestate-footer-wordmark.md",
+    "promptShort": "prompts/realestate-footer-wordmark.short.md"
+  }
+}

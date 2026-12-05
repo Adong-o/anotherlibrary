@@ -1,0 +1,78 @@
+{
+  "id": "film-nav-center",
+  "name": "Centered brand, split links",
+  "family": "film",
+  "category": "Film and video studios",
+  "group": "business",
+  "blurb": "The brand sits in the middle with three links on each side and a booking button on the far right; one tidy menu on a phone. Made for film and video studios.",
+  "tags": [
+    "navigation",
+    "centered",
+    "header",
+    "split",
+    "motion",
+    "film"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "film-nav-bar",
+    "film-hero-marquee",
+    "film-hero-stamp",
+    "film-hero-ticket",
+    "film-hero-curtain",
+    "film-hero-collage",
+    "film-hero-status",
+    "film-hero-stripes",
+    "film-menu-ledger",
+    "film-menu-picker",
+    "film-menu-cards",
+    "film-menu-board"
+  ],
+  "links": {
+    "self": "layouts/film-nav-center.json",
+    "prompt": "prompts/film-nav-center.md",
+    "promptShort": "prompts/film-nav-center.short.md"
+  }
+}

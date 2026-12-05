@@ -1,0 +1,69 @@
+{
+  "id": "team-hiring-split",
+  "name": "We are hiring split",
+  "family": "team",
+  "category": "Team",
+  "group": "marketing",
+  "blurb": "A short story with two numbers (people and countries) and an open-roles action on the left, a staggered mosaic of six portraits on the right. Doubles as a careers teaser.",
+  "tags": [
+    "hiring",
+    "mosaic",
+    "stats",
+    "careers"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "team-portrait-grid",
+    "team-circles",
+    "team-leadership",
+    "team-directory-rows",
+    "team-hover-overlay"
+  ],
+  "links": {
+    "self": "layouts/team-hiring-split.json",
+    "prompt": "prompts/team-hiring-split.md",
+    "promptShort": "prompts/team-hiring-split.short.md"
+  }
+}

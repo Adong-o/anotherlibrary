@@ -1,0 +1,78 @@
+{
+  "id": "accounting-team-spotlight",
+  "name": "Spotlight and the rest",
+  "family": "accounting",
+  "category": "Accounting and advisors",
+  "group": "business",
+  "blurb": "One person gets the stage with a large portrait, a quote and their specialities; the others sit beside as a compact list. Made for accounting and advisors.",
+  "tags": [
+    "team",
+    "featured",
+    "portrait",
+    "quote",
+    "motion",
+    "accounting"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "accounting-nav-bar",
+    "accounting-nav-center",
+    "accounting-hero-marquee",
+    "accounting-hero-stamp",
+    "accounting-hero-ticket",
+    "accounting-hero-curtain",
+    "accounting-hero-collage",
+    "accounting-hero-status",
+    "accounting-hero-stripes",
+    "accounting-menu-ledger",
+    "accounting-menu-picker",
+    "accounting-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/accounting-team-spotlight.json",
+    "prompt": "prompts/accounting-team-spotlight.md",
+    "promptShort": "prompts/accounting-team-spotlight.short.md"
+  }
+}

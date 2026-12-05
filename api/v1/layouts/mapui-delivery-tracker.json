@@ -1,0 +1,71 @@
+{
+  "id": "mapui-delivery-tracker",
+  "name": "Delivery tracker",
+  "family": "mapui",
+  "category": "Map panels",
+  "group": "components",
+  "blurb": "A live delivery screen: a map with the route, a pulsing courier marker and the destination, then an arrival time, the courier with message and call buttons and a four step progress line with the current step marked.",
+  "tags": [
+    "delivery",
+    "tracking",
+    "courier",
+    "progress"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "mapui-store-locator",
+    "mapui-place-card",
+    "mapui-directions",
+    "mapui-search-overlay",
+    "mapui-listing-map",
+    "mapui-location-card",
+    "mapui-coverage"
+  ],
+  "links": {
+    "self": "layouts/mapui-delivery-tracker.json",
+    "prompt": "prompts/mapui-delivery-tracker.md",
+    "promptShort": "prompts/mapui-delivery-tracker.short.md"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "charts-bullet-goals",
+  "name": "Bullet chart against targets",
+  "family": "charts",
+  "category": "Charts and graphs",
+  "group": "components",
+  "blurb": "Four targets as bullet bars: a thick accent bar for the actual, a thin ink tick for the goal, three quiet bands behind for poor, fair and good, and a label that says when a goal is reached.",
+  "tags": [
+    "bullet",
+    "targets",
+    "goals",
+    "kpi"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "charts-columns",
+    "charts-grouped",
+    "charts-line-area",
+    "charts-multi-line",
+    "charts-stacked-area",
+    "charts-bars-ranked",
+    "charts-bars-stacked",
+    "charts-donut",
+    "charts-heatmap",
+    "charts-scatter",
+    "charts-gauge",
+    "charts-usage-meters"
+  ],
+  "links": {
+    "self": "layouts/charts-bullet-goals.json",
+    "prompt": "prompts/charts-bullet-goals.md",
+    "promptShort": "prompts/charts-bullet-goals.short.md"
+  }
+}

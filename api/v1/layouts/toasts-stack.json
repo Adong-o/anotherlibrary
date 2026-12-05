@@ -1,0 +1,67 @@
+{
+  "id": "toasts-stack",
+  "name": "Stacked toasts with timers",
+  "family": "toasts",
+  "category": "Toasts and notices",
+  "group": "components",
+  "blurb": "Three stacked notifications (success, information and error) each with a close button and a thin countdown line along the bottom edge.",
+  "tags": [
+    "stack",
+    "timer",
+    "status"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "toasts-undo-progress",
+    "toasts-snackbar",
+    "toasts-rich",
+    "toasts-trigger"
+  ],
+  "links": {
+    "self": "layouts/toasts-stack.json",
+    "prompt": "prompts/toasts-stack.md",
+    "promptShort": "prompts/toasts-stack.short.md"
+  }
+}

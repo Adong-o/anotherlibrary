@@ -1,0 +1,72 @@
+{
+  "id": "search-multi-field",
+  "name": "Multi-field search bar",
+  "family": "search",
+  "category": "Search boxes",
+  "group": "components",
+  "blurb": "A search strip for jobs, homes or services: keyword, location and type fields with icons and visible labels, and a Search button. It is one row on wide screens and stacks on phones.",
+  "tags": [
+    "search",
+    "fields",
+    "jobs",
+    "listings"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "search-bar-pill",
+    "search-autocomplete",
+    "search-scoped-tabs",
+    "search-results-page",
+    "search-expandable",
+    "search-recent-trending",
+    "search-product-instant",
+    "search-docs-dialog"
+  ],
+  "links": {
+    "self": "layouts/search-multi-field.json",
+    "prompt": "prompts/search-multi-field.md",
+    "promptShort": "prompts/search-multi-field.short.md"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "construction-hero-mosaic",
+  "name": "Text with photo mosaic",
+  "family": "construction",
+  "category": "Construction and trades",
+  "group": "business",
+  "blurb": "Headline and actions beside a three-photo mosaic: one tall image and two stacked.",
+  "tags": [
+    "mosaic",
+    "gallery",
+    "photo",
+    "split"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "construction-hero-photo",
+    "construction-hero-split",
+    "construction-hero-quote",
+    "construction-hero-stats",
+    "construction-hero-stripe",
+    "construction-services-cards",
+    "construction-services-split",
+    "construction-services-tiles",
+    "construction-services-tabs",
+    "construction-services-menu"
+  ],
+  "links": {
+    "self": "layouts/construction-hero-mosaic.json",
+    "prompt": "prompts/construction-hero-mosaic.md",
+    "promptShort": "prompts/construction-hero-mosaic.short.md"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "banner-offer-countdown",
+  "name": "Promo strip with countdown",
+  "family": "banner",
+  "category": "Announcement bars and alerts",
+  "group": "marketing",
+  "blurb": "A dark promotional strip with the offer, a discount code chip and a three-part countdown (days, hours, minutes) beside a call to action. The numbers are static sample values you wire up.",
+  "tags": [
+    "promo",
+    "countdown",
+    "discount-code",
+    "sale"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "banner-top-announcement",
+    "banner-privacy-notice",
+    "banner-inline-alerts",
+    "banner-sale-photo"
+  ],
+  "links": {
+    "self": "layouts/banner-offer-countdown.json",
+    "prompt": "prompts/banner-offer-countdown.md",
+    "promptShort": "prompts/banner-offer-countdown.short.md"
+  }
+}

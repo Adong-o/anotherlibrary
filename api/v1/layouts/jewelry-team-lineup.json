@@ -1,0 +1,78 @@
+{
+  "id": "jewelry-team-lineup",
+  "name": "Line-up of big names",
+  "family": "jewelry",
+  "category": "Jewelers",
+  "group": "business",
+  "blurb": "The team set as huge names in a list; hovering a row slides it over, tints it and pops that person's portrait out beside the name. Made for jewelers.",
+  "tags": [
+    "team",
+    "typographic",
+    "hover",
+    "portraits",
+    "motion",
+    "jewelry"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "jewelry-nav-bar",
+    "jewelry-nav-center",
+    "jewelry-hero-marquee",
+    "jewelry-hero-stamp",
+    "jewelry-hero-ticket",
+    "jewelry-hero-curtain",
+    "jewelry-hero-collage",
+    "jewelry-hero-status",
+    "jewelry-hero-stripes",
+    "jewelry-menu-ledger",
+    "jewelry-menu-picker",
+    "jewelry-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/jewelry-team-lineup.json",
+    "prompt": "prompts/jewelry-team-lineup.md",
+    "promptShort": "prompts/jewelry-team-lineup.short.md"
+  }
+}

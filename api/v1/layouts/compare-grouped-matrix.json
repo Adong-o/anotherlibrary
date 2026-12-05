@@ -1,0 +1,68 @@
+{
+  "id": "compare-grouped-matrix",
+  "name": "Grouped plan matrix",
+  "family": "compare",
+  "category": "Comparison",
+  "group": "marketing",
+  "blurb": "Three plans across the top and capabilities grouped under Core, Security and Support, with a sticky first column so labels stay visible while the table scrolls sideways on phones.",
+  "tags": [
+    "matrix",
+    "grouped",
+    "sticky-column",
+    "plans"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "compare-us-vs-them",
+    "compare-before-after-cards",
+    "compare-photo-before-after",
+    "compare-pros-cons"
+  ],
+  "links": {
+    "self": "layouts/compare-grouped-matrix.json",
+    "prompt": "prompts/compare-grouped-matrix.md",
+    "promptShort": "prompts/compare-grouped-matrix.short.md"
+  }
+}

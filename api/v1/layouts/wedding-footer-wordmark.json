@@ -1,0 +1,78 @@
+{
+  "id": "wedding-footer-wordmark",
+  "name": "Footer with a giant wordmark",
+  "family": "wedding",
+  "category": "Weddings and events",
+  "group": "business",
+  "blurb": "Contact, hours and links in tidy columns above the shop's name set as a huge wordmark that rises into view and bleeds off the bottom edge. Made for weddings and events.",
+  "tags": [
+    "footer",
+    "wordmark",
+    "columns",
+    "type",
+    "motion",
+    "wedding"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "wedding-nav-bar",
+    "wedding-nav-center",
+    "wedding-hero-marquee",
+    "wedding-hero-stamp",
+    "wedding-hero-ticket",
+    "wedding-hero-curtain",
+    "wedding-hero-collage",
+    "wedding-hero-status",
+    "wedding-hero-stripes",
+    "wedding-menu-ledger",
+    "wedding-menu-picker",
+    "wedding-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/wedding-footer-wordmark.json",
+    "prompt": "prompts/wedding-footer-wordmark.md",
+    "promptShort": "prompts/wedding-footer-wordmark.short.md"
+  }
+}

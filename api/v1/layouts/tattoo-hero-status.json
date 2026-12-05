@@ -1,0 +1,78 @@
+{
+  "id": "tattoo-hero-status",
+  "name": "Editorial with live status",
+  "family": "tattoo",
+  "category": "Tattoo studios",
+  "group": "business",
+  "blurb": "A giant editorial headline with an open-now chip, then a letterboxed photo that drifts slowly under a row of numbers. Made for tattoo studios.",
+  "tags": [
+    "hero",
+    "editorial",
+    "status",
+    "letterbox",
+    "motion",
+    "tattoo"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tattoo-nav-bar",
+    "tattoo-nav-center",
+    "tattoo-hero-marquee",
+    "tattoo-hero-stamp",
+    "tattoo-hero-ticket",
+    "tattoo-hero-curtain",
+    "tattoo-hero-collage",
+    "tattoo-hero-stripes",
+    "tattoo-menu-ledger",
+    "tattoo-menu-picker",
+    "tattoo-menu-cards",
+    "tattoo-menu-board"
+  ],
+  "links": {
+    "self": "layouts/tattoo-hero-status.json",
+    "prompt": "prompts/tattoo-hero-status.md",
+    "promptShort": "prompts/tattoo-hero-status.short.md"
+  }
+}

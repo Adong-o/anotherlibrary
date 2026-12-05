@@ -1,0 +1,78 @@
+{
+  "id": "venue-proof-marquee",
+  "name": "Ribbon of short reviews",
+  "family": "venue",
+  "category": "Venues and coworking",
+  "group": "business",
+  "blurb": "A rating line, then a ribbon of one line reviews with stars and names sliding past in a loop; a swipeable row without motion. Made for venues and coworking.",
+  "tags": [
+    "reviews",
+    "ribbon",
+    "marquee",
+    "quotes",
+    "motion",
+    "venue"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "venue-nav-bar",
+    "venue-nav-center",
+    "venue-hero-marquee",
+    "venue-hero-stamp",
+    "venue-hero-ticket",
+    "venue-hero-curtain",
+    "venue-hero-collage",
+    "venue-hero-status",
+    "venue-hero-stripes",
+    "venue-menu-ledger",
+    "venue-menu-picker",
+    "venue-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/venue-proof-marquee.json",
+    "prompt": "prompts/venue-proof-marquee.md",
+    "promptShort": "prompts/venue-proof-marquee.short.md"
+  }
+}

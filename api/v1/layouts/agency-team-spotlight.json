@@ -1,0 +1,78 @@
+{
+  "id": "agency-team-spotlight",
+  "name": "Spotlight and the rest",
+  "family": "agency",
+  "category": "Creative agencies",
+  "group": "business",
+  "blurb": "One person gets the stage with a large portrait, a quote and their specialities; the others sit beside as a compact list. Made for creative agencies.",
+  "tags": [
+    "team",
+    "featured",
+    "portrait",
+    "quote",
+    "motion",
+    "agency"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "agency-nav-bar",
+    "agency-nav-center",
+    "agency-hero-marquee",
+    "agency-hero-stamp",
+    "agency-hero-ticket",
+    "agency-hero-curtain",
+    "agency-hero-collage",
+    "agency-hero-status",
+    "agency-hero-stripes",
+    "agency-menu-ledger",
+    "agency-menu-picker",
+    "agency-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/agency-team-spotlight.json",
+    "prompt": "prompts/agency-team-spotlight.md",
+    "promptShort": "prompts/agency-team-spotlight.short.md"
+  }
+}

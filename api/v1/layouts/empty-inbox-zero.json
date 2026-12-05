@@ -1,0 +1,74 @@
+{
+  "id": "empty-inbox-zero",
+  "name": "Inbox zero",
+  "family": "empty",
+  "category": "Empty and error states",
+  "group": "components",
+  "blurb": "A positive empty state for a cleared inbox: a green check with a ping ring, Inbox zero, one friendly sentence, three small stat tiles (cleared today, average reply, streak) and a link to the archive.",
+  "tags": [
+    "inbox-zero",
+    "success",
+    "stats",
+    "celebration"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "empty-404-numerals",
+    "empty-404-search",
+    "empty-404-photo",
+    "empty-maintenance",
+    "empty-500",
+    "empty-403",
+    "empty-offline",
+    "empty-blank-slate",
+    "empty-no-results",
+    "empty-link-expired"
+  ],
+  "links": {
+    "self": "layouts/empty-inbox-zero.json",
+    "prompt": "prompts/empty-inbox-zero.md",
+    "promptShort": "prompts/empty-inbox-zero.short.md"
+  }
+}

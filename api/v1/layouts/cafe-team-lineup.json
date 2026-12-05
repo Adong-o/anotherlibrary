@@ -1,0 +1,78 @@
+{
+  "id": "cafe-team-lineup",
+  "name": "Line-up of big names",
+  "family": "cafe",
+  "category": "Cafes and bakeries",
+  "group": "business",
+  "blurb": "The team set as huge names in a list; hovering a row slides it over, tints it and pops that person's portrait out beside the name. Made for cafes and bakeries.",
+  "tags": [
+    "team",
+    "typographic",
+    "hover",
+    "portraits",
+    "motion",
+    "cafe"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cafe-nav-bar",
+    "cafe-nav-center",
+    "cafe-hero-marquee",
+    "cafe-hero-stamp",
+    "cafe-hero-ticket",
+    "cafe-hero-curtain",
+    "cafe-hero-collage",
+    "cafe-hero-status",
+    "cafe-hero-stripes",
+    "cafe-menu-ledger",
+    "cafe-menu-picker",
+    "cafe-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/cafe-team-lineup.json",
+    "prompt": "prompts/cafe-team-lineup.md",
+    "promptShort": "prompts/cafe-team-lineup.short.md"
+  }
+}

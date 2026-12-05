@@ -1,0 +1,69 @@
+{
+  "id": "shop-nav-mega",
+  "name": "Header with a category mega menu",
+  "family": "shop-nav",
+  "category": "Shop headers",
+  "group": "commerce",
+  "blurb": "Brand, links, search and bag in one row. Point at or tab to Shop and a wide panel opens with categories, ways to shop and an accent coloured tile for what is new. On a phone it becomes a single menu.",
+  "tags": [
+    "header",
+    "mega-menu",
+    "dropdown",
+    "categories",
+    "bag",
+    "keyboard",
+    "mobile-menu"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "shop-nav-boutique",
+    "shop-nav-search"
+  ],
+  "links": {
+    "self": "layouts/shop-nav-mega.json",
+    "prompt": "prompts/shop-nav-mega.md",
+    "promptShort": "prompts/shop-nav-mega.short.md"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "bento-agent-flow",
+  "name": "An agent run, step by step",
+  "family": "bento",
+  "category": "Bento grids",
+  "group": "marketing",
+  "blurb": "A workflow tile where five connected steps light up one after another on a loop (trigger, search, draft, approve, send), beside a tools tile and a run log whose lines appear as the run goes. Vertical on phones.",
+  "tags": [
+    "agents",
+    "workflow",
+    "steps",
+    "log",
+    "automation"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bento-capabilities",
+    "bento-assistant-stream",
+    "bento-stats-mosaic",
+    "bento-prompt-wall",
+    "bento-model-compare",
+    "bento-orbit",
+    "bento-photo-mosaic"
+  ],
+  "links": {
+    "self": "layouts/bento-agent-flow.json",
+    "prompt": "prompts/bento-agent-flow.md",
+    "promptShort": "prompts/bento-agent-flow.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "wellness-book-form",
+  "name": "Booking form with steps",
+  "family": "wellness",
+  "category": "Health, beauty and fitness",
+  "group": "business",
+  "blurb": "A short request form with a service picker, time chips and notes beside the four steps of what happens next; it opens an email to the business. Made for health, beauty and fitness.",
+  "tags": [
+    "booking",
+    "form",
+    "steps",
+    "contact",
+    "motion",
+    "wellness"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "wellness-nav-bar",
+    "wellness-nav-center",
+    "wellness-hero-marquee",
+    "wellness-hero-stamp",
+    "wellness-hero-ticket",
+    "wellness-hero-curtain",
+    "wellness-hero-collage",
+    "wellness-hero-status",
+    "wellness-hero-stripes",
+    "wellness-menu-ledger",
+    "wellness-menu-picker",
+    "wellness-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/wellness-book-form.json",
+    "prompt": "prompts/wellness-book-form.md",
+    "promptShort": "prompts/wellness-book-form.short.md"
+  }
+}

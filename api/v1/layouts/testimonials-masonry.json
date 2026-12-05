@@ -1,0 +1,71 @@
+{
+  "id": "testimonials-masonry",
+  "name": "Masonry wall",
+  "family": "testimonials",
+  "category": "Testimonials",
+  "group": "marketing",
+  "blurb": "A wall of six quotes of different lengths laid out in CSS columns: one column on phones, two on tablets, three on desktop, each card kept whole. Feels like real, unedited feedback.",
+  "tags": [
+    "masonry",
+    "columns",
+    "wall",
+    "varied-length"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "testimonials-big-quote",
+    "testimonials-three-cards",
+    "testimonials-marquee",
+    "testimonials-video",
+    "testimonials-carousel",
+    "testimonials-rating-list",
+    "testimonials-metric-strip"
+  ],
+  "links": {
+    "self": "layouts/testimonials-masonry.json",
+    "prompt": "prompts/testimonials-masonry.md",
+    "promptShort": "prompts/testimonials-masonry.short.md"
+  }
+}

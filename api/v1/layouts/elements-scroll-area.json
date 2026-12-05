@@ -1,0 +1,76 @@
+{
+  "id": "elements-scroll-area",
+  "name": "Scroll area",
+  "family": "elements",
+  "category": "UI elements",
+  "group": "components",
+  "blurb": "A fixed-height scrolling list with a slim themed scrollbar, a sticky heading and keyboard focus on the region itself, so people without a mouse can scroll it. Twelve release-note rows inside.",
+  "tags": [
+    "scroll",
+    "list",
+    "sticky",
+    "scrollbar"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "elements-breadcrumb-chevron",
+    "elements-breadcrumb-collapsed",
+    "elements-divider-set",
+    "elements-loaders",
+    "elements-button-groups",
+    "elements-speed-dial",
+    "elements-bottom-nav",
+    "elements-tag-input",
+    "elements-keyboard-cheatsheet",
+    "elements-status-dots",
+    "elements-flip-card",
+    "elements-resizable-split"
+  ],
+  "links": {
+    "self": "layouts/elements-scroll-area.json",
+    "prompt": "prompts/elements-scroll-area.md",
+    "promptShort": "prompts/elements-scroll-area.short.md"
+  }
+}

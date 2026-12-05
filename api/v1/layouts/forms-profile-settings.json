@@ -1,0 +1,71 @@
+{
+  "id": "forms-profile-settings",
+  "name": "Profile settings form",
+  "family": "forms",
+  "category": "Forms and inputs",
+  "group": "components",
+  "blurb": "A settings card with a photo changer, first and last name, a username with a fixed prefix, a locked verified email, a bio with a character hint, a time zone select and Cancel and Save buttons.",
+  "tags": [
+    "settings",
+    "profile",
+    "avatar",
+    "input-group"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "forms-wizard-steps",
+    "forms-checkout-details",
+    "forms-survey-scale",
+    "forms-inline-edit",
+    "forms-feedback-faces",
+    "forms-booking-request",
+    "forms-onboarding-checklist"
+  ],
+  "links": {
+    "self": "layouts/forms-profile-settings.json",
+    "prompt": "prompts/forms-profile-settings.md",
+    "promptShort": "prompts/forms-profile-settings.short.md"
+  }
+}

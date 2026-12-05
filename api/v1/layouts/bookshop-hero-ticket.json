@@ -1,0 +1,78 @@
+{
+  "id": "bookshop-hero-ticket",
+  "name": "Booking ticket",
+  "family": "bookshop",
+  "category": "Bookshops and libraries",
+  "group": "business",
+  "blurb": "The hero is a ticket: a photo and headline on one side, next free times and a price on the stub, split by a perforation. Made for bookshops and libraries.",
+  "tags": [
+    "hero",
+    "ticket",
+    "booking",
+    "slots",
+    "motion",
+    "bookshop"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bookshop-nav-bar",
+    "bookshop-nav-center",
+    "bookshop-hero-marquee",
+    "bookshop-hero-stamp",
+    "bookshop-hero-curtain",
+    "bookshop-hero-collage",
+    "bookshop-hero-status",
+    "bookshop-hero-stripes",
+    "bookshop-menu-ledger",
+    "bookshop-menu-picker",
+    "bookshop-menu-cards",
+    "bookshop-menu-board"
+  ],
+  "links": {
+    "self": "layouts/bookshop-hero-ticket.json",
+    "prompt": "prompts/bookshop-hero-ticket.md",
+    "promptShort": "prompts/bookshop-hero-ticket.short.md"
+  }
+}

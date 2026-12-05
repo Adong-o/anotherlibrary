@@ -1,0 +1,78 @@
+{
+  "id": "insurance-faq-two",
+  "name": "Questions with a contact card",
+  "family": "insurance",
+  "category": "Insurance",
+  "group": "business",
+  "blurb": "Four plain answers in an accordion beside a card with the phone number, email and the time we usually reply. Made for insurance.",
+  "tags": [
+    "faq",
+    "accordion",
+    "contact",
+    "details",
+    "motion",
+    "insurance"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "insurance-nav-bar",
+    "insurance-nav-center",
+    "insurance-hero-marquee",
+    "insurance-hero-stamp",
+    "insurance-hero-ticket",
+    "insurance-hero-curtain",
+    "insurance-hero-collage",
+    "insurance-hero-status",
+    "insurance-hero-stripes",
+    "insurance-menu-ledger",
+    "insurance-menu-picker",
+    "insurance-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/insurance-faq-two.json",
+    "prompt": "prompts/insurance-faq-two.md",
+    "promptShort": "prompts/insurance-faq-two.short.md"
+  }
+}

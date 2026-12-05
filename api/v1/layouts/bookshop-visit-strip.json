@@ -1,0 +1,78 @@
+{
+  "id": "bookshop-visit-strip",
+  "name": "Three facts strip",
+  "family": "bookshop",
+  "category": "Bookshops and libraries",
+  "group": "business",
+  "blurb": "A slim band of three facts with icon tiles: opening hours, address and phone, each lifting slightly as the page loads. Made for bookshops and libraries.",
+  "tags": [
+    "visit",
+    "hours",
+    "strip",
+    "contact",
+    "compact",
+    "bookshop"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bookshop-nav-bar",
+    "bookshop-nav-center",
+    "bookshop-hero-marquee",
+    "bookshop-hero-stamp",
+    "bookshop-hero-ticket",
+    "bookshop-hero-curtain",
+    "bookshop-hero-collage",
+    "bookshop-hero-status",
+    "bookshop-hero-stripes",
+    "bookshop-menu-ledger",
+    "bookshop-menu-picker",
+    "bookshop-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/bookshop-visit-strip.json",
+    "prompt": "prompts/bookshop-visit-strip.md",
+    "promptShort": "prompts/bookshop-visit-strip.short.md"
+  }
+}

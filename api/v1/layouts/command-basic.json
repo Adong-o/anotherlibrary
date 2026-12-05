@@ -1,0 +1,71 @@
+{
+  "id": "command-basic",
+  "name": "Command palette",
+  "family": "command",
+  "category": "Command palettes",
+  "group": "components",
+  "blurb": "A clean command palette: a search field, two grouped lists (suggestions and actions) with icons, the first row highlighted, and a footer that teaches the keyboard shortcuts.",
+  "tags": [
+    "palette",
+    "search",
+    "groups",
+    "keyboard"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "command-shortcuts",
+    "command-preview-pane",
+    "command-nested",
+    "command-ask-ai",
+    "command-recents",
+    "command-workspace-switcher",
+    "command-dialog"
+  ],
+  "links": {
+    "self": "layouts/command-basic.json",
+    "prompt": "prompts/command-basic.md",
+    "promptShort": "prompts/command-basic.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "conference-menu-ledger",
+  "name": "Price ledger with leaders",
+  "family": "conference",
+  "category": "Conferences and meetups",
+  "group": "business",
+  "blurb": "A two column price list in the style of a printed menu: names, dotted leaders, prices and a line of detail, with each row drawing in. Made for conferences and meetups.",
+  "tags": [
+    "services",
+    "prices",
+    "menu",
+    "ledger",
+    "motion",
+    "conference"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "conference-nav-bar",
+    "conference-nav-center",
+    "conference-hero-marquee",
+    "conference-hero-stamp",
+    "conference-hero-ticket",
+    "conference-hero-curtain",
+    "conference-hero-collage",
+    "conference-hero-status",
+    "conference-hero-stripes",
+    "conference-menu-picker",
+    "conference-menu-cards",
+    "conference-menu-board"
+  ],
+  "links": {
+    "self": "layouts/conference-menu-ledger.json",
+    "prompt": "prompts/conference-menu-ledger.md",
+    "promptShort": "prompts/conference-menu-ledger.short.md"
+  }
+}

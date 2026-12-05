@@ -1,0 +1,79 @@
+{
+  "id": "portfolio-resume-sheet",
+  "name": "Resume sheet",
+  "family": "portfolio",
+  "category": "Portfolio and personal",
+  "group": "business",
+  "blurb": "A resume laid out like a sheet of paper: name and contact line on top, skills, languages and education in a narrow column, experience in the wide one. Sections rise in one by one, with a turning \"available\" stamp.",
+  "tags": [
+    "resume",
+    "cv",
+    "experience",
+    "skills",
+    "paper",
+    "two-column",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "portfolio-nav-pill",
+    "portfolio-nav-index",
+    "portfolio-hero-giant",
+    "portfolio-hero-roles",
+    "portfolio-hero-card",
+    "portfolio-hero-terminal",
+    "portfolio-work-index",
+    "portfolio-work-grid",
+    "portfolio-work-rail",
+    "portfolio-work-case",
+    "portfolio-about-sticky",
+    "portfolio-about-timeline"
+  ],
+  "links": {
+    "self": "layouts/portfolio-resume-sheet.json",
+    "prompt": "prompts/portfolio-resume-sheet.md",
+    "promptShort": "prompts/portfolio-resume-sheet.short.md"
+  }
+}

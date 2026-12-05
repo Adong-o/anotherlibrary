@@ -1,0 +1,72 @@
+{
+  "id": "sidebars-collapsible",
+  "name": "Collapsible group sidebar",
+  "family": "sidebars",
+  "category": "Sidebars",
+  "group": "components",
+  "blurb": "A sidebar with expandable groups for projects, team and settings. Each group is a native details element, only one stays open at a time, and the chevron turns as it opens. Sub links keep a thin guide line.",
+  "tags": [
+    "sidebar",
+    "collapsible",
+    "details",
+    "groups"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "sidebars-nav-basic",
+    "sidebars-icon-rail",
+    "sidebars-workspace",
+    "sidebars-docs",
+    "sidebars-settings",
+    "sidebars-mail-folders",
+    "sidebars-two-level",
+    "sidebars-details"
+  ],
+  "links": {
+    "self": "layouts/sidebars-collapsible.json",
+    "prompt": "prompts/sidebars-collapsible.md",
+    "promptShort": "prompts/sidebars-collapsible.short.md"
+  }
+}

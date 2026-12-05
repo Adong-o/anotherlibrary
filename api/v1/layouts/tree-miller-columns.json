@@ -1,0 +1,71 @@
+{
+  "id": "tree-miller-columns",
+  "name": "Miller columns browser",
+  "family": "tree",
+  "category": "Trees and file lists",
+  "group": "components",
+  "blurb": "A column browser in the style of a file manager: folders on the left, projects in the middle and files on the right, with the chosen row tinted in each column. Swipeable columns on a phone, three at once on a wide screen.",
+  "tags": [
+    "columns",
+    "browser",
+    "drill-down",
+    "finder"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tree-file-explorer",
+    "tree-category-picker",
+    "tree-outline-nav",
+    "tree-folder-picker",
+    "tree-org-chart",
+    "tree-nested-checklist",
+    "tree-page-tree"
+  ],
+  "links": {
+    "self": "layouts/tree-miller-columns.json",
+    "prompt": "prompts/tree-miller-columns.md",
+    "promptShort": "prompts/tree-miller-columns.short.md"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "mapui-listing-map",
+  "name": "Listings map with price tags",
+  "family": "mapui",
+  "category": "Map panels",
+  "group": "components",
+  "blurb": "A property map: four price tags on the map and a listing card at the bottom. Pick a tag and the card changes to that home, with its photo, price, beds, baths and address. Tags are radios, so no script.",
+  "tags": [
+    "real-estate",
+    "price-tags",
+    "listing",
+    "map"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "mapui-store-locator",
+    "mapui-place-card",
+    "mapui-directions",
+    "mapui-delivery-tracker",
+    "mapui-search-overlay",
+    "mapui-location-card",
+    "mapui-coverage"
+  ],
+  "links": {
+    "self": "layouts/mapui-listing-map.json",
+    "prompt": "prompts/mapui-listing-map.md",
+    "promptShort": "prompts/mapui-listing-map.short.md"
+  }
+}

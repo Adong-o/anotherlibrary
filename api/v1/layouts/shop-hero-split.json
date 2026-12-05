@@ -1,0 +1,69 @@
+{
+  "id": "shop-hero-split",
+  "name": "Two doors into the shop",
+  "family": "shop",
+  "category": "Shop and e-commerce",
+  "group": "commerce",
+  "blurb": "A big title row and two tall photograph tiles, one for each side of the range, with huge type and an arrow that slides on hover; a slow ticker of shop promises runs along the bottom.",
+  "tags": [
+    "hero",
+    "split",
+    "tiles",
+    "categories",
+    "ticker",
+    "photo",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "shop-hero-spotlight",
+    "shop-hero-rail"
+  ],
+  "links": {
+    "self": "layouts/shop-hero-split.json",
+    "prompt": "prompts/shop-hero-split.md",
+    "promptShort": "prompts/shop-hero-split.short.md"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "cta-two-paths",
+  "name": "Self-serve or talk to sales",
+  "family": "cta",
+  "category": "Call to action",
+  "group": "marketing",
+  "blurb": "Two equal cards that split the decision: start on your own with a checklist and a primary button, or book time with the team. The second card is tinted so the paths read as distinct.",
+  "tags": [
+    "two-cards",
+    "sales",
+    "self-serve",
+    "checklist"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cta-centered-band",
+    "cta-split-card",
+    "cta-inline-email",
+    "cta-big-type",
+    "cta-with-mock",
+    "cta-photo-full",
+    "cta-social-proof"
+  ],
+  "links": {
+    "self": "layouts/cta-two-paths.json",
+    "prompt": "prompts/cta-two-paths.md",
+    "promptShort": "prompts/cta-two-paths.short.md"
+  }
+}

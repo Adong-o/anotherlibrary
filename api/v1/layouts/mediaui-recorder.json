@@ -1,0 +1,71 @@
+{
+  "id": "mediaui-recorder",
+  "name": "Voice recorder",
+  "family": "mediaui",
+  "category": "Media players",
+  "group": "components",
+  "blurb": "A recording screen: a pulsing red Recording label, a large timer, a live waveform that moves, and three controls (discard, a big stop button and pause). Centred, and comfortable on a phone.",
+  "tags": [
+    "recorder",
+    "microphone",
+    "waveform",
+    "timer"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "mediaui-audio-player",
+    "mediaui-mini-player",
+    "mediaui-video-player",
+    "mediaui-podcast-episode",
+    "mediaui-playlist",
+    "mediaui-voice-message",
+    "mediaui-video-cards"
+  ],
+  "links": {
+    "self": "layouts/mediaui-recorder.json",
+    "prompt": "prompts/mediaui-recorder.md",
+    "promptShort": "prompts/mediaui-recorder.short.md"
+  }
+}

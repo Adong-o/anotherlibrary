@@ -1,0 +1,78 @@
+{
+  "id": "bookshop-menu-flash",
+  "name": "Flash sheet of tilted tiles",
+  "family": "bookshop",
+  "category": "Bookshops and libraries",
+  "group": "business",
+  "blurb": "A sheet of tiles pinned at slight angles, each with a numbered photo, a name and a price tag, that straighten and lift on hover. Made for bookshops and libraries.",
+  "tags": [
+    "catalogue",
+    "tiles",
+    "photos",
+    "tilt",
+    "motion",
+    "bookshop"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bookshop-nav-bar",
+    "bookshop-nav-center",
+    "bookshop-hero-marquee",
+    "bookshop-hero-stamp",
+    "bookshop-hero-ticket",
+    "bookshop-hero-curtain",
+    "bookshop-hero-collage",
+    "bookshop-hero-status",
+    "bookshop-hero-stripes",
+    "bookshop-menu-ledger",
+    "bookshop-menu-picker",
+    "bookshop-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/bookshop-menu-flash.json",
+    "prompt": "prompts/bookshop-menu-flash.md",
+    "promptShort": "prompts/bookshop-menu-flash.short.md"
+  }
+}

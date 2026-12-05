@@ -1,0 +1,68 @@
+{
+  "id": "tables-selectable",
+  "name": "Selectable rows with bulk actions",
+  "family": "tables",
+  "category": "Tables",
+  "group": "components",
+  "blurb": "Rows with checkboxes and a select-all header: ticking any row highlights it and reveals a bulk action bar, all handled by :has() with no script.",
+  "tags": [
+    "checkbox",
+    "bulk",
+    "selection"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tables-basic",
+    "tables-people",
+    "tables-stacked",
+    "tables-sortable",
+    "tables-financial"
+  ],
+  "links": {
+    "self": "layouts/tables-selectable.json",
+    "prompt": "prompts/tables-selectable.md",
+    "promptShort": "prompts/tables-selectable.short.md"
+  }
+}

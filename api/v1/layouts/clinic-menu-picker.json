@@ -1,0 +1,78 @@
+{
+  "id": "clinic-menu-picker",
+  "name": "Pick a service, see the detail",
+  "family": "clinic",
+  "category": "Clinics and doctors",
+  "group": "business",
+  "blurb": "A list of services on one side and a photo, price, length and booking link for the chosen one on the other, switched with no script. Made for clinics and doctors.",
+  "tags": [
+    "services",
+    "picker",
+    "radio",
+    "photo",
+    "motion",
+    "clinic"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "clinic-nav-bar",
+    "clinic-nav-center",
+    "clinic-hero-marquee",
+    "clinic-hero-stamp",
+    "clinic-hero-ticket",
+    "clinic-hero-curtain",
+    "clinic-hero-collage",
+    "clinic-hero-status",
+    "clinic-hero-stripes",
+    "clinic-menu-ledger",
+    "clinic-menu-cards",
+    "clinic-menu-board"
+  ],
+  "links": {
+    "self": "layouts/clinic-menu-picker.json",
+    "prompt": "prompts/clinic-menu-picker.md",
+    "promptShort": "prompts/clinic-menu-picker.short.md"
+  }
+}

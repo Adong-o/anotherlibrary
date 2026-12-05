@@ -1,0 +1,72 @@
+{
+  "id": "buttons-states",
+  "name": "Interaction states",
+  "family": "buttons",
+  "category": "Buttons and links",
+  "group": "components",
+  "blurb": "Default, hover, focus, pressed, disabled and loading states of primary, secondary and ghost buttons side by side, so every state can be checked at a glance.",
+  "tags": [
+    "states",
+    "loading",
+    "disabled",
+    "focus"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "buttons-variants",
+    "buttons-icons",
+    "buttons-groups",
+    "buttons-sign-in",
+    "buttons-cta-pairs",
+    "buttons-floating",
+    "buttons-toggle",
+    "buttons-links"
+  ],
+  "links": {
+    "self": "layouts/buttons-states.json",
+    "prompt": "prompts/buttons-states.md",
+    "promptShort": "prompts/buttons-states.short.md"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "logos-grid-bordered",
+  "name": "Bordered grid",
+  "family": "logos",
+  "category": "Logo clouds",
+  "group": "marketing",
+  "blurb": "Six logos in cells divided by hairlines, two across on phones and three on tablets. Reads as a confident customer wall without any cards or shadows.",
+  "tags": [
+    "grid",
+    "bordered",
+    "cells",
+    "customers"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "logos-strip",
+    "logos-marquee",
+    "logos-caption-split",
+    "logos-stat-centered"
+  ],
+  "links": {
+    "self": "layouts/logos-grid-bordered.json",
+    "prompt": "prompts/logos-grid-bordered.md",
+    "promptShort": "prompts/logos-grid-bordered.short.md"
+  }
+}

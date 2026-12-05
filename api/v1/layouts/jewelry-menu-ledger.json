@@ -1,0 +1,78 @@
+{
+  "id": "jewelry-menu-ledger",
+  "name": "Price ledger with leaders",
+  "family": "jewelry",
+  "category": "Jewelers",
+  "group": "business",
+  "blurb": "A two column price list in the style of a printed menu: names, dotted leaders, prices and a line of detail, with each row drawing in. Made for jewelers.",
+  "tags": [
+    "services",
+    "prices",
+    "menu",
+    "ledger",
+    "motion",
+    "jewelry"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "jewelry-nav-bar",
+    "jewelry-nav-center",
+    "jewelry-hero-marquee",
+    "jewelry-hero-stamp",
+    "jewelry-hero-ticket",
+    "jewelry-hero-curtain",
+    "jewelry-hero-collage",
+    "jewelry-hero-status",
+    "jewelry-hero-stripes",
+    "jewelry-menu-picker",
+    "jewelry-menu-cards",
+    "jewelry-menu-board"
+  ],
+  "links": {
+    "self": "layouts/jewelry-menu-ledger.json",
+    "prompt": "prompts/jewelry-menu-ledger.md",
+    "promptShort": "prompts/jewelry-menu-ledger.short.md"
+  }
+}

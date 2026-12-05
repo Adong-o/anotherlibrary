@@ -1,0 +1,68 @@
+{
+  "id": "toggles-checkbox-group",
+  "name": "Checkbox group with descriptions",
+  "family": "toggles",
+  "category": "Toggles and checkboxes",
+  "group": "components",
+  "blurb": "A fieldset of custom checkboxes with titles and descriptions, a mixed select-all row on top and clear checked, unchecked and focus states.",
+  "tags": [
+    "checkbox",
+    "group",
+    "fieldset"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "toggles-switch-list",
+    "toggles-switch-styles",
+    "toggles-radio-cards",
+    "toggles-radio-list",
+    "toggles-chips"
+  ],
+  "links": {
+    "self": "layouts/toggles-checkbox-group.json",
+    "prompt": "prompts/toggles-checkbox-group.md",
+    "promptShort": "prompts/toggles-checkbox-group.short.md"
+  }
+}

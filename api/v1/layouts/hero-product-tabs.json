@@ -1,0 +1,75 @@
+{
+  "id": "hero-product-tabs",
+  "name": "Product tour with tabs",
+  "family": "hero",
+  "category": "Hero sections",
+  "group": "marketing",
+  "blurb": "Headline and actions above a tabbed product tour: three pill tabs switch between a dashboard, a report and a board screen, cropped at the fold. Tabs work without JavaScript.",
+  "tags": [
+    "product",
+    "tabs",
+    "screens",
+    "css-only"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "hero-centered",
+    "hero-split-photo",
+    "hero-photo-full",
+    "hero-editorial-type",
+    "hero-search",
+    "hero-waitlist-card",
+    "hero-app-phone",
+    "hero-video",
+    "hero-bento",
+    "hero-collage",
+    "hero-developer"
+  ],
+  "links": {
+    "self": "layouts/hero-product-tabs.json",
+    "prompt": "prompts/hero-product-tabs.md",
+    "promptShort": "prompts/hero-product-tabs.short.md"
+  }
+}

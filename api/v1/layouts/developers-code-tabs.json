@@ -1,0 +1,72 @@
+{
+  "id": "developers-code-tabs",
+  "name": "One call, in four languages",
+  "family": "developers",
+  "category": "Developer sections",
+  "group": "marketing",
+  "blurb": "A point list and a link beside a dark code window with TypeScript, Python, Go and curl tabs. Each tab shows a real, coloured sample with line numbers that fade in one after another every time you switch.",
+  "tags": [
+    "sdk",
+    "code",
+    "tabs",
+    "languages",
+    "example"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "developers-install-terminal",
+    "developers-request-response",
+    "developers-sdk-grid",
+    "developers-changelog",
+    "developers-benchmarks",
+    "developers-live-feed",
+    "developers-status-uptime"
+  ],
+  "links": {
+    "self": "layouts/developers-code-tabs.json",
+    "prompt": "prompts/developers-code-tabs.md",
+    "promptShort": "prompts/developers-code-tabs.short.md"
+  }
+}

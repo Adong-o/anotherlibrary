@@ -1,0 +1,72 @@
+{
+  "id": "pickers-week-strip",
+  "name": "Week strip",
+  "family": "pickers",
+  "category": "Date and time pickers",
+  "group": "components",
+  "blurb": "A two-week date strip that scrolls sideways with snap points: weekday, date and a small dot on days with events, today marked, the chosen day filled, and the day agenda listed underneath.",
+  "tags": [
+    "date",
+    "strip",
+    "agenda",
+    "scroll-snap"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pickers-calendar-month",
+    "pickers-stay-range",
+    "pickers-time-slots",
+    "pickers-month-year",
+    "pickers-emoji-grid",
+    "pickers-people-multiselect",
+    "pickers-timezone-list",
+    "pickers-date-fields"
+  ],
+  "links": {
+    "self": "layouts/pickers-week-strip.json",
+    "prompt": "prompts/pickers-week-strip.md",
+    "promptShort": "prompts/pickers-week-strip.short.md"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "tooltips-basic",
+  "name": "Four positions",
+  "family": "tooltips",
+  "category": "Tooltips and popovers",
+  "group": "components",
+  "blurb": "Dark tooltip bubbles with a small arrow on the top, right, bottom and left of an icon button, shown on hover and keyboard focus and linked with aria-describedby.",
+  "tags": [
+    "positions",
+    "arrow",
+    "basic"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tooltips-hover-card",
+    "tooltips-field-help",
+    "tooltips-shortcuts",
+    "tooltips-chart"
+  ],
+  "links": {
+    "self": "layouts/tooltips-basic.json",
+    "prompt": "prompts/tooltips-basic.md",
+    "promptShort": "prompts/tooltips-basic.short.md"
+  }
+}

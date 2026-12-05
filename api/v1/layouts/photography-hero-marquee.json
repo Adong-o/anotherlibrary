@@ -1,0 +1,78 @@
+{
+  "id": "photography-hero-marquee",
+  "name": "Poster with ticker",
+  "family": "photography",
+  "category": "Photographers",
+  "group": "business",
+  "blurb": "A poster headline that rises word by word beside two overlapping photos, with a ticker of the services scrolling underneath. Made for photographers.",
+  "tags": [
+    "hero",
+    "ticker",
+    "poster",
+    "photos",
+    "motion",
+    "photography"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "photography-nav-bar",
+    "photography-nav-center",
+    "photography-hero-stamp",
+    "photography-hero-ticket",
+    "photography-hero-curtain",
+    "photography-hero-collage",
+    "photography-hero-status",
+    "photography-hero-stripes",
+    "photography-menu-ledger",
+    "photography-menu-picker",
+    "photography-menu-cards",
+    "photography-menu-board"
+  ],
+  "links": {
+    "self": "layouts/photography-hero-marquee.json",
+    "prompt": "prompts/photography-hero-marquee.md",
+    "promptShort": "prompts/photography-hero-marquee.short.md"
+  }
+}

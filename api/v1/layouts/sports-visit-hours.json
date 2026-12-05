@@ -1,0 +1,78 @@
+{
+  "id": "sports-visit-hours",
+  "name": "Find us: map and hours",
+  "family": "sports",
+  "category": "Sports clubs",
+  "group": "business",
+  "blurb": "An illustrated street map with a pulsing pin on one side and the address, opening hours and ways to get in touch on the other. Made for sports clubs.",
+  "tags": [
+    "visit",
+    "map",
+    "hours",
+    "contact",
+    "motion",
+    "sports"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "sports-nav-bar",
+    "sports-nav-center",
+    "sports-hero-marquee",
+    "sports-hero-stamp",
+    "sports-hero-ticket",
+    "sports-hero-curtain",
+    "sports-hero-collage",
+    "sports-hero-status",
+    "sports-hero-stripes",
+    "sports-menu-ledger",
+    "sports-menu-picker",
+    "sports-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/sports-visit-hours.json",
+    "prompt": "prompts/sports-visit-hours.md",
+    "promptShort": "prompts/sports-visit-hours.short.md"
+  }
+}

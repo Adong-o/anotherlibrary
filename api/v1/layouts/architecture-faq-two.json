@@ -1,0 +1,78 @@
+{
+  "id": "architecture-faq-two",
+  "name": "Questions with a contact card",
+  "family": "architecture",
+  "category": "Architecture and interiors",
+  "group": "business",
+  "blurb": "Four plain answers in an accordion beside a card with the phone number, email and the time we usually reply. Made for architecture and interiors.",
+  "tags": [
+    "faq",
+    "accordion",
+    "contact",
+    "details",
+    "motion",
+    "architecture"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "architecture-nav-bar",
+    "architecture-nav-center",
+    "architecture-hero-marquee",
+    "architecture-hero-stamp",
+    "architecture-hero-ticket",
+    "architecture-hero-curtain",
+    "architecture-hero-collage",
+    "architecture-hero-status",
+    "architecture-hero-stripes",
+    "architecture-menu-ledger",
+    "architecture-menu-picker",
+    "architecture-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/architecture-faq-two.json",
+    "prompt": "prompts/architecture-faq-two.md",
+    "promptShort": "prompts/architecture-faq-two.short.md"
+  }
+}

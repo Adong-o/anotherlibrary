@@ -1,0 +1,67 @@
+{
+  "id": "tooltips-hover-card",
+  "name": "Profile hover card",
+  "family": "tooltips",
+  "category": "Tooltips and popovers",
+  "group": "components",
+  "blurb": "A rich card that opens under a person link: portrait, name, role, a short bio and two counters, in a surface with a soft shadow that appears on hover and focus.",
+  "tags": [
+    "hover-card",
+    "profile",
+    "rich"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tooltips-basic",
+    "tooltips-field-help",
+    "tooltips-shortcuts",
+    "tooltips-chart"
+  ],
+  "links": {
+    "self": "layouts/tooltips-hover-card.json",
+    "prompt": "prompts/tooltips-hover-card.md",
+    "promptShort": "prompts/tooltips-hover-card.short.md"
+  }
+}

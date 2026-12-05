@@ -1,0 +1,174 @@
+# anotherlibrary
+
+> 107,040 responsive UI designs (2230 layouts in 24 styles, light and dark) with copyable code for HTML, React, Next.js, Svelte, PHP, Rust (Leptos) and Web Components, an AI prompt for every design, and a website generator. Open source, MIT.
+
+Each design has a stable id such as `hero-centered`. Ask for its code in any language, or for the prompt that tells an AI assistant how to rebuild it exactly.
+
+## How to use it from an AI assistant
+
+- Find a design: [https://library.adongo.me/api/v1/layouts.json](https://library.adongo.me/api/v1/layouts.json) lists every design with its id, name, category, description and tags. The HTTP API adds search: `GET /api/v1/layouts?q=pricing&family=pricing&limit=20`.
+- Rebuild a design exactly: fetch `https://library.adongo.me/api/v1/prompts/{id}.md` (every value, for a faithful rebuild) or `https://library.adongo.me/api/v1/prompts/{id}.short.md` (the brief). With the HTTP API the prompt follows your choices: `GET /api/v1/layouts/{id}/prompt?level=exact&target=react&style=aurora&mode=dark`.
+- Get the code: `GET /api/v1/layouts/{id}/code?target=react&style=aurora&mode=dark` (HTTP API, JavaScript SDK or CLI). Targets: html, react, nextjs, svelte, php, rust, wc.
+- Build a whole site: `POST /api/v1/sites` with `{ "name": "Lumen", "target": "react", "sections": [{ "layout": "hero-centered" }] }` returns a zip with the project and a prompt for the whole page.
+- Every design is responsive from 320px up, keyboard accessible, and uses CSS variables for color, type and shape, so the look can change without touching the markup.
+
+## Reference
+
+- [Styles](https://library.adongo.me/api/v1/styles.json), [colorways](https://library.adongo.me/api/v1/colorways.json), [targets](https://library.adongo.me/api/v1/targets.json), [categories](https://library.adongo.me/api/v1/families.json), [site presets](https://library.adongo.me/api/v1/presets.json)
+- [OpenAPI description](https://library.adongo.me/api/v1/openapi.json)
+
+## Documentation
+
+- [HTTP API and static JSON](https://library.adongo.me/docs/api/)
+- [JavaScript SDK and CLI](https://library.adongo.me/docs/sdk/)
+- [Credits and declaration](https://library.adongo.me/credits/)
+
+## Categories
+
+- Navigation (`nav`, 8): Headers, mega menus, mobile drawers and app bars.
+- Hero sections (`hero`, 12): First impressions: split, centered, product-led and type-led.
+- Logo clouds (`logos`, 5): Social proof strips, grids and marquees.
+- Features (`features`, 10): Grids, bento boards, alternating rows and tabbed showcases.
+- Stats (`stats`, 4): Numbers that earn trust.
+- How it works (`steps`, 6): Processes, timelines and onboarding steps.
+- Pricing (`pricing`, 9): Tiers, billing toggles and plan tables.
+- Comparison (`compare`, 5): Feature matrices and side by side tables.
+- Testimonials (`testimonials`, 8): Quotes, walls of love and carousels.
+- Call to action (`cta`, 8): Closing sections that convert.
+- FAQ (`faq`, 7): Accordions and answer grids.
+- Footers (`footer`, 6): From one line to full sitemaps.
+- Blog and content (`blog`, 6): Post grids, featured stories and lists.
+- Team (`team`, 6): People, roles and about sections.
+- Contact (`contact`, 6): Forms, support cards and office details.
+- Newsletter (`newsletter`, 5): Email capture blocks.
+- Announcement bars and alerts (`banner`, 5): Announcements, notices and inline alerts.
+- Tables, lists and activity (`data`, 10): Data tables, lists, timelines, pagination, comments and notification panels.
+- Forms and inputs (`forms`, 8): Multi-step forms, settings forms, uploads, pickers and survey layouts.
+- Filters and search (`filters`, 8): Filter bars, faceted sidebars, chip rows, range sliders, sort menus and search with filters.
+- Modals and drawers (`modal`, 11): Dialogs, popups, command palettes and side drawers. No JavaScript.
+- Cards (`cards`, 11): Product, profile, article and stat cards.
+- Empty and error states (`empty`, 11): 404s, maintenance pages and blank slates.
+- UI elements (`elements`, 13): Buttons, tabs, toggles, badges, tooltips and other small parts.
+- Sign in and sign up (`auth`, 1): Login, registration, recovery, passkey and two-factor screens.
+- Onboarding and system screens (`mobile`, 1): Welcome, permissions, paywalls, profile, settings, notifications and empty states.
+- App landing sections (`appsite`, 3): Hero, screenshot and download sections for mobile app websites.
+- Restaurants and cafes (`restaurant`, 33): Menus, reservations and story sections for restaurants, cafes, bakeries and bars.
+- Health, beauty and fitness (`wellness`, 33): Clinics, dentists, gyms, yoga studios, salons, spas and pet care.
+- Hotels, travel and events (`hospitality`, 33): Rooms, booking bars, itineraries, event schedules and wedding pages.
+- Portfolio and personal (`portfolio`, 27): Giant-name intros, project indexes with hover previews, case studies, skills, process, testimonials, contact pages, resumes and link-in-bio pages.
+- Shop and e-commerce (`shop`, 3): Product grids, product pages, carts and checkout.
+- Galleries (`gallery`, 5): Image grids, masonry walls, lightboxes and photo strips.
+- About and story (`about`, 5): Mission statements, founder notes, values and company stories.
+- Timelines and roadmaps (`timeline`, 4): Company history, product roadmaps and release timelines.
+- Integrations (`integrations`, 4): App directories, connection diagrams and categorized logo grids.
+- Case studies (`casestudies`, 4): Customer stories with results, quotes and numbers.
+- Press and awards (`press`, 4): Press mentions, awards, badges and review scores.
+- Video sections (`video`, 4): Product films, demo players and video testimonials.
+- Download and install (`download`, 4): Install commands, platform pickers and download blocks.
+- Waitlist and launch (`waitlist`, 3): Countdowns, early access forms and pre-launch pages.
+- Careers (`careers`, 4): Open roles, perks, culture blocks and hiring steps.
+- Services (`services`, 4): Service lists, packages and offers for studios and firms.
+- Bento grids (`bento`, 8): Mixed-size tile grids that show many things at once.
+- Developer sections (`developers`, 8): Code samples, API teasers, SDK lists and changelog highlights.
+- Buttons and links (`buttons`, 9): Button sets, groups, split buttons and link styles.
+- Inputs and selects (`inputs`, 7): Text fields, selects, textareas, search boxes and input groups.
+- Toggles and checkboxes (`toggles`, 6): Switches, checkboxes, radio cards and selection controls.
+- Tabs and segmented controls (`tabs`, 6): Tab bars, pills, segmented controls and vertical tabs.
+- Badges, tags and chips (`badges`, 5): Status badges, tag lists, chips and counters.
+- Alerts and callouts (`alerts`, 6): Inline alerts, notices and callout boxes.
+- Toasts and notices (`toasts`, 5): Stacked toasts and short-lived notices.
+- Progress and loaders (`progress`, 6): Progress bars, steps, spinners and skeleton screens.
+- Avatars and presence (`avatars`, 5): Avatar groups, presence dots and people lists.
+- Accordions (`accordions`, 4): Disclosure lists, nested panels and settings groups.
+- Carousels (`carousels`, 8): Scroll-snap carousels with arrows, dots and peeking cards.
+- Pagination and breadcrumbs (`pagination`, 5): Page controls, load-more rows and breadcrumb trails.
+- Date and time pickers (`pickers`, 9): Calendars, ranges, time slots and scheduling pickers.
+- Menus and dropdowns (`menus`, 6): Dropdowns, context menus, user menus and action lists.
+- Tooltips and popovers (`tooltips`, 5): Hints, popovers, hover cards and help bubbles.
+- Drawers and sheets (`drawers`, 8): Side drawers, bottom sheets and slide-over panels.
+- Command palettes (`command`, 8): Searchable command menus with groups and shortcuts.
+- Search boxes (`search`, 9): Search fields with suggestions, recents and scopes.
+- Steppers and wizards (`steppers`, 5): Step indicators and multi-step flows.
+- Lists and rows (`lists`, 7): Rich list rows with avatars, meta and actions.
+- Activity feeds (`feeds`, 10): Timelines, audit logs and event streams.
+- Comments and threads (`comments`, 5): Comment threads, replies, reactions and composers.
+- Stat cards and KPIs (`kpis`, 6): Number cards with deltas, sparklines and targets.
+- Charts and graphs (`charts`, 15): Line, bar, donut and heat charts drawn with SVG and CSS.
+- File uploads (`upload`, 9): Dropzones, file lists and upload progress.
+- Ratings and feedback (`ratings`, 5): Star ratings, NPS scales and feedback prompts.
+- Media players (`mediaui`, 8): Audio and video player controls.
+- Code blocks and terminals (`codeui`, 9): Code panels, terminal windows and install snippets.
+- Map panels (`mapui`, 8): Map placeholders with pins, lists and detail cards.
+- Trees and file lists (`tree`, 8): Folder trees, nested lists and breadcrumb pickers.
+- Sidebars (`sidebars`, 9): Navigation sidebars, collapsible rails and section lists.
+- Toolbars and editors (`toolbars`, 9): Editor toolbars, formatting bars and floating actions.
+- Code inputs (`otp`, 4): One-time code boxes and PIN pads.
+- Color and style pickers (`colorui`, 9): Swatches, theme pickers and style selectors.
+- Range sliders (`ranges`, 9): Single and dual range controls with histograms.
+- Tables (`tables`, 6): Dense, sortable and responsive tables.
+- Loading states (`skeletons`, 6): Skeleton screens and shimmer placeholders.
+- App site headers (`appsite-nav`, 2): Headers with an app icon, a few links, a rating and a download button.
+- App screenshot galleries (`appsite-screens`, 2): Scrolling and tabbed screenshot showcases.
+- App feature tours (`appsite-features`, 2): Feature rows paired with phone screens.
+- Download sections (`appsite-download`, 2): Store buttons, QR codes and platform notes.
+- App reviews (`appsite-reviews`, 2): Ratings, review walls and press strips for apps.
+- App questions and support (`appsite-faq`, 2): FAQ, support links and changelog teasers for apps.
+- App site footers (`appsite-footer`, 2): Footers with store buttons, a code to scan and the links people look for.
+- Cafes and bakeries (`cafe`, 34): Menus, daily specials, opening hours and story blocks.
+- Bars and breweries (`bar`, 33): Drinks menus, events and tasting room pages.
+- Clinics and doctors (`clinic`, 32): Services, practitioners, booking and patient info.
+- Dentists (`dental`, 32): Treatments, smile galleries, booking and insurance info.
+- Gyms and studios (`gym`, 33): Class schedules, trainers, memberships and trials.
+- Yoga and retreats (`yoga`, 33): Class timetables, teachers, retreats and passes.
+- Salons and spas (`salon`, 33): Treatments, price lists, stylists and booking.
+- Barbershops (`barber`, 34): Services, barbers, walk-in times and gift cards.
+- Tattoo studios (`tattoo`, 33): Flash sheets, artists, aftercare, booking and portfolios.
+- Bakeries and patisseries (`bakery`, 33): Bake boards, pre-orders, cakes and market days.
+- Wineries and vineyards (`winery`, 34): Tastings, the cellar, club memberships and harvest events.
+- Jewelers (`jewelry`, 33): Collections, custom pieces, repairs and appointments.
+- Makers, pottery and craft (`craft`, 33): Workshops, studio shops, commissions and open days.
+- Plumbers, electricians and trades (`trades`, 33): Call-out pricing, coverage areas, quick quotes and emergency lines.
+- Tours and travel agencies (`travel`, 33): Destinations, itineraries, packages and enquiries.
+- Weddings and events (`wedding`, 34): Venues, packages, galleries and enquiry forms.
+- Venues and coworking (`venue`, 32): Spaces, capacity, amenities and tour booking.
+- Architecture and interiors (`architecture`, 32): Project showcases, studios and process pages.
+- Estate agents (`realestate`, 33): Search, listings, valuations, agents and viewing requests.
+- Construction and trades (`construction`, 11): Photo heroes, services, projects, process, quote forms, crews and footers for builders and trades.
+- Cleaning and home services (`cleaning`, 32): Service tiers, instant quotes and area coverage.
+- Auto repair and dealers (`auto`, 33): Service menus, inventory grids and appointment forms.
+- Law firms (`law`, 32): Practice areas, attorneys, results and consultation forms.
+- Accounting and advisors (`accounting`, 32): Services, packages, resources and contact blocks.
+- Consulting (`consulting`, 33): Offers, method pages, case notes and booking.
+- Creative agencies (`agency`, 32): Work grids, capabilities, clients and studio pages.
+- Photographers (`photography`, 33): Portfolios, packages, galleries and booking.
+- Film and video studios (`film`, 32): Showreels, projects, crew and enquiries.
+- Bands and musicians (`music`, 33): Releases, tour dates, press kits and merch.
+- Schools and nurseries (`school`, 32): Programs, admissions, staff and calendars.
+- Universities and courses (`university`, 32): Departments, courses, admissions and campus life.
+- Nonprofits and charities (`nonprofit`, 32): Missions, donation tiers, impact numbers and volunteers.
+- Clubs and community groups (`club`, 32): Meetings, news, membership and notice boards.
+- Museums and galleries (`museum`, 33): Exhibitions, visit info, tickets and collections.
+- Vets and pet care (`vet`, 32): Services, team, emergency info and booking.
+- Tutoring and academies (`tutoring`, 33): Subjects, tutors, plans and trial lessons.
+- Conferences and meetups (`conference`, 36): Agendas, speakers, venues and tickets.
+- Festivals and ticketing (`festival`, 33): Line-ups, schedules, passes and venue maps.
+- Farms and local food (`farm`, 33): Seasonal boxes, markets and producer stories.
+- Florists and gift shops (`florist`, 33): Collections, occasions, delivery and custom orders.
+- Bookshops and libraries (`bookshop`, 33): Shelves, events, staff picks and membership.
+- Logistics and freight (`logistics`, 32): Services, tracking, coverage and quote forms.
+- Energy and solar (`energy`, 32): Calculators, packages, installs and financing.
+- Insurance (`insurance`, 32): Plans, quotes, claims and agent finders.
+- Pharmacies (`pharmacy`, 32): Services, refills, health tips and store hours.
+- Senior care (`seniors`, 32): Care plans, communities, staff and tours.
+- Sports clubs (`sports`, 33): Fixtures, squads, tickets and membership.
+- Outdoor and adventure (`outdoor`, 33): Trips, gear lists, guides and booking.
+- Shop headers (`shop-nav`, 3): Headers with search, a bag count, category strips and mega menus.
+- Shop footers (`shop-footer`, 2): Footers with help links, payment methods and a sign up.
+- Shipping, returns and help (`shop-help`, 2): Delivery, returns, sizing and care answers shoppers look for.
+- Product grids (`shop-grid`, 2): Listing grids with quick add, badges and filters.
+- Product pages (`shop-product`, 1): Galleries, options, details and buy boxes.
+- Carts and mini carts (`shop-cart`, 1): Cart pages, drawers and order summaries.
+- Collections and categories (`shop-collections`, 2): Category tiles, collection heroes and lookbooks.
+- Product reviews (`shop-reviews`, 2): Review lists, summaries and photo galleries.
+- Offers and sales (`shop-offers`, 2): Sale heroes, countdown strips and bundle blocks.
+- Subscription boxes (`shop-subscribe`, 2): Plan pickers, box contents and skip controls.

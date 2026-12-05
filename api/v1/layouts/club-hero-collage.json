@@ -1,0 +1,78 @@
+{
+  "id": "club-hero-collage",
+  "name": "Tilted collage with stickers",
+  "family": "club",
+  "category": "Clubs and community groups",
+  "group": "business",
+  "blurb": "Three tilted photographs pinned like a mood board, with a rating sticker and an open-now chip, beside a confident headline. Made for clubs and community groups.",
+  "tags": [
+    "hero",
+    "collage",
+    "stickers",
+    "tilt",
+    "motion",
+    "club"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "club-nav-bar",
+    "club-nav-center",
+    "club-hero-marquee",
+    "club-hero-stamp",
+    "club-hero-ticket",
+    "club-hero-curtain",
+    "club-hero-status",
+    "club-hero-stripes",
+    "club-menu-ledger",
+    "club-menu-picker",
+    "club-menu-cards",
+    "club-menu-board"
+  ],
+  "links": {
+    "self": "layouts/club-hero-collage.json",
+    "prompt": "prompts/club-hero-collage.md",
+    "promptShort": "prompts/club-hero-collage.short.md"
+  }
+}

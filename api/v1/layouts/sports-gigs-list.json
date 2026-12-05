@@ -1,0 +1,77 @@
+{
+  "id": "sports-gigs-list",
+  "name": "Fixture list with big dates",
+  "family": "sports",
+  "category": "Sports clubs",
+  "group": "business",
+  "blurb": "Every match is a row with a big date, the kick-off time and a ticket price. Chips narrow the list to this week or to the free youth games, and each row opens a ticket request. Made for sports clubs.",
+  "tags": [
+    "fixtures",
+    "sports",
+    "tickets",
+    "list",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "sports-nav-bar",
+    "sports-nav-center",
+    "sports-hero-marquee",
+    "sports-hero-stamp",
+    "sports-hero-ticket",
+    "sports-hero-curtain",
+    "sports-hero-collage",
+    "sports-hero-status",
+    "sports-hero-stripes",
+    "sports-menu-ledger",
+    "sports-menu-picker",
+    "sports-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/sports-gigs-list.json",
+    "prompt": "prompts/sports-gigs-list.md",
+    "promptShort": "prompts/sports-gigs-list.short.md"
+  }
+}

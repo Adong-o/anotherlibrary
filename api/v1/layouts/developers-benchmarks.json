@@ -1,0 +1,71 @@
+{
+  "id": "developers-benchmarks",
+  "name": "Benchmarks as growing bars",
+  "family": "developers",
+  "category": "Developer sections",
+  "group": "marketing",
+  "blurb": "Three cards (cold start, build time and bundle size) with horizontal bars that grow from the left when the section appears. The product bar is solid accent, the alternatives are quiet, and a footnote links to the method.",
+  "tags": [
+    "benchmarks",
+    "performance",
+    "bars",
+    "comparison"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "developers-install-terminal",
+    "developers-code-tabs",
+    "developers-request-response",
+    "developers-sdk-grid",
+    "developers-changelog",
+    "developers-live-feed",
+    "developers-status-uptime"
+  ],
+  "links": {
+    "self": "layouts/developers-benchmarks.json",
+    "prompt": "prompts/developers-benchmarks.md",
+    "promptShort": "prompts/developers-benchmarks.short.md"
+  }
+}

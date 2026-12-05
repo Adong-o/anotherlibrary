@@ -1,0 +1,68 @@
+{
+  "id": "skeletons-table",
+  "name": "Table loading",
+  "family": "skeletons",
+  "category": "Loading states",
+  "group": "components",
+  "blurb": "A table frame with a header strip and five rows of column placeholders whose widths vary, so it looks like data rather than a stack of identical bars.",
+  "tags": [
+    "table",
+    "rows",
+    "data"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "skeletons-cards",
+    "skeletons-list",
+    "skeletons-profile",
+    "skeletons-article",
+    "skeletons-dashboard"
+  ],
+  "links": {
+    "self": "layouts/skeletons-table.json",
+    "prompt": "prompts/skeletons-table.md",
+    "promptShort": "prompts/skeletons-table.short.md"
+  }
+}

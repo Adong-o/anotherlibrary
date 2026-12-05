@@ -1,0 +1,72 @@
+{
+  "id": "toolbars-composer",
+  "name": "Message composer",
+  "family": "toolbars",
+  "category": "Toolbars and editors",
+  "group": "components",
+  "blurb": "A chat composer: a formatting toggle row on top, a growing text area, then attach, emoji and mention buttons on the left and a keyboard hint with a Send button on the right. Wraps on narrow screens.",
+  "tags": [
+    "composer",
+    "chat",
+    "formatting",
+    "send"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "toolbars-text-format",
+    "toolbars-selection-bubble",
+    "toolbars-bulk-actions",
+    "toolbars-app-header",
+    "toolbars-markdown-editor",
+    "toolbars-slash-menu",
+    "toolbars-image-rail",
+    "toolbars-floating-dock"
+  ],
+  "links": {
+    "self": "layouts/toolbars-composer.json",
+    "prompt": "prompts/toolbars-composer.md",
+    "promptShort": "prompts/toolbars-composer.short.md"
+  }
+}

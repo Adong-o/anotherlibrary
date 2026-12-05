@@ -1,0 +1,78 @@
+{
+  "id": "law-footer-cols",
+  "name": "Four column footer",
+  "family": "law",
+  "category": "Law firms",
+  "group": "business",
+  "blurb": "A calm four column footer: the brand and a promise, quick links, opening hours and contact details, with a slim legal row below. Made for law firms.",
+  "tags": [
+    "footer",
+    "columns",
+    "links",
+    "hours",
+    "compact",
+    "law"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "law-nav-bar",
+    "law-nav-center",
+    "law-hero-marquee",
+    "law-hero-stamp",
+    "law-hero-ticket",
+    "law-hero-curtain",
+    "law-hero-collage",
+    "law-hero-status",
+    "law-hero-stripes",
+    "law-menu-ledger",
+    "law-menu-picker",
+    "law-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/law-footer-cols.json",
+    "prompt": "prompts/law-footer-cols.md",
+    "promptShort": "prompts/law-footer-cols.short.md"
+  }
+}

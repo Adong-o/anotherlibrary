@@ -1,0 +1,79 @@
+{
+  "id": "portfolio-hero-terminal",
+  "name": "Terminal that types your intro",
+  "family": "portfolio",
+  "category": "Portfolio and personal",
+  "group": "business",
+  "blurb": "A terminal window that types out your introduction line by line: whoami, about, a list of projects and a contact command, ending on a blinking caret. Three headline numbers sit beneath it.",
+  "tags": [
+    "hero",
+    "terminal",
+    "typing",
+    "developer",
+    "code",
+    "stats",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "portfolio-nav-pill",
+    "portfolio-nav-index",
+    "portfolio-hero-giant",
+    "portfolio-hero-roles",
+    "portfolio-hero-card",
+    "portfolio-work-index",
+    "portfolio-work-grid",
+    "portfolio-work-rail",
+    "portfolio-work-case",
+    "portfolio-about-sticky",
+    "portfolio-about-timeline",
+    "portfolio-skills-marquee"
+  ],
+  "links": {
+    "self": "layouts/portfolio-hero-terminal.json",
+    "prompt": "prompts/portfolio-hero-terminal.md",
+    "promptShort": "prompts/portfolio-hero-terminal.short.md"
+  }
+}

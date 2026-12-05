@@ -1,0 +1,78 @@
+{
+  "id": "venue-menu-flash",
+  "name": "Flash sheet of tilted tiles",
+  "family": "venue",
+  "category": "Venues and coworking",
+  "group": "business",
+  "blurb": "A sheet of tiles pinned at slight angles, each with a numbered photo, a name and a price tag, that straighten and lift on hover. Made for venues and coworking.",
+  "tags": [
+    "catalogue",
+    "tiles",
+    "photos",
+    "tilt",
+    "motion",
+    "venue"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "venue-nav-bar",
+    "venue-nav-center",
+    "venue-hero-marquee",
+    "venue-hero-stamp",
+    "venue-hero-ticket",
+    "venue-hero-curtain",
+    "venue-hero-collage",
+    "venue-hero-status",
+    "venue-hero-stripes",
+    "venue-menu-ledger",
+    "venue-menu-picker",
+    "venue-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/venue-menu-flash.json",
+    "prompt": "prompts/venue-menu-flash.md",
+    "promptShort": "prompts/venue-menu-flash.short.md"
+  }
+}

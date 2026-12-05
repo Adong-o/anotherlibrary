@@ -1,0 +1,78 @@
+{
+  "id": "agency-hero-status",
+  "name": "Editorial with live status",
+  "family": "agency",
+  "category": "Creative agencies",
+  "group": "business",
+  "blurb": "A giant editorial headline with an open-now chip, then a letterboxed photo that drifts slowly under a row of numbers. Made for creative agencies.",
+  "tags": [
+    "hero",
+    "editorial",
+    "status",
+    "letterbox",
+    "motion",
+    "agency"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "agency-nav-bar",
+    "agency-nav-center",
+    "agency-hero-marquee",
+    "agency-hero-stamp",
+    "agency-hero-ticket",
+    "agency-hero-curtain",
+    "agency-hero-collage",
+    "agency-hero-stripes",
+    "agency-menu-ledger",
+    "agency-menu-picker",
+    "agency-menu-cards",
+    "agency-menu-board"
+  ],
+  "links": {
+    "self": "layouts/agency-hero-status.json",
+    "prompt": "prompts/agency-hero-status.md",
+    "promptShort": "prompts/agency-hero-status.short.md"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "accordions-simple",
+  "name": "Simple accordion",
+  "family": "accordions",
+  "category": "Accordions",
+  "group": "components",
+  "blurb": "A plain bordered list of questions where only one answer is open at a time, with a rotating chevron and hairline separators, built on native details elements.",
+  "tags": [
+    "faq",
+    "exclusive",
+    "native"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "accordions-cards",
+    "accordions-icon-rows",
+    "accordions-settings-groups"
+  ],
+  "links": {
+    "self": "layouts/accordions-simple.json",
+    "prompt": "prompts/accordions-simple.md",
+    "promptShort": "prompts/accordions-simple.short.md"
+  }
+}

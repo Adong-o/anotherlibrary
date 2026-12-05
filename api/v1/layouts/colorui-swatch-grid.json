@@ -1,0 +1,72 @@
+{
+  "id": "colorui-swatch-grid",
+  "name": "Swatch grid",
+  "family": "colorui",
+  "category": "Color and style pickers",
+  "group": "components",
+  "blurb": "A brand color picker: twelve round swatches built from the current palette, a check mark and a ring on the chosen one, and the colour name written below. Swatches wrap to fit any width.",
+  "tags": [
+    "swatches",
+    "color",
+    "radio",
+    "palette"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "colorui-theme-cards",
+    "colorui-appearance",
+    "colorui-gradient-presets",
+    "colorui-font-cards",
+    "colorui-picker-panel",
+    "colorui-contrast",
+    "colorui-shades",
+    "colorui-style-cards"
+  ],
+  "links": {
+    "self": "layouts/colorui-swatch-grid.json",
+    "prompt": "prompts/colorui-swatch-grid.md",
+    "promptShort": "prompts/colorui-swatch-grid.short.md"
+  }
+}

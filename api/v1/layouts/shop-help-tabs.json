@@ -1,0 +1,70 @@
+{
+  "id": "shop-help-tabs",
+  "name": "Shipping, returns, sizing and care tabs",
+  "family": "shop-help",
+  "category": "Shipping, returns and help",
+  "group": "commerce",
+  "blurb": "Four tabs (shipping, returns, sizing, care) that switch the panel without a script: delivery options with their cost, three steps to return something, a size chart and four care instructions with icons.",
+  "tags": [
+    "help",
+    "tabs",
+    "shipping",
+    "returns",
+    "size-guide",
+    "care",
+    "table",
+    "interactive",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "shop-help-promises"
+  ],
+  "links": {
+    "self": "layouts/shop-help-tabs.json",
+    "prompt": "prompts/shop-help-tabs.md",
+    "promptShort": "prompts/shop-help-tabs.short.md"
+  }
+}

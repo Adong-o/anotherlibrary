@@ -1,0 +1,76 @@
+{
+  "id": "elements-flip-card",
+  "name": "Flip card",
+  "family": "elements",
+  "category": "UI elements",
+  "group": "components",
+  "blurb": "A photo card that turns over on hover or keyboard focus to reveal details on the back. The back link is focusable, so a keyboard user flips it by tabbing in. Pure CSS 3D transforms.",
+  "tags": [
+    "flip",
+    "card",
+    "3d",
+    "hover"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "elements-breadcrumb-chevron",
+    "elements-breadcrumb-collapsed",
+    "elements-divider-set",
+    "elements-loaders",
+    "elements-button-groups",
+    "elements-speed-dial",
+    "elements-bottom-nav",
+    "elements-tag-input",
+    "elements-keyboard-cheatsheet",
+    "elements-scroll-area",
+    "elements-status-dots",
+    "elements-resizable-split"
+  ],
+  "links": {
+    "self": "layouts/elements-flip-card.json",
+    "prompt": "prompts/elements-flip-card.md",
+    "promptShort": "prompts/elements-flip-card.short.md"
+  }
+}

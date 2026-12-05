@@ -1,0 +1,78 @@
+{
+  "id": "school-menu-board",
+  "name": "Chalkboard menu",
+  "family": "school",
+  "category": "Schools and nurseries",
+  "group": "business",
+  "blurb": "An inverted board in two columns, with double rules, small caps names and prices flush right, written onto the board line by line. Made for schools and nurseries.",
+  "tags": [
+    "menu",
+    "board",
+    "inverted",
+    "prices",
+    "motion",
+    "school"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "school-nav-bar",
+    "school-nav-center",
+    "school-hero-marquee",
+    "school-hero-stamp",
+    "school-hero-ticket",
+    "school-hero-curtain",
+    "school-hero-collage",
+    "school-hero-status",
+    "school-hero-stripes",
+    "school-menu-ledger",
+    "school-menu-picker",
+    "school-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/school-menu-board.json",
+    "prompt": "prompts/school-menu-board.md",
+    "promptShort": "prompts/school-menu-board.short.md"
+  }
+}

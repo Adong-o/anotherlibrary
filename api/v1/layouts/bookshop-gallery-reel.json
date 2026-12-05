@@ -1,0 +1,78 @@
+{
+  "id": "bookshop-gallery-reel",
+  "name": "Two reels in opposite directions",
+  "family": "bookshop",
+  "category": "Bookshops and libraries",
+  "group": "business",
+  "blurb": "Two rows of photographs that drift past in opposite directions and slow to a stop under the pointer; a swipeable pair of rows when still. Made for bookshops and libraries.",
+  "tags": [
+    "gallery",
+    "reel",
+    "marquee",
+    "photos",
+    "motion",
+    "bookshop"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bookshop-nav-bar",
+    "bookshop-nav-center",
+    "bookshop-hero-marquee",
+    "bookshop-hero-stamp",
+    "bookshop-hero-ticket",
+    "bookshop-hero-curtain",
+    "bookshop-hero-collage",
+    "bookshop-hero-status",
+    "bookshop-hero-stripes",
+    "bookshop-menu-ledger",
+    "bookshop-menu-picker",
+    "bookshop-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/bookshop-gallery-reel.json",
+    "prompt": "prompts/bookshop-gallery-reel.md",
+    "promptShort": "prompts/bookshop-gallery-reel.short.md"
+  }
+}

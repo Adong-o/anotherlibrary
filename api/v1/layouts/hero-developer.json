@@ -1,0 +1,75 @@
+{
+  "id": "hero-developer",
+  "name": "Developer with code window",
+  "family": "hero",
+  "category": "Hero sections",
+  "group": "marketing",
+  "blurb": "A version badge, headline and an install command box beside a code window. For libraries, APIs and developer tools; the command and code are plain selectable text.",
+  "tags": [
+    "developer",
+    "code",
+    "install",
+    "api"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "hero-centered",
+    "hero-split-photo",
+    "hero-photo-full",
+    "hero-editorial-type",
+    "hero-search",
+    "hero-waitlist-card",
+    "hero-product-tabs",
+    "hero-app-phone",
+    "hero-video",
+    "hero-bento",
+    "hero-collage"
+  ],
+  "links": {
+    "self": "layouts/hero-developer.json",
+    "prompt": "prompts/hero-developer.md",
+    "promptShort": "prompts/hero-developer.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "tattoo-faq-two",
+  "name": "Questions with a contact card",
+  "family": "tattoo",
+  "category": "Tattoo studios",
+  "group": "business",
+  "blurb": "Four plain answers in an accordion beside a card with the phone number, email and the time we usually reply. Made for tattoo studios.",
+  "tags": [
+    "faq",
+    "accordion",
+    "contact",
+    "details",
+    "motion",
+    "tattoo"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tattoo-nav-bar",
+    "tattoo-nav-center",
+    "tattoo-hero-marquee",
+    "tattoo-hero-stamp",
+    "tattoo-hero-ticket",
+    "tattoo-hero-curtain",
+    "tattoo-hero-collage",
+    "tattoo-hero-status",
+    "tattoo-hero-stripes",
+    "tattoo-menu-ledger",
+    "tattoo-menu-picker",
+    "tattoo-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/tattoo-faq-two.json",
+    "prompt": "prompts/tattoo-faq-two.md",
+    "promptShort": "prompts/tattoo-faq-two.short.md"
+  }
+}

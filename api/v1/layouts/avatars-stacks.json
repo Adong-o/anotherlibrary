@@ -1,0 +1,67 @@
+{
+  "id": "avatars-stacks",
+  "name": "Avatar stacks and groups",
+  "family": "avatars",
+  "category": "Avatars and presence",
+  "group": "components",
+  "blurb": "Overlapping avatar groups: a stack with an overflow counter, a stack that spreads on hover, one with a text summary and one with an add collaborator button.",
+  "tags": [
+    "stack",
+    "group",
+    "overflow"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "avatars-sizes",
+    "avatars-presence",
+    "avatars-profile-card",
+    "avatars-invite-list"
+  ],
+  "links": {
+    "self": "layouts/avatars-stacks.json",
+    "prompt": "prompts/avatars-stacks.md",
+    "promptShort": "prompts/avatars-stacks.short.md"
+  }
+}

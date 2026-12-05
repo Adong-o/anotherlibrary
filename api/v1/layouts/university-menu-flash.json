@@ -1,0 +1,78 @@
+{
+  "id": "university-menu-flash",
+  "name": "Flash sheet of tilted tiles",
+  "family": "university",
+  "category": "Universities and courses",
+  "group": "business",
+  "blurb": "A sheet of tiles pinned at slight angles, each with a numbered photo, a name and a price tag, that straighten and lift on hover. Made for universities and courses.",
+  "tags": [
+    "catalogue",
+    "tiles",
+    "photos",
+    "tilt",
+    "motion",
+    "university"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "university-nav-bar",
+    "university-nav-center",
+    "university-hero-marquee",
+    "university-hero-stamp",
+    "university-hero-ticket",
+    "university-hero-curtain",
+    "university-hero-collage",
+    "university-hero-status",
+    "university-hero-stripes",
+    "university-menu-ledger",
+    "university-menu-picker",
+    "university-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/university-menu-flash.json",
+    "prompt": "prompts/university-menu-flash.md",
+    "promptShort": "prompts/university-menu-flash.short.md"
+  }
+}

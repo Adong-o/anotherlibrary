@@ -1,0 +1,67 @@
+{
+  "id": "badges-counters",
+  "name": "Counters and notification dots",
+  "family": "badges",
+  "category": "Badges, tags and chips",
+  "group": "components",
+  "blurb": "Notification counts and dots on icon buttons, a nav list with count pills, tabs with totals and avatars with presence dots, including a 99+ overflow.",
+  "tags": [
+    "counter",
+    "notification",
+    "presence"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "badges-status",
+    "badges-tag-input",
+    "badges-issue-labels",
+    "badges-card-tags"
+  ],
+  "links": {
+    "self": "layouts/badges-counters.json",
+    "prompt": "prompts/badges-counters.md",
+    "promptShort": "prompts/badges-counters.short.md"
+  }
+}

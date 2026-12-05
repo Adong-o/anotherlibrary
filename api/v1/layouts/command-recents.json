@@ -1,0 +1,71 @@
+{
+  "id": "command-recents",
+  "name": "Recents with filter chips",
+  "family": "command",
+  "category": "Command palettes",
+  "group": "components",
+  "blurb": "A search palette with filter chips for Everything, Files, People and Tasks (real radios), a Recent list with clock icons and a Clear history link. The chosen chip highlights without JavaScript.",
+  "tags": [
+    "palette",
+    "recent",
+    "chips",
+    "filters"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "command-basic",
+    "command-shortcuts",
+    "command-preview-pane",
+    "command-nested",
+    "command-ask-ai",
+    "command-workspace-switcher",
+    "command-dialog"
+  ],
+  "links": {
+    "self": "layouts/command-recents.json",
+    "prompt": "prompts/command-recents.md",
+    "promptShort": "prompts/command-recents.short.md"
+  }
+}

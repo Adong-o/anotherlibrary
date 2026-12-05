@@ -1,0 +1,78 @@
+{
+  "id": "gym-nav-center",
+  "name": "Centered brand, split links",
+  "family": "gym",
+  "category": "Gyms and studios",
+  "group": "business",
+  "blurb": "The brand sits in the middle with three links on each side and a booking button on the far right; one tidy menu on a phone. Made for gyms and studios.",
+  "tags": [
+    "navigation",
+    "centered",
+    "header",
+    "split",
+    "motion",
+    "gym"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "gym-nav-bar",
+    "gym-hero-marquee",
+    "gym-hero-stamp",
+    "gym-hero-ticket",
+    "gym-hero-curtain",
+    "gym-hero-collage",
+    "gym-hero-status",
+    "gym-hero-stripes",
+    "gym-menu-ledger",
+    "gym-menu-picker",
+    "gym-menu-cards",
+    "gym-menu-board"
+  ],
+  "links": {
+    "self": "layouts/gym-nav-center.json",
+    "prompt": "prompts/gym-nav-center.md",
+    "promptShort": "prompts/gym-nav-center.short.md"
+  }
+}

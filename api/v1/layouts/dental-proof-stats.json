@@ -1,0 +1,78 @@
+{
+  "id": "dental-proof-stats",
+  "name": "Numbers on a patterned band",
+  "family": "dental",
+  "category": "Dentists",
+  "group": "business",
+  "blurb": "Four big numbers on a solid accent band with the shop's own pattern faint behind them, each rising in turn under a growing rule. Made for dentists.",
+  "tags": [
+    "stats",
+    "numbers",
+    "band",
+    "pattern",
+    "motion",
+    "dental"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "dental-nav-bar",
+    "dental-nav-center",
+    "dental-hero-marquee",
+    "dental-hero-stamp",
+    "dental-hero-ticket",
+    "dental-hero-curtain",
+    "dental-hero-collage",
+    "dental-hero-status",
+    "dental-hero-stripes",
+    "dental-menu-ledger",
+    "dental-menu-picker",
+    "dental-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/dental-proof-stats.json",
+    "prompt": "prompts/dental-proof-stats.md",
+    "promptShort": "prompts/dental-proof-stats.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "outdoor-gallery-mosaic",
+  "name": "Mosaic with sliding captions",
+  "family": "outdoor",
+  "category": "Outdoor and adventure",
+  "group": "business",
+  "blurb": "Seven photographs in a tight mosaic of big and small tiles; hovering one zooms it and slides its caption up from the bottom. Made for outdoor and adventure.",
+  "tags": [
+    "gallery",
+    "mosaic",
+    "grid",
+    "captions",
+    "motion",
+    "outdoor"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "outdoor-nav-bar",
+    "outdoor-nav-center",
+    "outdoor-hero-marquee",
+    "outdoor-hero-stamp",
+    "outdoor-hero-ticket",
+    "outdoor-hero-curtain",
+    "outdoor-hero-collage",
+    "outdoor-hero-status",
+    "outdoor-hero-stripes",
+    "outdoor-menu-ledger",
+    "outdoor-menu-picker",
+    "outdoor-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/outdoor-gallery-mosaic.json",
+    "prompt": "prompts/outdoor-gallery-mosaic.md",
+    "promptShort": "prompts/outdoor-gallery-mosaic.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "conference-visit-hours",
+  "name": "Find us: map and hours",
+  "family": "conference",
+  "category": "Conferences and meetups",
+  "group": "business",
+  "blurb": "An illustrated street map with a pulsing pin on one side and the address, opening hours and ways to get in touch on the other. Made for conferences and meetups.",
+  "tags": [
+    "visit",
+    "map",
+    "hours",
+    "contact",
+    "motion",
+    "conference"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "conference-nav-bar",
+    "conference-nav-center",
+    "conference-hero-marquee",
+    "conference-hero-stamp",
+    "conference-hero-ticket",
+    "conference-hero-curtain",
+    "conference-hero-collage",
+    "conference-hero-status",
+    "conference-hero-stripes",
+    "conference-menu-ledger",
+    "conference-menu-picker",
+    "conference-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/conference-visit-hours.json",
+    "prompt": "prompts/conference-visit-hours.md",
+    "promptShort": "prompts/conference-visit-hours.short.md"
+  }
+}

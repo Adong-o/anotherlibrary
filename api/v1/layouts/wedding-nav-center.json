@@ -1,0 +1,78 @@
+{
+  "id": "wedding-nav-center",
+  "name": "Centered brand, split links",
+  "family": "wedding",
+  "category": "Weddings and events",
+  "group": "business",
+  "blurb": "The brand sits in the middle with three links on each side and a booking button on the far right; one tidy menu on a phone. Made for weddings and events.",
+  "tags": [
+    "navigation",
+    "centered",
+    "header",
+    "split",
+    "motion",
+    "wedding"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "wedding-nav-bar",
+    "wedding-hero-marquee",
+    "wedding-hero-stamp",
+    "wedding-hero-ticket",
+    "wedding-hero-curtain",
+    "wedding-hero-collage",
+    "wedding-hero-status",
+    "wedding-hero-stripes",
+    "wedding-menu-ledger",
+    "wedding-menu-picker",
+    "wedding-menu-cards",
+    "wedding-menu-board"
+  ],
+  "links": {
+    "self": "layouts/wedding-nav-center.json",
+    "prompt": "prompts/wedding-nav-center.md",
+    "promptShort": "prompts/wedding-nav-center.short.md"
+  }
+}

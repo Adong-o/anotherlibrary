@@ -1,0 +1,68 @@
+{
+  "id": "newsletter-issue-preview",
+  "name": "Benefits with issue preview",
+  "family": "newsletter",
+  "category": "Newsletter",
+  "group": "marketing",
+  "blurb": "Pitch, three included benefits, the form and a reader count on the left; a mock of the latest issue on the right so people see what lands in their inbox. Stacks on phones.",
+  "tags": [
+    "preview",
+    "benefits",
+    "social-proof",
+    "split"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "newsletter-inline-bar",
+    "newsletter-card-centered",
+    "newsletter-photo-split",
+    "newsletter-compact-box"
+  ],
+  "links": {
+    "self": "layouts/newsletter-issue-preview.json",
+    "prompt": "prompts/newsletter-issue-preview.md",
+    "promptShort": "prompts/newsletter-issue-preview.short.md"
+  }
+}

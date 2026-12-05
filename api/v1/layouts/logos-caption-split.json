@@ -1,0 +1,68 @@
+{
+  "id": "logos-caption-split",
+  "name": "Statement with logo grid",
+  "family": "logos",
+  "category": "Logo clouds",
+  "group": "marketing",
+  "blurb": "A short statement and supporting line on the left and a bordered three-by-two logo grid on the right. Stacks on phones and keeps the grid readable down to 320px.",
+  "tags": [
+    "split",
+    "statement",
+    "grid",
+    "bordered"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "logos-strip",
+    "logos-grid-bordered",
+    "logos-marquee",
+    "logos-stat-centered"
+  ],
+  "links": {
+    "self": "layouts/logos-caption-split.json",
+    "prompt": "prompts/logos-caption-split.md",
+    "promptShort": "prompts/logos-caption-split.short.md"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "about-story-split",
+  "name": "Story with photo and numbers",
+  "family": "about",
+  "category": "About and story",
+  "group": "marketing",
+  "blurb": "A tall team photograph beside the company story: kicker, headline, two paragraphs and three headline numbers under a rule. The photo comes first on phones.",
+  "tags": [
+    "story",
+    "photo",
+    "stats",
+    "split"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "about-value-cards",
+    "about-founder-letter",
+    "about-statement",
+    "about-photo-collage"
+  ],
+  "links": {
+    "self": "layouts/about-story-split.json",
+    "prompt": "prompts/about-story-split.md",
+    "promptShort": "prompts/about-story-split.short.md"
+  }
+}

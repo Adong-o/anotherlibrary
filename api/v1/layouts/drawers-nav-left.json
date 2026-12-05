@@ -1,0 +1,71 @@
+{
+  "id": "drawers-nav-left",
+  "name": "Navigation drawer",
+  "family": "drawers",
+  "category": "Drawers and sheets",
+  "group": "components",
+  "blurb": "A left slide-in navigation for small screens: brand mark, six links with icons and an unread count, the current page highlighted, and the signed-in account pinned at the bottom.",
+  "tags": [
+    "drawer",
+    "navigation",
+    "mobile",
+    "left"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "drawers-details-right",
+    "drawers-cart",
+    "drawers-filters",
+    "drawers-notifications",
+    "drawers-settings",
+    "drawers-comments",
+    "drawers-bottom-share"
+  ],
+  "links": {
+    "self": "layouts/drawers-nav-left.json",
+    "prompt": "prompts/drawers-nav-left.md",
+    "promptShort": "prompts/drawers-nav-left.short.md"
+  }
+}

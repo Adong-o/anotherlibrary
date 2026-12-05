@@ -1,0 +1,78 @@
+{
+  "id": "accounting-proof-wall",
+  "name": "Rating and a wall of quotes",
+  "family": "accounting",
+  "category": "Accounting and advisors",
+  "group": "business",
+  "blurb": "A large rating with stars and the review count above three quote cards at staggered heights that bob gently. Made for accounting and advisors.",
+  "tags": [
+    "reviews",
+    "rating",
+    "quotes",
+    "cards",
+    "motion",
+    "accounting"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "accounting-nav-bar",
+    "accounting-nav-center",
+    "accounting-hero-marquee",
+    "accounting-hero-stamp",
+    "accounting-hero-ticket",
+    "accounting-hero-curtain",
+    "accounting-hero-collage",
+    "accounting-hero-status",
+    "accounting-hero-stripes",
+    "accounting-menu-ledger",
+    "accounting-menu-picker",
+    "accounting-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/accounting-proof-wall.json",
+    "prompt": "prompts/accounting-proof-wall.md",
+    "promptShort": "prompts/accounting-proof-wall.short.md"
+  }
+}

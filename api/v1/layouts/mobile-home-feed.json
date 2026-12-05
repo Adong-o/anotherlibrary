@@ -1,0 +1,73 @@
+{
+  "id": "mobile-home-feed",
+  "name": "Home feed with tab bar",
+  "family": "mobile",
+  "category": "Onboarding and system screens",
+  "group": "mobile",
+  "blurb": "A phone home screen with a large title, filter chips, a featured card, a list of recent items and a bottom tab bar.",
+  "tags": [
+    "feed",
+    "tabs",
+    "chips",
+    "social",
+    "list"
+  ],
+  "animated": true,
+  "phone": true,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [
+    {
+      "id": "reactnative",
+      "available": false
+    },
+    {
+      "id": "flutter",
+      "available": false
+    }
+  ],
+  "related": [],
+  "links": {
+    "self": "layouts/mobile-home-feed.json",
+    "prompt": "prompts/mobile-home-feed.md",
+    "promptShort": "prompts/mobile-home-feed.short.md"
+  }
+}

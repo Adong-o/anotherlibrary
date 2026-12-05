@@ -1,0 +1,66 @@
+{
+  "id": "accordions-icon-rows",
+  "name": "Accordion with icon tiles",
+  "family": "accordions",
+  "category": "Accordions",
+  "group": "components",
+  "blurb": "Feature rows with a tinted icon tile, a title and a short subtitle that expand into details, using a plus that turns into a minus.",
+  "tags": [
+    "icons",
+    "features",
+    "rows"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "accordions-simple",
+    "accordions-cards",
+    "accordions-settings-groups"
+  ],
+  "links": {
+    "self": "layouts/accordions-icon-rows.json",
+    "prompt": "prompts/accordions-icon-rows.md",
+    "promptShort": "prompts/accordions-icon-rows.short.md"
+  }
+}

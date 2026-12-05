@@ -1,0 +1,71 @@
+{
+  "id": "nav-app-search",
+  "name": "App bar with search",
+  "family": "nav",
+  "category": "Navigation",
+  "group": "marketing",
+  "blurb": "A product-style top bar: mark-only brand, a wide search field with a slash hint, help and notification buttons with a badge dot, and the signed-in avatar. Search shrinks but stays usable at 320px.",
+  "tags": [
+    "app-bar",
+    "search",
+    "avatar",
+    "notifications"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "nav-simple",
+    "nav-centered-toggle",
+    "nav-mega-menu",
+    "nav-announce-centered",
+    "nav-floating-pill",
+    "nav-two-tier",
+    "nav-fullscreen-menu"
+  ],
+  "links": {
+    "self": "layouts/nav-app-search.json",
+    "prompt": "prompts/nav-app-search.md",
+    "promptShort": "prompts/nav-app-search.short.md"
+  }
+}

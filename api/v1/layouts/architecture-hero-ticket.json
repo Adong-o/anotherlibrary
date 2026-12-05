@@ -1,0 +1,78 @@
+{
+  "id": "architecture-hero-ticket",
+  "name": "Booking ticket",
+  "family": "architecture",
+  "category": "Architecture and interiors",
+  "group": "business",
+  "blurb": "The hero is a ticket: a photo and headline on one side, next free times and a price on the stub, split by a perforation. Made for architecture and interiors.",
+  "tags": [
+    "hero",
+    "ticket",
+    "booking",
+    "slots",
+    "motion",
+    "architecture"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "architecture-nav-bar",
+    "architecture-nav-center",
+    "architecture-hero-marquee",
+    "architecture-hero-stamp",
+    "architecture-hero-curtain",
+    "architecture-hero-collage",
+    "architecture-hero-status",
+    "architecture-hero-stripes",
+    "architecture-menu-ledger",
+    "architecture-menu-picker",
+    "architecture-menu-cards",
+    "architecture-menu-board"
+  ],
+  "links": {
+    "self": "layouts/architecture-hero-ticket.json",
+    "prompt": "prompts/architecture-hero-ticket.md",
+    "promptShort": "prompts/architecture-hero-ticket.short.md"
+  }
+}

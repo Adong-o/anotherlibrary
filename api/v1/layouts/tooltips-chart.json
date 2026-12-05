@@ -1,0 +1,67 @@
+{
+  "id": "tooltips-chart",
+  "name": "Chart data tooltip",
+  "family": "tooltips",
+  "category": "Tooltips and popovers",
+  "group": "components",
+  "blurb": "A column chart where each bar is focusable; hovering or tabbing to a bar lifts its color and shows the value and month in a bubble that stays inside the card at the edges.",
+  "tags": [
+    "chart",
+    "data",
+    "hover"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tooltips-basic",
+    "tooltips-hover-card",
+    "tooltips-field-help",
+    "tooltips-shortcuts"
+  ],
+  "links": {
+    "self": "layouts/tooltips-chart.json",
+    "prompt": "prompts/tooltips-chart.md",
+    "promptShort": "prompts/tooltips-chart.short.md"
+  }
+}

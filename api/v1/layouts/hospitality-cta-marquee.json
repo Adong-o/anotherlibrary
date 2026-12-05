@@ -1,0 +1,78 @@
+{
+  "id": "hospitality-cta-marquee",
+  "name": "Giant marquee call to action",
+  "family": "hospitality",
+  "category": "Hotels, travel and events",
+  "group": "business",
+  "blurb": "A dark band where the booking line scrolls huge in solid and outlined type, with a short pitch and two buttons sitting under it. Made for hotels, travel and events.",
+  "tags": [
+    "cta",
+    "marquee",
+    "type",
+    "dark",
+    "motion",
+    "hospitality"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "hospitality-nav-bar",
+    "hospitality-nav-center",
+    "hospitality-hero-marquee",
+    "hospitality-hero-stamp",
+    "hospitality-hero-ticket",
+    "hospitality-hero-curtain",
+    "hospitality-hero-collage",
+    "hospitality-hero-status",
+    "hospitality-hero-stripes",
+    "hospitality-menu-ledger",
+    "hospitality-menu-picker",
+    "hospitality-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/hospitality-cta-marquee.json",
+    "prompt": "prompts/hospitality-cta-marquee.md",
+    "promptShort": "prompts/hospitality-cta-marquee.short.md"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "toggles-radio-cards",
+  "name": "Radio cards",
+  "family": "toggles",
+  "category": "Toggles and checkboxes",
+  "group": "components",
+  "blurb": "Three selectable plan cards built on real radio inputs: the checked card gets an accent border, a soft fill and a filled indicator, with price and one-line pitch.",
+  "tags": [
+    "radio",
+    "cards",
+    "plans"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "toggles-switch-list",
+    "toggles-switch-styles",
+    "toggles-checkbox-group",
+    "toggles-radio-list",
+    "toggles-chips"
+  ],
+  "links": {
+    "self": "layouts/toggles-radio-cards.json",
+    "prompt": "prompts/toggles-radio-cards.md",
+    "promptShort": "prompts/toggles-radio-cards.short.md"
+  }
+}

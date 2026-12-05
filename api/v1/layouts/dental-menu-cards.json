@@ -1,0 +1,78 @@
+{
+  "id": "dental-menu-cards",
+  "name": "Service cards with lift",
+  "family": "dental",
+  "category": "Dentists",
+  "group": "business",
+  "blurb": "Three by two cards with an icon, a short description, price and length; the most booked one is marked, and each card lifts on hover. Made for dentists.",
+  "tags": [
+    "services",
+    "cards",
+    "grid",
+    "icons",
+    "motion",
+    "dental"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "dental-nav-bar",
+    "dental-nav-center",
+    "dental-hero-marquee",
+    "dental-hero-stamp",
+    "dental-hero-ticket",
+    "dental-hero-curtain",
+    "dental-hero-collage",
+    "dental-hero-status",
+    "dental-hero-stripes",
+    "dental-menu-ledger",
+    "dental-menu-picker",
+    "dental-menu-board"
+  ],
+  "links": {
+    "self": "layouts/dental-menu-cards.json",
+    "prompt": "prompts/dental-menu-cards.md",
+    "promptShort": "prompts/dental-menu-cards.short.md"
+  }
+}

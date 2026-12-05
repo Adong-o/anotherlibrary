@@ -1,0 +1,72 @@
+{
+  "name": "anotherlibrary",
+  "tagline": "Open source components for websites, apps and software",
+  "version": "1.3.0",
+  "api": "v1",
+  "license": "MIT",
+  "repository": "https://github.com/adong-o/anotherlibrary",
+  "counts": {
+    "designs": 107040,
+    "layouts": 2230,
+    "families": 147,
+    "groups": 7,
+    "styles": 24,
+    "modes": 2,
+    "colorways": 32,
+    "targets": 7,
+    "animated": 2009,
+    "phone": 1
+  },
+  "note": "A design is a layout in one style and one mode: layouts x styles x 2. The slop style is never counted or served.",
+  "static": true,
+  "endpoints": [
+    {
+      "path": "index.json",
+      "summary": "This file: counts, version and every static file"
+    },
+    {
+      "path": "layouts.json",
+      "summary": "Every design: id, name, category, blurb, tags, animated, phone"
+    },
+    {
+      "path": "layouts/{id}.json",
+      "summary": "One design with its styles, modes, targets and links"
+    },
+    {
+      "path": "families.json",
+      "summary": "Categories"
+    },
+    {
+      "path": "groups.json",
+      "summary": "Category groups"
+    },
+    {
+      "path": "styles.json",
+      "summary": "Styles with fonts and palettes"
+    },
+    {
+      "path": "colorways.json",
+      "summary": "Curated colorways"
+    },
+    {
+      "path": "targets.json",
+      "summary": "Languages and frameworks"
+    },
+    {
+      "path": "presets.json",
+      "summary": "Site presets per industry"
+    },
+    {
+      "path": "prompts/{id}.md",
+      "summary": "Exact AI prompt for the default look (HTML, plain, light)"
+    },
+    {
+      "path": "prompts/{id}.short.md",
+      "summary": "Short AI prompt for the default look"
+    },
+    {
+      "path": "openapi.json",
+      "summary": "OpenAPI 3.1 description of the HTTP API"
+    }
+  ]
+}

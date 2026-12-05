@@ -1,0 +1,78 @@
+{
+  "id": "seniors-gallery-reel",
+  "name": "Two reels in opposite directions",
+  "family": "seniors",
+  "category": "Senior care",
+  "group": "business",
+  "blurb": "Two rows of photographs that drift past in opposite directions and slow to a stop under the pointer; a swipeable pair of rows when still. Made for senior care.",
+  "tags": [
+    "gallery",
+    "reel",
+    "marquee",
+    "photos",
+    "motion",
+    "seniors"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "seniors-nav-bar",
+    "seniors-nav-center",
+    "seniors-hero-marquee",
+    "seniors-hero-stamp",
+    "seniors-hero-ticket",
+    "seniors-hero-curtain",
+    "seniors-hero-collage",
+    "seniors-hero-status",
+    "seniors-hero-stripes",
+    "seniors-menu-ledger",
+    "seniors-menu-picker",
+    "seniors-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/seniors-gallery-reel.json",
+    "prompt": "prompts/seniors-gallery-reel.md",
+    "promptShort": "prompts/seniors-gallery-reel.short.md"
+  }
+}

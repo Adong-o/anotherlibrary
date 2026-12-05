@@ -1,0 +1,78 @@
+{
+  "id": "tattoo-gallery-reel",
+  "name": "Two reels in opposite directions",
+  "family": "tattoo",
+  "category": "Tattoo studios",
+  "group": "business",
+  "blurb": "Two rows of photographs that drift past in opposite directions and slow to a stop under the pointer; a swipeable pair of rows when still. Made for tattoo studios.",
+  "tags": [
+    "gallery",
+    "reel",
+    "marquee",
+    "photos",
+    "motion",
+    "tattoo"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tattoo-nav-bar",
+    "tattoo-nav-center",
+    "tattoo-hero-marquee",
+    "tattoo-hero-stamp",
+    "tattoo-hero-ticket",
+    "tattoo-hero-curtain",
+    "tattoo-hero-collage",
+    "tattoo-hero-status",
+    "tattoo-hero-stripes",
+    "tattoo-menu-ledger",
+    "tattoo-menu-picker",
+    "tattoo-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/tattoo-gallery-reel.json",
+    "prompt": "prompts/tattoo-gallery-reel.md",
+    "promptShort": "prompts/tattoo-gallery-reel.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "realestate-menu-ledger",
+  "name": "Price ledger with leaders",
+  "family": "realestate",
+  "category": "Estate agents",
+  "group": "business",
+  "blurb": "A two column price list in the style of a printed menu: names, dotted leaders, prices and a line of detail, with each row drawing in. Made for estate agents.",
+  "tags": [
+    "services",
+    "prices",
+    "menu",
+    "ledger",
+    "motion",
+    "realestate"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "realestate-nav-bar",
+    "realestate-nav-center",
+    "realestate-hero-marquee",
+    "realestate-hero-stamp",
+    "realestate-hero-ticket",
+    "realestate-hero-curtain",
+    "realestate-hero-collage",
+    "realestate-hero-status",
+    "realestate-hero-stripes",
+    "realestate-menu-picker",
+    "realestate-menu-cards",
+    "realestate-menu-board"
+  ],
+  "links": {
+    "self": "layouts/realestate-menu-ledger.json",
+    "prompt": "prompts/realestate-menu-ledger.md",
+    "promptShort": "prompts/realestate-menu-ledger.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "sports-gallery-reel",
+  "name": "Two reels in opposite directions",
+  "family": "sports",
+  "category": "Sports clubs",
+  "group": "business",
+  "blurb": "Two rows of photographs that drift past in opposite directions and slow to a stop under the pointer; a swipeable pair of rows when still. Made for sports clubs.",
+  "tags": [
+    "gallery",
+    "reel",
+    "marquee",
+    "photos",
+    "motion",
+    "sports"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "sports-nav-bar",
+    "sports-nav-center",
+    "sports-hero-marquee",
+    "sports-hero-stamp",
+    "sports-hero-ticket",
+    "sports-hero-curtain",
+    "sports-hero-collage",
+    "sports-hero-status",
+    "sports-hero-stripes",
+    "sports-menu-ledger",
+    "sports-menu-picker",
+    "sports-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/sports-gallery-reel.json",
+    "prompt": "prompts/sports-gallery-reel.md",
+    "promptShort": "prompts/sports-gallery-reel.short.md"
+  }
+}

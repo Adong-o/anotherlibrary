@@ -1,0 +1,71 @@
+{
+  "id": "filters-dropdown-bar",
+  "name": "Dropdown filter bar",
+  "family": "filters",
+  "category": "Filters and search",
+  "group": "components",
+  "blurb": "A bar of filter dropdowns: category checkboxes, price bands, rating and sort. Only one panel stays open at a time, using the details name attribute, and on phones the panel spans the full width under the bar.",
+  "tags": [
+    "dropdown",
+    "details",
+    "toolbar",
+    "facets"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "filters-chip-bar",
+    "filters-facet-sidebar",
+    "filters-price-histogram",
+    "filters-sort-view-toolbar",
+    "filters-applied-chips",
+    "filters-swatches-sizes",
+    "filters-search-sheet"
+  ],
+  "links": {
+    "self": "layouts/filters-dropdown-bar.json",
+    "prompt": "prompts/filters-dropdown-bar.md",
+    "promptShort": "prompts/filters-dropdown-bar.short.md"
+  }
+}

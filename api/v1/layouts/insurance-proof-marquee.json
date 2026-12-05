@@ -1,0 +1,78 @@
+{
+  "id": "insurance-proof-marquee",
+  "name": "Ribbon of short reviews",
+  "family": "insurance",
+  "category": "Insurance",
+  "group": "business",
+  "blurb": "A rating line, then a ribbon of one line reviews with stars and names sliding past in a loop; a swipeable row without motion. Made for insurance.",
+  "tags": [
+    "reviews",
+    "ribbon",
+    "marquee",
+    "quotes",
+    "motion",
+    "insurance"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "insurance-nav-bar",
+    "insurance-nav-center",
+    "insurance-hero-marquee",
+    "insurance-hero-stamp",
+    "insurance-hero-ticket",
+    "insurance-hero-curtain",
+    "insurance-hero-collage",
+    "insurance-hero-status",
+    "insurance-hero-stripes",
+    "insurance-menu-ledger",
+    "insurance-menu-picker",
+    "insurance-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/insurance-proof-marquee.json",
+    "prompt": "prompts/insurance-proof-marquee.md",
+    "promptShort": "prompts/insurance-proof-marquee.short.md"
+  }
+}

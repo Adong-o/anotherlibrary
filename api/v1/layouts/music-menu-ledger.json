@@ -1,0 +1,78 @@
+{
+  "id": "music-menu-ledger",
+  "name": "Price ledger with leaders",
+  "family": "music",
+  "category": "Bands and musicians",
+  "group": "business",
+  "blurb": "A two column price list in the style of a printed menu: names, dotted leaders, prices and a line of detail, with each row drawing in. Made for bands and musicians.",
+  "tags": [
+    "services",
+    "prices",
+    "menu",
+    "ledger",
+    "motion",
+    "music"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "music-nav-bar",
+    "music-nav-center",
+    "music-hero-marquee",
+    "music-hero-stamp",
+    "music-hero-ticket",
+    "music-hero-curtain",
+    "music-hero-collage",
+    "music-hero-status",
+    "music-hero-stripes",
+    "music-menu-picker",
+    "music-menu-cards",
+    "music-menu-board"
+  ],
+  "links": {
+    "self": "layouts/music-menu-ledger.json",
+    "prompt": "prompts/music-menu-ledger.md",
+    "promptShort": "prompts/music-menu-ledger.short.md"
+  }
+}

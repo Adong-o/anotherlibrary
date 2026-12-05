@@ -1,0 +1,68 @@
+{
+  "id": "progress-usage",
+  "name": "Plan usage meters",
+  "family": "progress",
+  "category": "Progress and loaders",
+  "group": "components",
+  "blurb": "A usage card with three meters: a segmented storage bar with legend, API requests that turn amber near the limit and seats used, plus an upgrade link.",
+  "tags": [
+    "usage",
+    "meters",
+    "billing"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "progress-bars",
+    "progress-rings",
+    "progress-spinners",
+    "progress-goal",
+    "progress-checklist"
+  ],
+  "links": {
+    "self": "layouts/progress-usage.json",
+    "prompt": "prompts/progress-usage.md",
+    "promptShort": "prompts/progress-usage.short.md"
+  }
+}

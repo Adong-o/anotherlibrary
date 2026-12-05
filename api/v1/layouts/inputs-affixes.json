@@ -1,0 +1,70 @@
+{
+  "id": "inputs-affixes",
+  "name": "Prefix, suffix and attached actions",
+  "family": "inputs",
+  "category": "Inputs and selects",
+  "group": "components",
+  "blurb": "Input groups that share one border: URL scheme and domain, currency with unit, country code select, search with a key hint and a copy field with an attached button.",
+  "tags": [
+    "groups",
+    "prefix",
+    "suffix",
+    "attached"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "inputs-states",
+    "inputs-floating",
+    "inputs-composer",
+    "inputs-selects",
+    "inputs-steppers",
+    "inputs-password"
+  ],
+  "links": {
+    "self": "layouts/inputs-affixes.json",
+    "prompt": "prompts/inputs-affixes.md",
+    "promptShort": "prompts/inputs-affixes.short.md"
+  }
+}

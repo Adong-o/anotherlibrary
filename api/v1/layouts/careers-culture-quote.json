@@ -1,0 +1,67 @@
+{
+  "id": "careers-culture-quote",
+  "name": "Culture photos with quote",
+  "family": "careers",
+  "category": "Careers",
+  "group": "marketing",
+  "blurb": "A pair of candid team photographs beside a short culture statement, a quote from a teammate with a portrait and a button to the open roles. Shows how it feels to work there.",
+  "tags": [
+    "culture",
+    "photos",
+    "quote",
+    "team"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "careers-open-roles",
+    "careers-perks-grid",
+    "careers-role-detail"
+  ],
+  "links": {
+    "self": "layouts/careers-culture-quote.json",
+    "prompt": "prompts/careers-culture-quote.md",
+    "promptShort": "prompts/careers-culture-quote.short.md"
+  }
+}

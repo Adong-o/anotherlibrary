@@ -1,0 +1,79 @@
+{
+  "id": "portfolio-proof-cross",
+  "name": "Cross-fading client quotes",
+  "family": "portfolio",
+  "category": "Portfolio and personal",
+  "group": "business",
+  "blurb": "One large client quote at a time, fading to the next every six seconds with a row of dots showing where you are; hover to hold it. Without animation all the quotes stack and read in order.",
+  "tags": [
+    "testimonials",
+    "quotes",
+    "cross-fade",
+    "carousel",
+    "clients",
+    "dots",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "portfolio-nav-pill",
+    "portfolio-nav-index",
+    "portfolio-hero-giant",
+    "portfolio-hero-roles",
+    "portfolio-hero-card",
+    "portfolio-hero-terminal",
+    "portfolio-work-index",
+    "portfolio-work-grid",
+    "portfolio-work-rail",
+    "portfolio-work-case",
+    "portfolio-about-sticky",
+    "portfolio-about-timeline"
+  ],
+  "links": {
+    "self": "layouts/portfolio-proof-cross.json",
+    "prompt": "prompts/portfolio-proof-cross.md",
+    "promptShort": "prompts/portfolio-proof-cross.short.md"
+  }
+}

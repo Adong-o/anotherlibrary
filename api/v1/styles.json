@@ -1,0 +1,722 @@
+[
+  {
+    "id": "plain",
+    "name": "Plain",
+    "tagline": "Quiet, neutral, built to disappear.",
+    "fonts": {
+      "display": "Inter",
+      "body": "Inter",
+      "mono": "Geist Mono"
+    },
+    "light": {
+      "bg": "#ffffff",
+      "surface": "#fbfbfc",
+      "fg": "#0f1419",
+      "muted": "#586274",
+      "border": "#e4e7ec",
+      "accent": "#2f5df0",
+      "accentFg": "#ffffff",
+      "accent2": "#0f8f94"
+    },
+    "dark": {
+      "bg": "#0c0e12",
+      "surface": "#12151b",
+      "fg": "#eef1f6",
+      "muted": "#9aa4b6",
+      "border": "#232a35",
+      "accent": "#7b9bff",
+      "accentFg": "#0c0e12",
+      "accent2": "#3dd6c6"
+    }
+  },
+  {
+    "id": "pulse",
+    "name": "Pulse",
+    "tagline": "Saturated brand gradient with a soft glow.",
+    "fonts": {
+      "display": "Plus Jakarta Sans",
+      "body": "Plus Jakarta Sans",
+      "mono": "Geist Mono"
+    },
+    "light": {
+      "bg": "#fbfaff",
+      "surface": "#ffffff",
+      "fg": "#17142b",
+      "muted": "#5c5878",
+      "border": "#e6e3f5",
+      "accent": "#6439ff",
+      "accentFg": "#ffffff",
+      "accent2": "#d4287f"
+    },
+    "dark": {
+      "bg": "#0e0b1f",
+      "surface": "#171330",
+      "fg": "#f3f1ff",
+      "muted": "#a9a4c9",
+      "border": "#2a2550",
+      "accent": "#7a52ff",
+      "accentFg": "#ffffff",
+      "accent2": "#d4287f"
+    }
+  },
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "tagline": "Glass panels and glowing gradients.",
+    "fonts": {
+      "display": "Sora",
+      "body": "Onest",
+      "mono": "Geist Mono"
+    },
+    "light": {
+      "bg": "#f5f6ff",
+      "surface": "#ffffff",
+      "fg": "#101230",
+      "muted": "#555a80",
+      "border": "#dfe2f7",
+      "accent": "#4a40e0",
+      "accentFg": "#ffffff",
+      "accent2": "#0b86a8"
+    },
+    "dark": {
+      "bg": "#070816",
+      "surface": "#0f1129",
+      "fg": "#eef0ff",
+      "muted": "#9ea3cc",
+      "border": "#23264d",
+      "accent": "#8577ff",
+      "accentFg": "#070816",
+      "accent2": "#22d3ee"
+    }
+  },
+  {
+    "id": "brutal",
+    "name": "Brutal",
+    "tagline": "Thick borders, hard shadows, loud color.",
+    "fonts": {
+      "display": "Space Grotesk",
+      "body": "Space Grotesk",
+      "mono": "Space Mono"
+    },
+    "light": {
+      "bg": "#ebe6ff",
+      "surface": "#ffffff",
+      "fg": "#0a0a0a",
+      "muted": "#40404c",
+      "border": "#0a0a0a",
+      "accent": "#ff5c97",
+      "accentFg": "#0a0a0a",
+      "accent2": "#ffd23f"
+    },
+    "dark": {
+      "bg": "#14121f",
+      "surface": "#1f1c30",
+      "fg": "#fffdf5",
+      "muted": "#bdb8d6",
+      "border": "#fffdf5",
+      "accent": "#ff6fa5",
+      "accentFg": "#14121f",
+      "accent2": "#ffd23f"
+    }
+  },
+  {
+    "id": "editorial",
+    "name": "Editorial",
+    "tagline": "Serif headlines, hairline rules, generous measure.",
+    "fonts": {
+      "display": "Fraunces",
+      "body": "Hanken Grotesk",
+      "mono": "DM Mono"
+    },
+    "light": {
+      "bg": "#fcfcfa",
+      "surface": "#ffffff",
+      "fg": "#161814",
+      "muted": "#575c52",
+      "border": "#dcddd6",
+      "accent": "#1f5f46",
+      "accentFg": "#ffffff",
+      "accent2": "#2f4f7f"
+    },
+    "dark": {
+      "bg": "#121411",
+      "surface": "#191c17",
+      "fg": "#eef0e8",
+      "muted": "#a3a99a",
+      "border": "#2a2e27",
+      "accent": "#7fcf9f",
+      "accentFg": "#0e130f",
+      "accent2": "#8fb0e6"
+    }
+  },
+  {
+    "id": "swiss",
+    "name": "Swiss",
+    "tagline": "Strict grid, heavy type, one loud red.",
+    "fonts": {
+      "display": "Archivo",
+      "body": "Archivo",
+      "mono": "IBM Plex Mono"
+    },
+    "light": {
+      "bg": "#f3f3f1",
+      "surface": "#ffffff",
+      "fg": "#0b0b0b",
+      "muted": "#525252",
+      "border": "#0b0b0b",
+      "accent": "#d90f1b",
+      "accentFg": "#ffffff",
+      "accent2": "#0b0b0b"
+    },
+    "dark": {
+      "bg": "#0b0b0b",
+      "surface": "#151515",
+      "fg": "#f5f5f5",
+      "muted": "#a3a3a3",
+      "border": "#3b3b3b",
+      "accent": "#ff4237",
+      "accentFg": "#0b0b0b",
+      "accent2": "#f5f5f5"
+    }
+  },
+  {
+    "id": "terminal",
+    "name": "Terminal",
+    "tagline": "Monospace, prompts and scan lines.",
+    "fonts": {
+      "display": "JetBrains Mono",
+      "body": "JetBrains Mono",
+      "mono": "JetBrains Mono"
+    },
+    "light": {
+      "bg": "#f3f6f1",
+      "surface": "#ffffff",
+      "fg": "#14201a",
+      "muted": "#4b6054",
+      "border": "#cbd5cd",
+      "accent": "#0a7a38",
+      "accentFg": "#ffffff",
+      "accent2": "#9a5400"
+    },
+    "dark": {
+      "bg": "#080d0a",
+      "surface": "#0e1511",
+      "fg": "#d3f2de",
+      "muted": "#86a995",
+      "border": "#1c2b22",
+      "accent": "#3df58a",
+      "accentFg": "#04120a",
+      "accent2": "#ffb454"
+    }
+  },
+  {
+    "id": "soft",
+    "name": "Soft",
+    "tagline": "Pastel, pillowy and friendly.",
+    "fonts": {
+      "display": "Outfit",
+      "body": "Figtree",
+      "mono": "DM Mono"
+    },
+    "light": {
+      "bg": "#fff6f1",
+      "surface": "#ffffff",
+      "fg": "#2a1f2d",
+      "muted": "#6a5a6e",
+      "border": "#f1dfe0",
+      "accent": "#d03a60",
+      "accentFg": "#ffffff",
+      "accent2": "#6f5ee6"
+    },
+    "dark": {
+      "bg": "#1a1320",
+      "surface": "#241a2c",
+      "fg": "#fff0f4",
+      "muted": "#c9b3c8",
+      "border": "#3a2a43",
+      "accent": "#ff8aa6",
+      "accentFg": "#2a0f1a",
+      "accent2": "#a99bff"
+    }
+  },
+  {
+    "id": "neon",
+    "name": "Neon",
+    "tagline": "Cyber glow on a midnight grid.",
+    "fonts": {
+      "display": "Unbounded",
+      "body": "Geist",
+      "mono": "Geist Mono"
+    },
+    "light": {
+      "bg": "#fbf6ff",
+      "surface": "#ffffff",
+      "fg": "#1a0b2e",
+      "muted": "#5a4a78",
+      "border": "#e7d9fb",
+      "accent": "#b61fc8",
+      "accentFg": "#ffffff",
+      "accent2": "#0284c7"
+    },
+    "dark": {
+      "bg": "#080512",
+      "surface": "#110c22",
+      "fg": "#f6eeff",
+      "muted": "#ac9ed2",
+      "border": "#2a1f4d",
+      "accent": "#e044ff",
+      "accentFg": "#12051c",
+      "accent2": "#22e3ff"
+    }
+  },
+  {
+    "id": "bento",
+    "name": "Bento",
+    "tagline": "Big rounded tiles on a soft canvas.",
+    "fonts": {
+      "display": "Geist",
+      "body": "Geist",
+      "mono": "Geist Mono"
+    },
+    "light": {
+      "bg": "#f1f1f3",
+      "surface": "#ffffff",
+      "fg": "#0b0b0f",
+      "muted": "#5b5b66",
+      "border": "#e3e3e8",
+      "accent": "#111113",
+      "accentFg": "#ffffff",
+      "accent2": "#2f63f0"
+    },
+    "dark": {
+      "bg": "#09090b",
+      "surface": "#151518",
+      "fg": "#f4f4f6",
+      "muted": "#9a9aa6",
+      "border": "#25252a",
+      "accent": "#f4f4f6",
+      "accentFg": "#09090b",
+      "accent2": "#7399ff"
+    }
+  },
+  {
+    "id": "sunset",
+    "name": "Sunset",
+    "tagline": "Warm color blocks and heavy rounded type.",
+    "fonts": {
+      "display": "Bricolage Grotesque",
+      "body": "Schibsted Grotesk",
+      "mono": "Geist Mono"
+    },
+    "light": {
+      "bg": "#fff4ef",
+      "surface": "#ffffff",
+      "fg": "#2b1210",
+      "muted": "#7a4a44",
+      "border": "#f6d9cf",
+      "accent": "#f0521f",
+      "accentFg": "#2b1210",
+      "accent2": "#e0237a"
+    },
+    "dark": {
+      "bg": "#1d0d12",
+      "surface": "#2a1219",
+      "fg": "#fff0e8",
+      "muted": "#d6a99e",
+      "border": "#46222b",
+      "accent": "#ff7a45",
+      "accentFg": "#220d06",
+      "accent2": "#ff4f9a"
+    }
+  },
+  {
+    "id": "grove",
+    "name": "Grove",
+    "tagline": "Organic greens with a friendly serif.",
+    "fonts": {
+      "display": "Young Serif",
+      "body": "Figtree",
+      "mono": "DM Mono"
+    },
+    "light": {
+      "bg": "#f4f8f1",
+      "surface": "#ffffff",
+      "fg": "#14291d",
+      "muted": "#4a6655",
+      "border": "#d9e6d8",
+      "accent": "#2a7449",
+      "accentFg": "#ffffff",
+      "accent2": "#b97709"
+    },
+    "dark": {
+      "bg": "#0e1a13",
+      "surface": "#14241a",
+      "fg": "#e8f4e8",
+      "muted": "#9ab8a2",
+      "border": "#223a2a",
+      "accent": "#6fdc9c",
+      "accentFg": "#06180d",
+      "accent2": "#f2c26b"
+    }
+  },
+  {
+    "id": "marine",
+    "name": "Marine",
+    "tagline": "Cool blues, clean and confident.",
+    "fonts": {
+      "display": "Manrope",
+      "body": "Manrope",
+      "mono": "JetBrains Mono"
+    },
+    "light": {
+      "bg": "#f5fafc",
+      "surface": "#ffffff",
+      "fg": "#08283a",
+      "muted": "#456578",
+      "border": "#d6e6ee",
+      "accent": "#0a6cb0",
+      "accentFg": "#ffffff",
+      "accent2": "#0b8f8f"
+    },
+    "dark": {
+      "bg": "#061a26",
+      "surface": "#0b2535",
+      "fg": "#e6f4fb",
+      "muted": "#93b6c9",
+      "border": "#17394d",
+      "accent": "#4cb8ff",
+      "accentFg": "#04202f",
+      "accent2": "#2dd4bf"
+    }
+  },
+  {
+    "id": "noir",
+    "name": "Noir",
+    "tagline": "Luxury dark with gold hairlines.",
+    "fonts": {
+      "display": "Playfair Display",
+      "body": "DM Sans",
+      "mono": "DM Mono"
+    },
+    "light": {
+      "bg": "#faf8f3",
+      "surface": "#ffffff",
+      "fg": "#17140f",
+      "muted": "#5c5546",
+      "border": "#e6dfd0",
+      "accent": "#85661c",
+      "accentFg": "#ffffff",
+      "accent2": "#5c4a2a"
+    },
+    "dark": {
+      "bg": "#0c0b0a",
+      "surface": "#151311",
+      "fg": "#f3eee4",
+      "muted": "#a79f90",
+      "border": "#2c2822",
+      "accent": "#d4af6a",
+      "accentFg": "#1a1409",
+      "accent2": "#b0865a"
+    }
+  },
+  {
+    "id": "sticker",
+    "name": "Sticker",
+    "tagline": "Chunky outlines, offset color and a playful tilt.",
+    "fonts": {
+      "display": "Syne",
+      "body": "Lexend",
+      "mono": "Space Mono"
+    },
+    "light": {
+      "bg": "#e8f5ff",
+      "surface": "#ffffff",
+      "fg": "#14213d",
+      "muted": "#46557a",
+      "border": "#14213d",
+      "accent": "#ff5d8f",
+      "accentFg": "#14213d",
+      "accent2": "#ffcf33"
+    },
+    "dark": {
+      "bg": "#101a33",
+      "surface": "#18254a",
+      "fg": "#fdf6e3",
+      "muted": "#b4bfdc",
+      "border": "#dcd6c4",
+      "accent": "#ff7aa5",
+      "accentFg": "#101a33",
+      "accent2": "#ffd84d"
+    }
+  },
+  {
+    "id": "blueprint",
+    "name": "Blueprint",
+    "tagline": "Technical drawing: grids, dashes and mono labels.",
+    "fonts": {
+      "display": "IBM Plex Mono",
+      "body": "Instrument Sans",
+      "mono": "IBM Plex Mono"
+    },
+    "light": {
+      "bg": "#f5f8ff",
+      "surface": "#ffffff",
+      "fg": "#0d2149",
+      "muted": "#44578a",
+      "border": "#b9c8ea",
+      "accent": "#1b4ad0",
+      "accentFg": "#ffffff",
+      "accent2": "#c2610a"
+    },
+    "dark": {
+      "bg": "#0d2a66",
+      "surface": "#123488",
+      "fg": "#eaf1ff",
+      "muted": "#b3c7f3",
+      "border": "#4a6ab8",
+      "accent": "#ffd166",
+      "accentFg": "#0d2a66",
+      "accent2": "#8fd3ff"
+    }
+  },
+  {
+    "id": "frost",
+    "name": "Frost",
+    "tagline": "Frosted glass over a soft mesh gradient.",
+    "fonts": {
+      "display": "Red Hat Display",
+      "body": "Red Hat Display",
+      "mono": "Geist Mono"
+    },
+    "light": {
+      "bg": "#edf1ff",
+      "surface": "#ffffff",
+      "fg": "#14183a",
+      "muted": "#4f557e",
+      "border": "#d3daf7",
+      "accent": "#2457e0",
+      "accentFg": "#ffffff",
+      "accent2": "#0f9a8b"
+    },
+    "dark": {
+      "bg": "#0b1126",
+      "surface": "#162040",
+      "fg": "#eaf0ff",
+      "muted": "#a0b1de",
+      "border": "#2a3868",
+      "accent": "#6b95ff",
+      "accentFg": "#06112e",
+      "accent2": "#2dd4bf"
+    }
+  },
+  {
+    "id": "ember",
+    "name": "Ember",
+    "tagline": "Poster black, big serif display, one hot accent.",
+    "fonts": {
+      "display": "Instrument Serif",
+      "body": "Instrument Sans",
+      "mono": "DM Mono"
+    },
+    "light": {
+      "bg": "#f4f4f2",
+      "surface": "#ffffff",
+      "fg": "#111010",
+      "muted": "#5a5651",
+      "border": "#dcdad5",
+      "accent": "#d0430c",
+      "accentFg": "#ffffff",
+      "accent2": "#c77700"
+    },
+    "dark": {
+      "bg": "#0b0a09",
+      "surface": "#161412",
+      "fg": "#f5f1ea",
+      "muted": "#aaa398",
+      "border": "#2a2623",
+      "accent": "#ff6a2b",
+      "accentFg": "#190a03",
+      "accent2": "#ffb347"
+    }
+  },
+  {
+    "id": "clay",
+    "name": "Clay",
+    "tagline": "Warm, tactile surfaces that look pressed from clay.",
+    "fonts": {
+      "display": "Lexend",
+      "body": "DM Sans",
+      "mono": "DM Mono"
+    },
+    "light": {
+      "bg": "#f3ebe3",
+      "surface": "#faf5ef",
+      "fg": "#2b2119",
+      "muted": "#6b5a4c",
+      "border": "#e1d3c5",
+      "accent": "#b0442a",
+      "accentFg": "#fffaf5",
+      "accent2": "#3d6b5e"
+    },
+    "dark": {
+      "bg": "#1d1713",
+      "surface": "#272019",
+      "fg": "#f6ece2",
+      "muted": "#bba998",
+      "border": "#3a2f26",
+      "accent": "#e9805f",
+      "accentFg": "#1d1713",
+      "accent2": "#8dc4b0"
+    }
+  },
+  {
+    "id": "paper",
+    "name": "Paper",
+    "tagline": "Newsprint, ink rules and one spot color.",
+    "fonts": {
+      "display": "Gloock",
+      "body": "Newsreader",
+      "mono": "Space Mono"
+    },
+    "light": {
+      "bg": "#efe9dc",
+      "surface": "#f8f4ea",
+      "fg": "#16130f",
+      "muted": "#5a5247",
+      "border": "#b9ae98",
+      "accent": "#b72f14",
+      "accentFg": "#fff8ee",
+      "accent2": "#1e3a5f"
+    },
+    "dark": {
+      "bg": "#15130f",
+      "surface": "#1d1a15",
+      "fg": "#f1ead9",
+      "muted": "#b4aa97",
+      "border": "#4a4338",
+      "accent": "#ff7a59",
+      "accentFg": "#15130f",
+      "accent2": "#8fb4e8"
+    }
+  },
+  {
+    "id": "carbon",
+    "name": "Carbon",
+    "tagline": "Graphite, hairline borders and one signal lime.",
+    "fonts": {
+      "display": "Hanken Grotesk",
+      "body": "Hanken Grotesk",
+      "mono": "JetBrains Mono"
+    },
+    "light": {
+      "bg": "#fafaf9",
+      "surface": "#ffffff",
+      "fg": "#0c0c0b",
+      "muted": "#5c5c57",
+      "border": "#e5e5e1",
+      "accent": "#3d6b00",
+      "accentFg": "#f7ffe8",
+      "accent2": "#0c0c0b"
+    },
+    "dark": {
+      "bg": "#0b0b0a",
+      "surface": "#121211",
+      "fg": "#f2f2ee",
+      "muted": "#a3a39b",
+      "border": "#242421",
+      "accent": "#c6f432",
+      "accentFg": "#0b0b0a",
+      "accent2": "#f2f2ee"
+    }
+  },
+  {
+    "id": "sand",
+    "name": "Sand",
+    "tagline": "Calm sand tones, deep teal and a serif voice.",
+    "fonts": {
+      "display": "Lora",
+      "body": "Manrope",
+      "mono": "Geist Mono"
+    },
+    "light": {
+      "bg": "#f6f0e6",
+      "surface": "#fcf9f3",
+      "fg": "#1f2a2c",
+      "muted": "#5b6a6b",
+      "border": "#e4d9c6",
+      "accent": "#0f5f68",
+      "accentFg": "#f6fbfa",
+      "accent2": "#c0613a"
+    },
+    "dark": {
+      "bg": "#10191a",
+      "surface": "#162223",
+      "fg": "#eef3ef",
+      "muted": "#a2b4b1",
+      "border": "#25393a",
+      "accent": "#5fc3c9",
+      "accentFg": "#0a1213",
+      "accent2": "#e6925f"
+    }
+  },
+  {
+    "id": "bevel",
+    "name": "Bevel",
+    "tagline": "Flat gray desktop chrome with beveled edges.",
+    "fonts": {
+      "display": "Archivo",
+      "body": "Instrument Sans",
+      "mono": "IBM Plex Mono"
+    },
+    "light": {
+      "bg": "#d4d0c4",
+      "surface": "#e9e6dc",
+      "fg": "#101010",
+      "muted": "#4a4a46",
+      "border": "#7a7870",
+      "accent": "#10307a",
+      "accentFg": "#ffffff",
+      "accent2": "#0a6a6a"
+    },
+    "dark": {
+      "bg": "#262622",
+      "surface": "#33332e",
+      "fg": "#f0efe6",
+      "muted": "#b8b6a8",
+      "border": "#7c7a70",
+      "accent": "#7fa6ff",
+      "accentFg": "#0b0f1c",
+      "accent2": "#5fd4c4"
+    }
+  },
+  {
+    "id": "citrus",
+    "name": "Citrus",
+    "tagline": "Sunny lemon canvas, deep green and chunky buttons.",
+    "fonts": {
+      "display": "Red Hat Display",
+      "body": "Onest",
+      "mono": "DM Mono"
+    },
+    "light": {
+      "bg": "#fff9d6",
+      "surface": "#ffffff",
+      "fg": "#1b2410",
+      "muted": "#5a6240",
+      "border": "#ece4a6",
+      "accent": "#1d5c2e",
+      "accentFg": "#fffbe0",
+      "accent2": "#e0a100"
+    },
+    "dark": {
+      "bg": "#14180c",
+      "surface": "#1d2314",
+      "fg": "#fbf6d9",
+      "muted": "#bfc09a",
+      "border": "#323a20",
+      "accent": "#ffe14d",
+      "accentFg": "#14180c",
+      "accent2": "#8ddc7a"
+    }
+  }
+]

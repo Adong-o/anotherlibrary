@@ -1,0 +1,78 @@
+{
+  "id": "consulting-hero-marquee",
+  "name": "Poster with ticker",
+  "family": "consulting",
+  "category": "Consulting",
+  "group": "business",
+  "blurb": "A poster headline that rises word by word beside two overlapping photos, with a ticker of the services scrolling underneath. Made for consulting.",
+  "tags": [
+    "hero",
+    "ticker",
+    "poster",
+    "photos",
+    "motion",
+    "consulting"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "consulting-nav-bar",
+    "consulting-nav-center",
+    "consulting-hero-stamp",
+    "consulting-hero-ticket",
+    "consulting-hero-curtain",
+    "consulting-hero-collage",
+    "consulting-hero-status",
+    "consulting-hero-stripes",
+    "consulting-menu-ledger",
+    "consulting-menu-picker",
+    "consulting-menu-cards",
+    "consulting-menu-board"
+  ],
+  "links": {
+    "self": "layouts/consulting-hero-marquee.json",
+    "prompt": "prompts/consulting-hero-marquee.md",
+    "promptShort": "prompts/consulting-hero-marquee.short.md"
+  }
+}

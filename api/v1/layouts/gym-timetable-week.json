@@ -1,0 +1,78 @@
+{
+  "id": "gym-timetable-week",
+  "name": "Weekly timetable with filters",
+  "family": "gym",
+  "category": "Gyms and studios",
+  "group": "business",
+  "blurb": "A seven day class timetable with class types, coaches and times; filter chips dim every class except the type you want. Made for gyms and studios.",
+  "tags": [
+    "timetable",
+    "schedule",
+    "classes",
+    "filters",
+    "motion",
+    "gym"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "gym-nav-bar",
+    "gym-nav-center",
+    "gym-hero-marquee",
+    "gym-hero-stamp",
+    "gym-hero-ticket",
+    "gym-hero-curtain",
+    "gym-hero-collage",
+    "gym-hero-status",
+    "gym-hero-stripes",
+    "gym-menu-ledger",
+    "gym-menu-picker",
+    "gym-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/gym-timetable-week.json",
+    "prompt": "prompts/gym-timetable-week.md",
+    "promptShort": "prompts/gym-timetable-week.short.md"
+  }
+}

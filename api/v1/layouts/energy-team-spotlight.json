@@ -1,0 +1,78 @@
+{
+  "id": "energy-team-spotlight",
+  "name": "Spotlight and the rest",
+  "family": "energy",
+  "category": "Energy and solar",
+  "group": "business",
+  "blurb": "One person gets the stage with a large portrait, a quote and their specialities; the others sit beside as a compact list. Made for energy and solar.",
+  "tags": [
+    "team",
+    "featured",
+    "portrait",
+    "quote",
+    "motion",
+    "energy"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "energy-nav-bar",
+    "energy-nav-center",
+    "energy-hero-marquee",
+    "energy-hero-stamp",
+    "energy-hero-ticket",
+    "energy-hero-curtain",
+    "energy-hero-collage",
+    "energy-hero-status",
+    "energy-hero-stripes",
+    "energy-menu-ledger",
+    "energy-menu-picker",
+    "energy-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/energy-team-spotlight.json",
+    "prompt": "prompts/energy-team-spotlight.md",
+    "promptShort": "prompts/energy-team-spotlight.short.md"
+  }
+}

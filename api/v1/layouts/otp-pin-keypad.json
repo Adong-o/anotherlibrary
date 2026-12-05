@@ -1,0 +1,66 @@
+{
+  "id": "otp-pin-keypad",
+  "name": "PIN with numeric keypad",
+  "family": "otp",
+  "category": "Code inputs",
+  "group": "components",
+  "blurb": "A four dot passcode screen for apps: filled and empty dots above a three by four keypad of large round keys with a backspace button and a Face ID shortcut.",
+  "tags": [
+    "pin",
+    "keypad",
+    "mobile"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "otp-boxes",
+    "otp-single-field",
+    "otp-verify-card"
+  ],
+  "links": {
+    "self": "layouts/otp-pin-keypad.json",
+    "prompt": "prompts/otp-pin-keypad.md",
+    "promptShort": "prompts/otp-pin-keypad.short.md"
+  }
+}

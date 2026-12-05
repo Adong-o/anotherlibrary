@@ -1,0 +1,58 @@
+[
+  {
+    "id": "marketing",
+    "name": "Website sections",
+    "blurb": "Heroes, features, pricing, footers and every other block a landing page is made of.",
+    "icon": "megaphone",
+    "families": 30,
+    "layouts": 177
+  },
+  {
+    "id": "components",
+    "name": "Interface components",
+    "blurb": "Cards, forms, filters, menus, tables, modals and the small parts of an interface.",
+    "icon": "blocks",
+    "families": 44,
+    "layouts": 336
+  },
+  {
+    "id": "auth",
+    "name": "Authentication",
+    "blurb": "Sign in, sign up, recovery, passkeys and two-factor screens with wiring code.",
+    "icon": "shield-check",
+    "families": 1,
+    "layouts": 1
+  },
+  {
+    "id": "mobile",
+    "name": "Mobile app screens",
+    "blurb": "Phone screens for every kind of app, also exported as React Native and Flutter.",
+    "icon": "smartphone",
+    "families": 1,
+    "layouts": 1
+  },
+  {
+    "id": "appsite",
+    "name": "App landing pages",
+    "blurb": "Hero, screenshot, download and review sections for the website of a mobile app.",
+    "icon": "tablet-smartphone",
+    "families": 8,
+    "layouts": 17
+  },
+  {
+    "id": "business",
+    "name": "Business websites",
+    "blurb": "Restaurants, clinics, hotels, studios, agencies, schools, portfolios and more.",
+    "icon": "store",
+    "families": 52,
+    "layouts": 1676
+  },
+  {
+    "id": "commerce",
+    "name": "Online shops",
+    "blurb": "Product grids, product pages, carts, checkout and account screens.",
+    "icon": "shopping-bag",
+    "families": 11,
+    "layouts": 22
+  }
+]

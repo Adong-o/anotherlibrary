@@ -1,0 +1,69 @@
+{
+  "id": "steps-icon-cards",
+  "name": "Icon cards with step labels",
+  "family": "steps",
+  "category": "How it works",
+  "group": "marketing",
+  "blurb": "Four cards with an icon tile, a small Step label and a short description, two across on tablets and four on desktop. Friendly and scannable for onboarding flows.",
+  "tags": [
+    "cards",
+    "icons",
+    "grid",
+    "onboarding"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "steps-numbered-row",
+    "steps-vertical-timeline",
+    "steps-large-numerals",
+    "steps-photo-strip",
+    "steps-onboarding-checklist"
+  ],
+  "links": {
+    "self": "layouts/steps-icon-cards.json",
+    "prompt": "prompts/steps-icon-cards.md",
+    "promptShort": "prompts/steps-icon-cards.short.md"
+  }
+}

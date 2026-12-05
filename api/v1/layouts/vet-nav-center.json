@@ -1,0 +1,78 @@
+{
+  "id": "vet-nav-center",
+  "name": "Centered brand, split links",
+  "family": "vet",
+  "category": "Vets and pet care",
+  "group": "business",
+  "blurb": "The brand sits in the middle with three links on each side and a booking button on the far right; one tidy menu on a phone. Made for vets and pet care.",
+  "tags": [
+    "navigation",
+    "centered",
+    "header",
+    "split",
+    "motion",
+    "vet"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "vet-nav-bar",
+    "vet-hero-marquee",
+    "vet-hero-stamp",
+    "vet-hero-ticket",
+    "vet-hero-curtain",
+    "vet-hero-collage",
+    "vet-hero-status",
+    "vet-hero-stripes",
+    "vet-menu-ledger",
+    "vet-menu-picker",
+    "vet-menu-cards",
+    "vet-menu-board"
+  ],
+  "links": {
+    "self": "layouts/vet-nav-center.json",
+    "prompt": "prompts/vet-nav-center.md",
+    "promptShort": "prompts/vet-nav-center.short.md"
+  }
+}

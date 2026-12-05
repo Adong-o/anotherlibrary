@@ -1,0 +1,78 @@
+{
+  "id": "salon-book-treatments",
+  "name": "Visit builder with timeline",
+  "family": "salon",
+  "category": "Salons and spas",
+  "group": "business",
+  "blurb": "Tick treatments and a timeline bar fills up segment by segment while the time and the total count up beside it, with no script; one button sends the request. Made for salons and spas.",
+  "tags": [
+    "treatments",
+    "timeline",
+    "booking",
+    "calculator",
+    "motion",
+    "salon"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "salon-nav-bar",
+    "salon-nav-center",
+    "salon-hero-marquee",
+    "salon-hero-stamp",
+    "salon-hero-ticket",
+    "salon-hero-curtain",
+    "salon-hero-collage",
+    "salon-hero-status",
+    "salon-hero-stripes",
+    "salon-menu-ledger",
+    "salon-menu-picker",
+    "salon-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/salon-book-treatments.json",
+    "prompt": "prompts/salon-book-treatments.md",
+    "promptShort": "prompts/salon-book-treatments.short.md"
+  }
+}

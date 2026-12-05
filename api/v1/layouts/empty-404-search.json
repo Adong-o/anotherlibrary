@@ -1,0 +1,74 @@
+{
+  "id": "empty-404-search",
+  "name": "404 with search and links",
+  "family": "empty",
+  "category": "Empty and error states",
+  "group": "components",
+  "blurb": "A helpful 404: a plain heading, a search field with a Search button, and a grid of four popular pages (dashboard, documentation, pricing, help) so people can recover without going back.",
+  "tags": [
+    "404",
+    "search",
+    "links",
+    "recovery"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "empty-404-numerals",
+    "empty-404-photo",
+    "empty-maintenance",
+    "empty-500",
+    "empty-403",
+    "empty-offline",
+    "empty-blank-slate",
+    "empty-no-results",
+    "empty-inbox-zero",
+    "empty-link-expired"
+  ],
+  "links": {
+    "self": "layouts/empty-404-search.json",
+    "prompt": "prompts/empty-404-search.md",
+    "promptShort": "prompts/empty-404-search.short.md"
+  }
+}

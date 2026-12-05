@@ -1,0 +1,78 @@
+{
+  "id": "logistics-menu-ledger",
+  "name": "Price ledger with leaders",
+  "family": "logistics",
+  "category": "Logistics and freight",
+  "group": "business",
+  "blurb": "A two column price list in the style of a printed menu: names, dotted leaders, prices and a line of detail, with each row drawing in. Made for logistics and freight.",
+  "tags": [
+    "services",
+    "prices",
+    "menu",
+    "ledger",
+    "motion",
+    "logistics"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "logistics-nav-bar",
+    "logistics-nav-center",
+    "logistics-hero-marquee",
+    "logistics-hero-stamp",
+    "logistics-hero-ticket",
+    "logistics-hero-curtain",
+    "logistics-hero-collage",
+    "logistics-hero-status",
+    "logistics-hero-stripes",
+    "logistics-menu-picker",
+    "logistics-menu-cards",
+    "logistics-menu-board"
+  ],
+  "links": {
+    "self": "layouts/logistics-menu-ledger.json",
+    "prompt": "prompts/logistics-menu-ledger.md",
+    "promptShort": "prompts/logistics-menu-ledger.short.md"
+  }
+}

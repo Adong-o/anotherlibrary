@@ -1,0 +1,78 @@
+{
+  "id": "winery-gallery-reel",
+  "name": "Two reels in opposite directions",
+  "family": "winery",
+  "category": "Wineries and vineyards",
+  "group": "business",
+  "blurb": "Two rows of photographs that drift past in opposite directions and slow to a stop under the pointer; a swipeable pair of rows when still. Made for wineries and vineyards.",
+  "tags": [
+    "gallery",
+    "reel",
+    "marquee",
+    "photos",
+    "motion",
+    "winery"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "winery-nav-bar",
+    "winery-nav-center",
+    "winery-hero-marquee",
+    "winery-hero-stamp",
+    "winery-hero-ticket",
+    "winery-hero-curtain",
+    "winery-hero-collage",
+    "winery-hero-status",
+    "winery-hero-stripes",
+    "winery-menu-ledger",
+    "winery-menu-picker",
+    "winery-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/winery-gallery-reel.json",
+    "prompt": "prompts/winery-gallery-reel.md",
+    "promptShort": "prompts/winery-gallery-reel.short.md"
+  }
+}

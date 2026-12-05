@@ -1,0 +1,78 @@
+{
+  "id": "cleaning-menu-board",
+  "name": "Chalkboard menu",
+  "family": "cleaning",
+  "category": "Cleaning and home services",
+  "group": "business",
+  "blurb": "An inverted board in two columns, with double rules, small caps names and prices flush right, written onto the board line by line. Made for cleaning and home services.",
+  "tags": [
+    "menu",
+    "board",
+    "inverted",
+    "prices",
+    "motion",
+    "cleaning"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cleaning-nav-bar",
+    "cleaning-nav-center",
+    "cleaning-hero-marquee",
+    "cleaning-hero-stamp",
+    "cleaning-hero-ticket",
+    "cleaning-hero-curtain",
+    "cleaning-hero-collage",
+    "cleaning-hero-status",
+    "cleaning-hero-stripes",
+    "cleaning-menu-ledger",
+    "cleaning-menu-picker",
+    "cleaning-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/cleaning-menu-board.json",
+    "prompt": "prompts/cleaning-menu-board.md",
+    "promptShort": "prompts/cleaning-menu-board.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "pharmacy-footer-cols",
+  "name": "Four column footer",
+  "family": "pharmacy",
+  "category": "Pharmacies",
+  "group": "business",
+  "blurb": "A calm four column footer: the brand and a promise, quick links, opening hours and contact details, with a slim legal row below. Made for pharmacies.",
+  "tags": [
+    "footer",
+    "columns",
+    "links",
+    "hours",
+    "compact",
+    "pharmacy"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pharmacy-nav-bar",
+    "pharmacy-nav-center",
+    "pharmacy-hero-marquee",
+    "pharmacy-hero-stamp",
+    "pharmacy-hero-ticket",
+    "pharmacy-hero-curtain",
+    "pharmacy-hero-collage",
+    "pharmacy-hero-status",
+    "pharmacy-hero-stripes",
+    "pharmacy-menu-ledger",
+    "pharmacy-menu-picker",
+    "pharmacy-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/pharmacy-footer-cols.json",
+    "prompt": "prompts/pharmacy-footer-cols.md",
+    "promptShort": "prompts/pharmacy-footer-cols.short.md"
+  }
+}

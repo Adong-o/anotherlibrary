@@ -1,0 +1,78 @@
+{
+  "id": "restaurant-hero-ticket",
+  "name": "Booking ticket",
+  "family": "restaurant",
+  "category": "Restaurants and cafes",
+  "group": "business",
+  "blurb": "The hero is a ticket: a photo and headline on one side, next free times and a price on the stub, split by a perforation. Made for restaurants and cafes.",
+  "tags": [
+    "hero",
+    "ticket",
+    "booking",
+    "slots",
+    "motion",
+    "restaurant"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "restaurant-nav-bar",
+    "restaurant-nav-center",
+    "restaurant-hero-marquee",
+    "restaurant-hero-stamp",
+    "restaurant-hero-curtain",
+    "restaurant-hero-collage",
+    "restaurant-hero-status",
+    "restaurant-hero-stripes",
+    "restaurant-menu-ledger",
+    "restaurant-menu-picker",
+    "restaurant-menu-cards",
+    "restaurant-menu-board"
+  ],
+  "links": {
+    "self": "layouts/restaurant-hero-ticket.json",
+    "prompt": "prompts/restaurant-hero-ticket.md",
+    "promptShort": "prompts/restaurant-hero-ticket.short.md"
+  }
+}

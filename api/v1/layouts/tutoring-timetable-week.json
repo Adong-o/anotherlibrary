@@ -1,0 +1,78 @@
+{
+  "id": "tutoring-timetable-week",
+  "name": "Weekly timetable with filters",
+  "family": "tutoring",
+  "category": "Tutoring and academies",
+  "group": "business",
+  "blurb": "A seven day class timetable with class types, coaches and times; filter chips dim every class except the type you want. Made for tutoring and academies.",
+  "tags": [
+    "timetable",
+    "schedule",
+    "classes",
+    "filters",
+    "motion",
+    "tutoring"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tutoring-nav-bar",
+    "tutoring-nav-center",
+    "tutoring-hero-marquee",
+    "tutoring-hero-stamp",
+    "tutoring-hero-ticket",
+    "tutoring-hero-curtain",
+    "tutoring-hero-collage",
+    "tutoring-hero-status",
+    "tutoring-hero-stripes",
+    "tutoring-menu-ledger",
+    "tutoring-menu-picker",
+    "tutoring-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/tutoring-timetable-week.json",
+    "prompt": "prompts/tutoring-timetable-week.md",
+    "promptShort": "prompts/tutoring-timetable-week.short.md"
+  }
+}

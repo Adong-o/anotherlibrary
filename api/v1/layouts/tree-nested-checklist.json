@@ -1,0 +1,71 @@
+{
+  "id": "tree-nested-checklist",
+  "name": "Nested task checklist",
+  "family": "tree",
+  "category": "Trees and file lists",
+  "group": "components",
+  "blurb": "A checklist with subtasks: three tasks, two of them with indented steps. Ticking an item strikes it through and a counter at the bottom shows how many are done, all with CSS counters and :has().",
+  "tags": [
+    "checklist",
+    "subtasks",
+    "nested",
+    "counter"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tree-file-explorer",
+    "tree-category-picker",
+    "tree-outline-nav",
+    "tree-folder-picker",
+    "tree-org-chart",
+    "tree-miller-columns",
+    "tree-page-tree"
+  ],
+  "links": {
+    "self": "layouts/tree-nested-checklist.json",
+    "prompt": "prompts/tree-nested-checklist.md",
+    "promptShort": "prompts/tree-nested-checklist.short.md"
+  }
+}

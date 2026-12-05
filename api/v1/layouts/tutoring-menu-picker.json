@@ -1,0 +1,78 @@
+{
+  "id": "tutoring-menu-picker",
+  "name": "Pick a service, see the detail",
+  "family": "tutoring",
+  "category": "Tutoring and academies",
+  "group": "business",
+  "blurb": "A list of services on one side and a photo, price, length and booking link for the chosen one on the other, switched with no script. Made for tutoring and academies.",
+  "tags": [
+    "services",
+    "picker",
+    "radio",
+    "photo",
+    "motion",
+    "tutoring"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tutoring-nav-bar",
+    "tutoring-nav-center",
+    "tutoring-hero-marquee",
+    "tutoring-hero-stamp",
+    "tutoring-hero-ticket",
+    "tutoring-hero-curtain",
+    "tutoring-hero-collage",
+    "tutoring-hero-status",
+    "tutoring-hero-stripes",
+    "tutoring-menu-ledger",
+    "tutoring-menu-cards",
+    "tutoring-menu-board"
+  ],
+  "links": {
+    "self": "layouts/tutoring-menu-picker.json",
+    "prompt": "prompts/tutoring-menu-picker.md",
+    "promptShort": "prompts/tutoring-menu-picker.short.md"
+  }
+}

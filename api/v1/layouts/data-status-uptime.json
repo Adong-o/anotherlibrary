@@ -1,0 +1,73 @@
+{
+  "id": "data-status-uptime",
+  "name": "Status page with 30 day bars",
+  "family": "data",
+  "category": "Tables, lists and activity",
+  "group": "components",
+  "blurb": "A service status board: an all systems operational banner, then four services each with thirty daily bars (operational, degraded or outage, each with a title), the uptime percentage and a legend. Narrow screens keep every bar.",
+  "tags": [
+    "status",
+    "uptime",
+    "monitoring",
+    "bars"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "data-grid-sticky",
+    "data-expandable-orders",
+    "data-comparison-matrix",
+    "data-pivot-heat",
+    "data-grouped-tasks",
+    "data-key-value",
+    "data-timesheet",
+    "data-leaderboard-table",
+    "data-transactions"
+  ],
+  "links": {
+    "self": "layouts/data-status-uptime.json",
+    "prompt": "prompts/data-status-uptime.md",
+    "promptShort": "prompts/data-status-uptime.short.md"
+  }
+}

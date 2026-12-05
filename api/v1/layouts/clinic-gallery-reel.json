@@ -1,0 +1,78 @@
+{
+  "id": "clinic-gallery-reel",
+  "name": "Two reels in opposite directions",
+  "family": "clinic",
+  "category": "Clinics and doctors",
+  "group": "business",
+  "blurb": "Two rows of photographs that drift past in opposite directions and slow to a stop under the pointer; a swipeable pair of rows when still. Made for clinics and doctors.",
+  "tags": [
+    "gallery",
+    "reel",
+    "marquee",
+    "photos",
+    "motion",
+    "clinic"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "clinic-nav-bar",
+    "clinic-nav-center",
+    "clinic-hero-marquee",
+    "clinic-hero-stamp",
+    "clinic-hero-ticket",
+    "clinic-hero-curtain",
+    "clinic-hero-collage",
+    "clinic-hero-status",
+    "clinic-hero-stripes",
+    "clinic-menu-ledger",
+    "clinic-menu-picker",
+    "clinic-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/clinic-gallery-reel.json",
+    "prompt": "prompts/clinic-gallery-reel.md",
+    "promptShort": "prompts/clinic-gallery-reel.short.md"
+  }
+}

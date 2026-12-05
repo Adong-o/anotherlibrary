@@ -1,0 +1,72 @@
+{
+  "id": "toolbars-image-rail",
+  "name": "Image editor tool rail",
+  "family": "toolbars",
+  "category": "Toolbars and editors",
+  "group": "components",
+  "blurb": "An image editing layout: a rail of six tools (select, crop, rotate, text, draw, filters) with undo and redo, beside a photo with a crop frame and corner handles. The rail runs along the top on phones.",
+  "tags": [
+    "image-editor",
+    "tools",
+    "rail",
+    "crop"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "toolbars-text-format",
+    "toolbars-selection-bubble",
+    "toolbars-bulk-actions",
+    "toolbars-app-header",
+    "toolbars-markdown-editor",
+    "toolbars-slash-menu",
+    "toolbars-floating-dock",
+    "toolbars-composer"
+  ],
+  "links": {
+    "self": "layouts/toolbars-image-rail.json",
+    "prompt": "prompts/toolbars-image-rail.md",
+    "promptShort": "prompts/toolbars-image-rail.short.md"
+  }
+}

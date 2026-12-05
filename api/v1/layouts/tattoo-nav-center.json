@@ -1,0 +1,78 @@
+{
+  "id": "tattoo-nav-center",
+  "name": "Centered brand, split links",
+  "family": "tattoo",
+  "category": "Tattoo studios",
+  "group": "business",
+  "blurb": "The brand sits in the middle with three links on each side and a booking button on the far right; one tidy menu on a phone. Made for tattoo studios.",
+  "tags": [
+    "navigation",
+    "centered",
+    "header",
+    "split",
+    "motion",
+    "tattoo"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tattoo-nav-bar",
+    "tattoo-hero-marquee",
+    "tattoo-hero-stamp",
+    "tattoo-hero-ticket",
+    "tattoo-hero-curtain",
+    "tattoo-hero-collage",
+    "tattoo-hero-status",
+    "tattoo-hero-stripes",
+    "tattoo-menu-ledger",
+    "tattoo-menu-picker",
+    "tattoo-menu-cards",
+    "tattoo-menu-board"
+  ],
+  "links": {
+    "self": "layouts/tattoo-nav-center.json",
+    "prompt": "prompts/tattoo-nav-center.md",
+    "promptShort": "prompts/tattoo-nav-center.short.md"
+  }
+}

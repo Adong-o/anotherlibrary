@@ -1,0 +1,69 @@
+{
+  "id": "blog-card-grid",
+  "name": "Three card grid",
+  "family": "blog",
+  "category": "Blog and content",
+  "group": "marketing",
+  "blurb": "Latest posts as three photo cards with category, title, excerpt and author line; the whole card is one link. A view-all action sits beside the heading. One column on phones.",
+  "tags": [
+    "cards",
+    "grid",
+    "photo",
+    "latest-posts"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "blog-featured-list",
+    "blog-text-list",
+    "blog-horizontal-cards",
+    "blog-magazine",
+    "blog-filter-chips"
+  ],
+  "links": {
+    "self": "layouts/blog-card-grid.json",
+    "prompt": "prompts/blog-card-grid.md",
+    "promptShort": "prompts/blog-card-grid.short.md"
+  }
+}

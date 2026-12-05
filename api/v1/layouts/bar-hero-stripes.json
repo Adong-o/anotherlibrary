@@ -1,0 +1,78 @@
+{
+  "id": "bar-hero-stripes",
+  "name": "Centered with sliding stripes",
+  "family": "bar",
+  "category": "Bars and breweries",
+  "group": "business",
+  "blurb": "A centered headline over a round photograph, framed by bands of the shop's own pattern that slide slowly sideways. Made for bars and breweries.",
+  "tags": [
+    "hero",
+    "centered",
+    "pattern",
+    "round-photo",
+    "motion",
+    "bar"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bar-nav-bar",
+    "bar-nav-center",
+    "bar-hero-marquee",
+    "bar-hero-stamp",
+    "bar-hero-ticket",
+    "bar-hero-curtain",
+    "bar-hero-collage",
+    "bar-hero-status",
+    "bar-menu-ledger",
+    "bar-menu-picker",
+    "bar-menu-cards",
+    "bar-menu-board"
+  ],
+  "links": {
+    "self": "layouts/bar-hero-stripes.json",
+    "prompt": "prompts/bar-hero-stripes.md",
+    "promptShort": "prompts/bar-hero-stripes.short.md"
+  }
+}

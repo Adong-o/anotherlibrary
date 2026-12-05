@@ -1,0 +1,67 @@
+{
+  "id": "download-build-table",
+  "name": "Release builds table",
+  "family": "download",
+  "category": "Download and install",
+  "group": "marketing",
+  "blurb": "A table of the current release by platform with version, file size, a short checksum and a download button on every row. Scrolls sideways inside its frame on narrow screens.",
+  "tags": [
+    "table",
+    "releases",
+    "checksums",
+    "builds"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "download-install-tabs",
+    "download-platform-cards",
+    "download-store-qr"
+  ],
+  "links": {
+    "self": "layouts/download-build-table.json",
+    "prompt": "prompts/download-build-table.md",
+    "promptShort": "prompts/download-build-table.short.md"
+  }
+}

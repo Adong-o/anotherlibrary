@@ -1,0 +1,78 @@
+{
+  "id": "festival-gallery-strip",
+  "name": "Film strip you can swipe",
+  "family": "festival",
+  "category": "Festivals and ticketing",
+  "group": "business",
+  "blurb": "A numbered strip of tall photographs with captions that scrolls sideways and snaps; each frame lifts and brightens as you reach it. Made for festivals and ticketing.",
+  "tags": [
+    "gallery",
+    "strip",
+    "scroll-snap",
+    "lookbook",
+    "motion",
+    "festival"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "festival-nav-bar",
+    "festival-nav-center",
+    "festival-hero-marquee",
+    "festival-hero-stamp",
+    "festival-hero-ticket",
+    "festival-hero-curtain",
+    "festival-hero-collage",
+    "festival-hero-status",
+    "festival-hero-stripes",
+    "festival-menu-ledger",
+    "festival-menu-picker",
+    "festival-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/festival-gallery-strip.json",
+    "prompt": "prompts/festival-gallery-strip.md",
+    "promptShort": "prompts/festival-gallery-strip.short.md"
+  }
+}

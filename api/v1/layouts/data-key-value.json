@@ -1,0 +1,73 @@
+{
+  "id": "data-key-value",
+  "name": "Detail list (key and value rows)",
+  "family": "data",
+  "category": "Tables, lists and activity",
+  "group": "components",
+  "blurb": "A customer profile as a description list: an avatar header with an Edit button, then labelled rows with copy buttons, a plan badge, a multi-line address and tag chips. Labels sit beside values from tablet width.",
+  "tags": [
+    "description-list",
+    "profile",
+    "details",
+    "copy"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "data-grid-sticky",
+    "data-expandable-orders",
+    "data-comparison-matrix",
+    "data-pivot-heat",
+    "data-grouped-tasks",
+    "data-timesheet",
+    "data-leaderboard-table",
+    "data-transactions",
+    "data-status-uptime"
+  ],
+  "links": {
+    "self": "layouts/data-key-value.json",
+    "prompt": "prompts/data-key-value.md",
+    "promptShort": "prompts/data-key-value.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "bar-book-table",
+  "name": "Slot grid and ticket",
+  "family": "bar",
+  "category": "Bars and breweries",
+  "group": "business",
+  "blurb": "Pick the party size, then a free slot on a day by time grid with the taken ones struck out; a ticket strip under it reads the booking back and sends the request. Made for bars and breweries.",
+  "tags": [
+    "reservation",
+    "booking",
+    "grid",
+    "ticket",
+    "motion",
+    "bar"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bar-nav-bar",
+    "bar-nav-center",
+    "bar-hero-marquee",
+    "bar-hero-stamp",
+    "bar-hero-ticket",
+    "bar-hero-curtain",
+    "bar-hero-collage",
+    "bar-hero-status",
+    "bar-hero-stripes",
+    "bar-menu-ledger",
+    "bar-menu-picker",
+    "bar-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/bar-book-table.json",
+    "prompt": "prompts/bar-book-table.md",
+    "promptShort": "prompts/bar-book-table.short.md"
+  }
+}

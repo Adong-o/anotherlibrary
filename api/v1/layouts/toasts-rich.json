@@ -1,0 +1,67 @@
+{
+  "id": "toasts-rich",
+  "name": "Message, invite and meeting toasts",
+  "family": "toasts",
+  "category": "Toasts and notices",
+  "group": "components",
+  "blurb": "Notifications with real content and actions: a chat message with Reply, a workspace invite with Accept and Decline, and a meeting reminder with Join.",
+  "tags": [
+    "rich",
+    "avatar",
+    "actions"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "toasts-stack",
+    "toasts-undo-progress",
+    "toasts-snackbar",
+    "toasts-trigger"
+  ],
+  "links": {
+    "self": "layouts/toasts-rich.json",
+    "prompt": "prompts/toasts-rich.md",
+    "promptShort": "prompts/toasts-rich.short.md"
+  }
+}

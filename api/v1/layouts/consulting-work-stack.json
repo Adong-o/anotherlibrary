@@ -1,0 +1,79 @@
+{
+  "id": "consulting-work-stack",
+  "name": "Stacking case studies",
+  "family": "consulting",
+  "category": "Consulting",
+  "group": "business",
+  "blurb": "Projects are large cards that stick to the top as you scroll and pile onto each other, each with a photograph, the details in big type and a way to ask about it. Made for consulting.",
+  "tags": [
+    "work",
+    "case-studies",
+    "sticky",
+    "stack",
+    "scroll",
+    "motion",
+    "consulting"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "consulting-nav-bar",
+    "consulting-nav-center",
+    "consulting-hero-marquee",
+    "consulting-hero-stamp",
+    "consulting-hero-ticket",
+    "consulting-hero-curtain",
+    "consulting-hero-collage",
+    "consulting-hero-status",
+    "consulting-hero-stripes",
+    "consulting-menu-ledger",
+    "consulting-menu-picker",
+    "consulting-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/consulting-work-stack.json",
+    "prompt": "prompts/consulting-work-stack.md",
+    "promptShort": "prompts/consulting-work-stack.short.md"
+  }
+}

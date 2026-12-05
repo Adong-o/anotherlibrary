@@ -1,0 +1,68 @@
+{
+  "id": "footer-columns",
+  "name": "Brand and four link columns",
+  "family": "footer",
+  "category": "Footers",
+  "group": "marketing",
+  "blurb": "The classic sitemap footer: brand and tagline on the left, four labelled link columns, then a hairline and a bottom bar with legal text and icon links.",
+  "tags": [
+    "sitemap",
+    "columns",
+    "links"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "footer-minimal",
+    "footer-newsletter",
+    "footer-wordmark",
+    "footer-centered",
+    "footer-theme-switch"
+  ],
+  "links": {
+    "self": "layouts/footer-columns.json",
+    "prompt": "prompts/footer-columns.md",
+    "promptShort": "prompts/footer-columns.short.md"
+  }
+}

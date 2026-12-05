@@ -1,0 +1,68 @@
+{
+  "id": "skeletons-profile",
+  "name": "Profile loading",
+  "family": "skeletons",
+  "category": "Loading states",
+  "group": "components",
+  "blurb": "A profile page placeholder: cover strip, a round avatar overlapping it, name and handle lines, a bio paragraph and three stat blocks above two button shapes.",
+  "tags": [
+    "profile",
+    "cover",
+    "stats"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "skeletons-cards",
+    "skeletons-list",
+    "skeletons-table",
+    "skeletons-article",
+    "skeletons-dashboard"
+  ],
+  "links": {
+    "self": "layouts/skeletons-profile.json",
+    "prompt": "prompts/skeletons-profile.md",
+    "promptShort": "prompts/skeletons-profile.short.md"
+  }
+}

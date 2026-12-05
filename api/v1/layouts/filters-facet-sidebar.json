@@ -1,0 +1,71 @@
+{
+  "id": "filters-facet-sidebar",
+  "name": "Faceted sidebar",
+  "family": "filters",
+  "category": "Filters and search",
+  "group": "components",
+  "blurb": "A product filter sidebar: collapsible groups for category with counts, rating, brand and availability, a Clear all link and one button that shows the result count. Groups are native details elements.",
+  "tags": [
+    "facets",
+    "sidebar",
+    "checkbox",
+    "details"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "filters-chip-bar",
+    "filters-price-histogram",
+    "filters-sort-view-toolbar",
+    "filters-applied-chips",
+    "filters-swatches-sizes",
+    "filters-search-sheet",
+    "filters-dropdown-bar"
+  ],
+  "links": {
+    "self": "layouts/filters-facet-sidebar.json",
+    "prompt": "prompts/filters-facet-sidebar.md",
+    "promptShort": "prompts/filters-facet-sidebar.short.md"
+  }
+}

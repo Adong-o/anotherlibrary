@@ -1,0 +1,78 @@
+{
+  "id": "hospitality-hero-curtain",
+  "name": "Curtain reveal with info bar",
+  "family": "hospitality",
+  "category": "Hotels, travel and events",
+  "group": "business",
+  "blurb": "A full photograph opens like a curtain behind a centered headline, with hours, address and phone in a bar along the bottom. Made for hotels, travel and events.",
+  "tags": [
+    "hero",
+    "full-bleed",
+    "reveal",
+    "info-bar",
+    "motion",
+    "hospitality"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "hospitality-nav-bar",
+    "hospitality-nav-center",
+    "hospitality-hero-marquee",
+    "hospitality-hero-stamp",
+    "hospitality-hero-ticket",
+    "hospitality-hero-collage",
+    "hospitality-hero-status",
+    "hospitality-hero-stripes",
+    "hospitality-menu-ledger",
+    "hospitality-menu-picker",
+    "hospitality-menu-cards",
+    "hospitality-menu-board"
+  ],
+  "links": {
+    "self": "layouts/hospitality-hero-curtain.json",
+    "prompt": "prompts/hospitality-hero-curtain.md",
+    "promptShort": "prompts/hospitality-hero-curtain.short.md"
+  }
+}

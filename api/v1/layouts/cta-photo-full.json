@@ -1,0 +1,71 @@
+{
+  "id": "cta-photo-full",
+  "name": "Full-bleed photo band",
+  "family": "cta",
+  "category": "Call to action",
+  "group": "marketing",
+  "blurb": "A wide photograph under a dark scrim with a left-aligned headline, a supporting line and two actions. The scrim keeps the text readable in every style and on every screen width.",
+  "tags": [
+    "photo",
+    "full-bleed",
+    "scrim",
+    "left-aligned"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cta-centered-band",
+    "cta-split-card",
+    "cta-inline-email",
+    "cta-big-type",
+    "cta-with-mock",
+    "cta-social-proof",
+    "cta-two-paths"
+  ],
+  "links": {
+    "self": "layouts/cta-photo-full.json",
+    "prompt": "prompts/cta-photo-full.md",
+    "promptShort": "prompts/cta-photo-full.short.md"
+  }
+}

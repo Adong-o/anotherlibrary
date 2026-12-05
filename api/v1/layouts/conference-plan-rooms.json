@@ -1,0 +1,79 @@
+{
+  "id": "conference-plan-rooms",
+  "name": "Clickable floor plan",
+  "family": "conference",
+  "category": "Conferences and meetups",
+  "group": "business",
+  "blurb": "A simple floor plan with six rooms you can pick, each opening its own note beside the plan: what it is, how long it takes and where to go next. Made for conferences and meetups.",
+  "tags": [
+    "floor-plan",
+    "map",
+    "rooms",
+    "visit",
+    "interactive",
+    "motion",
+    "conference"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "conference-nav-bar",
+    "conference-nav-center",
+    "conference-hero-marquee",
+    "conference-hero-stamp",
+    "conference-hero-ticket",
+    "conference-hero-curtain",
+    "conference-hero-collage",
+    "conference-hero-status",
+    "conference-hero-stripes",
+    "conference-menu-ledger",
+    "conference-menu-picker",
+    "conference-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/conference-plan-rooms.json",
+    "prompt": "prompts/conference-plan-rooms.md",
+    "promptShort": "prompts/conference-plan-rooms.short.md"
+  }
+}

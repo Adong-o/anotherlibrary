@@ -1,0 +1,74 @@
+{
+  "id": "modal-delete-typed",
+  "name": "Type to confirm delete",
+  "family": "modal",
+  "category": "Modals and drawers",
+  "group": "components",
+  "blurb": "A high-friction delete dialog: the project name must be typed before the red Delete button becomes active. The input uses a pattern, and CSS :valid unlocks the button, so there is no script.",
+  "tags": [
+    "dialog",
+    "danger",
+    "confirm",
+    "pattern"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "modal-confirm",
+    "modal-form-create",
+    "modal-share",
+    "modal-upgrade",
+    "modal-lightbox",
+    "modal-preferences",
+    "modal-tour",
+    "modal-success",
+    "modal-subscribe-split",
+    "modal-action-sheet"
+  ],
+  "links": {
+    "self": "layouts/modal-delete-typed.json",
+    "prompt": "prompts/modal-delete-typed.md",
+    "promptShort": "prompts/modal-delete-typed.short.md"
+  }
+}

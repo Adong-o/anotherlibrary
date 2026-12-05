@@ -1,0 +1,69 @@
+{
+  "id": "shop-offers-sale",
+  "name": "Sale banner with code and stock bars",
+  "family": "shop-offers",
+  "category": "Offers and sales",
+  "group": "commerce",
+  "blurb": "A solid colour sale banner with moving stripes, a stamp that sways, a discount code you can tap to select and a shop button, above three sale products with their old price struck through and a bar showing how few are left.",
+  "tags": [
+    "sale",
+    "offer",
+    "discount-code",
+    "banner",
+    "stamp",
+    "stock",
+    "urgency",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "shop-offers-bundle"
+  ],
+  "links": {
+    "self": "layouts/shop-offers-sale.json",
+    "prompt": "prompts/shop-offers-sale.md",
+    "promptShort": "prompts/shop-offers-sale.short.md"
+  }
+}

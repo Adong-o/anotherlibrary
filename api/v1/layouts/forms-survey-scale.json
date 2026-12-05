@@ -1,0 +1,71 @@
+{
+  "id": "forms-survey-scale",
+  "name": "Survey with rating scales",
+  "family": "forms",
+  "category": "Forms and inputs",
+  "group": "components",
+  "blurb": "A short survey: a five-point ease scale, an eleven-point recommend scale that wraps to two rows on phones, end labels under each scale and an open question. Radios keep it keyboard friendly.",
+  "tags": [
+    "survey",
+    "scale",
+    "nps",
+    "radio"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "forms-wizard-steps",
+    "forms-profile-settings",
+    "forms-checkout-details",
+    "forms-inline-edit",
+    "forms-feedback-faces",
+    "forms-booking-request",
+    "forms-onboarding-checklist"
+  ],
+  "links": {
+    "self": "layouts/forms-survey-scale.json",
+    "prompt": "prompts/forms-survey-scale.md",
+    "promptShort": "prompts/forms-survey-scale.short.md"
+  }
+}

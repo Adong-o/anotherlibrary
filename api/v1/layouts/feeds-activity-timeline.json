@@ -1,0 +1,73 @@
+{
+  "id": "feeds-activity-timeline",
+  "name": "Activity timeline by day",
+  "family": "feeds",
+  "category": "Activity feeds",
+  "group": "components",
+  "blurb": "A project activity log on one vertical line, split under Today and Yesterday. Each event has an icon node, who did what in bold with a link, an optional quoted note and the time.",
+  "tags": [
+    "timeline",
+    "activity",
+    "events",
+    "log"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "feeds-audit-log",
+    "feeds-social-posts",
+    "feeds-stories-feed",
+    "feeds-notification-center",
+    "feeds-commit-history",
+    "feeds-changelog",
+    "feeds-order-tracking",
+    "feeds-live-ticker",
+    "feeds-grouped-activity"
+  ],
+  "links": {
+    "self": "layouts/feeds-activity-timeline.json",
+    "prompt": "prompts/feeds-activity-timeline.md",
+    "promptShort": "prompts/feeds-activity-timeline.short.md"
+  }
+}

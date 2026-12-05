@@ -1,0 +1,78 @@
+{
+  "id": "architecture-team-lineup",
+  "name": "Line-up of big names",
+  "family": "architecture",
+  "category": "Architecture and interiors",
+  "group": "business",
+  "blurb": "The team set as huge names in a list; hovering a row slides it over, tints it and pops that person's portrait out beside the name. Made for architecture and interiors.",
+  "tags": [
+    "team",
+    "typographic",
+    "hover",
+    "portraits",
+    "motion",
+    "architecture"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "architecture-nav-bar",
+    "architecture-nav-center",
+    "architecture-hero-marquee",
+    "architecture-hero-stamp",
+    "architecture-hero-ticket",
+    "architecture-hero-curtain",
+    "architecture-hero-collage",
+    "architecture-hero-status",
+    "architecture-hero-stripes",
+    "architecture-menu-ledger",
+    "architecture-menu-picker",
+    "architecture-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/architecture-team-lineup.json",
+    "prompt": "prompts/architecture-team-lineup.md",
+    "promptShort": "prompts/architecture-team-lineup.short.md"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "casestudies-result-rows",
+  "name": "Story rows with headline metric",
+  "family": "casestudies",
+  "category": "Case studies",
+  "group": "marketing",
+  "blurb": "A list of customer stories as rows: wordmark, title, industry tag and the headline number on the right with an arrow. Compact enough to show many stories; wraps to two lines on phones.",
+  "tags": [
+    "list",
+    "rows",
+    "metrics",
+    "archive"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "casestudies-featured",
+    "casestudies-metric-cards",
+    "casestudies-challenge-result"
+  ],
+  "links": {
+    "self": "layouts/casestudies-result-rows.json",
+    "prompt": "prompts/casestudies-result-rows.md",
+    "promptShort": "prompts/casestudies-result-rows.short.md"
+  }
+}

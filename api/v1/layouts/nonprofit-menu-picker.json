@@ -1,0 +1,78 @@
+{
+  "id": "nonprofit-menu-picker",
+  "name": "Pick a service, see the detail",
+  "family": "nonprofit",
+  "category": "Nonprofits and charities",
+  "group": "business",
+  "blurb": "A list of services on one side and a photo, price, length and booking link for the chosen one on the other, switched with no script. Made for nonprofits and charities.",
+  "tags": [
+    "services",
+    "picker",
+    "radio",
+    "photo",
+    "motion",
+    "nonprofit"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "nonprofit-nav-bar",
+    "nonprofit-nav-center",
+    "nonprofit-hero-marquee",
+    "nonprofit-hero-stamp",
+    "nonprofit-hero-ticket",
+    "nonprofit-hero-curtain",
+    "nonprofit-hero-collage",
+    "nonprofit-hero-status",
+    "nonprofit-hero-stripes",
+    "nonprofit-menu-ledger",
+    "nonprofit-menu-cards",
+    "nonprofit-menu-board"
+  ],
+  "links": {
+    "self": "layouts/nonprofit-menu-picker.json",
+    "prompt": "prompts/nonprofit-menu-picker.md",
+    "promptShort": "prompts/nonprofit-menu-picker.short.md"
+  }
+}

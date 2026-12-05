@@ -1,0 +1,78 @@
+{
+  "id": "restaurant-menu-flash",
+  "name": "Flash sheet of tilted tiles",
+  "family": "restaurant",
+  "category": "Restaurants and cafes",
+  "group": "business",
+  "blurb": "A sheet of tiles pinned at slight angles, each with a numbered photo, a name and a price tag, that straighten and lift on hover. Made for restaurants and cafes.",
+  "tags": [
+    "catalogue",
+    "tiles",
+    "photos",
+    "tilt",
+    "motion",
+    "restaurant"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "restaurant-nav-bar",
+    "restaurant-nav-center",
+    "restaurant-hero-marquee",
+    "restaurant-hero-stamp",
+    "restaurant-hero-ticket",
+    "restaurant-hero-curtain",
+    "restaurant-hero-collage",
+    "restaurant-hero-status",
+    "restaurant-hero-stripes",
+    "restaurant-menu-ledger",
+    "restaurant-menu-picker",
+    "restaurant-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/restaurant-menu-flash.json",
+    "prompt": "prompts/restaurant-menu-flash.md",
+    "promptShort": "prompts/restaurant-menu-flash.short.md"
+  }
+}

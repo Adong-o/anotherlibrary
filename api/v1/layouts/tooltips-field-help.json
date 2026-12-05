@@ -1,0 +1,67 @@
+{
+  "id": "tooltips-field-help",
+  "name": "Field help tips",
+  "family": "tooltips",
+  "category": "Tooltips and popovers",
+  "group": "components",
+  "blurb": "Form fields with a small help button at the end of the label; its multi-line explanation opens above the field and stays inside the form on narrow screens.",
+  "tags": [
+    "form",
+    "help",
+    "multi-line"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tooltips-basic",
+    "tooltips-hover-card",
+    "tooltips-shortcuts",
+    "tooltips-chart"
+  ],
+  "links": {
+    "self": "layouts/tooltips-field-help.json",
+    "prompt": "prompts/tooltips-field-help.md",
+    "promptShort": "prompts/tooltips-field-help.short.md"
+  }
+}

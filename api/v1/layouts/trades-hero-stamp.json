@@ -1,0 +1,78 @@
+{
+  "id": "trades-hero-stamp",
+  "name": "Split with a turning stamp",
+  "family": "trades",
+  "category": "Plumbers, electricians and trades",
+  "group": "business",
+  "blurb": "Headline, checklist and actions beside a tall photo wearing a slowly turning round stamp of the shop's promises. Made for plumbers, electricians and trades.",
+  "tags": [
+    "hero",
+    "split",
+    "stamp",
+    "badge",
+    "motion",
+    "trades"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "trades-nav-bar",
+    "trades-nav-center",
+    "trades-hero-marquee",
+    "trades-hero-ticket",
+    "trades-hero-curtain",
+    "trades-hero-collage",
+    "trades-hero-status",
+    "trades-hero-stripes",
+    "trades-menu-ledger",
+    "trades-menu-picker",
+    "trades-menu-cards",
+    "trades-menu-board"
+  ],
+  "links": {
+    "self": "layouts/trades-hero-stamp.json",
+    "prompt": "prompts/trades-hero-stamp.md",
+    "promptShort": "prompts/trades-hero-stamp.short.md"
+  }
+}

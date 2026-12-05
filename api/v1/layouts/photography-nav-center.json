@@ -1,0 +1,78 @@
+{
+  "id": "photography-nav-center",
+  "name": "Centered brand, split links",
+  "family": "photography",
+  "category": "Photographers",
+  "group": "business",
+  "blurb": "The brand sits in the middle with three links on each side and a booking button on the far right; one tidy menu on a phone. Made for photographers.",
+  "tags": [
+    "navigation",
+    "centered",
+    "header",
+    "split",
+    "motion",
+    "photography"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "photography-nav-bar",
+    "photography-hero-marquee",
+    "photography-hero-stamp",
+    "photography-hero-ticket",
+    "photography-hero-curtain",
+    "photography-hero-collage",
+    "photography-hero-status",
+    "photography-hero-stripes",
+    "photography-menu-ledger",
+    "photography-menu-picker",
+    "photography-menu-cards",
+    "photography-menu-board"
+  ],
+  "links": {
+    "self": "layouts/photography-nav-center.json",
+    "prompt": "prompts/photography-nav-center.md",
+    "promptShort": "prompts/photography-nav-center.short.md"
+  }
+}

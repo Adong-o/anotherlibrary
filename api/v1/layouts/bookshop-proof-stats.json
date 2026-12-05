@@ -1,0 +1,78 @@
+{
+  "id": "bookshop-proof-stats",
+  "name": "Numbers on a patterned band",
+  "family": "bookshop",
+  "category": "Bookshops and libraries",
+  "group": "business",
+  "blurb": "Four big numbers on a solid accent band with the shop's own pattern faint behind them, each rising in turn under a growing rule. Made for bookshops and libraries.",
+  "tags": [
+    "stats",
+    "numbers",
+    "band",
+    "pattern",
+    "motion",
+    "bookshop"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bookshop-nav-bar",
+    "bookshop-nav-center",
+    "bookshop-hero-marquee",
+    "bookshop-hero-stamp",
+    "bookshop-hero-ticket",
+    "bookshop-hero-curtain",
+    "bookshop-hero-collage",
+    "bookshop-hero-status",
+    "bookshop-hero-stripes",
+    "bookshop-menu-ledger",
+    "bookshop-menu-picker",
+    "bookshop-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/bookshop-proof-stats.json",
+    "prompt": "prompts/bookshop-proof-stats.md",
+    "promptShort": "prompts/bookshop-proof-stats.short.md"
+  }
+}

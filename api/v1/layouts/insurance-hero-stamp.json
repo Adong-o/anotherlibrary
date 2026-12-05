@@ -1,0 +1,78 @@
+{
+  "id": "insurance-hero-stamp",
+  "name": "Split with a turning stamp",
+  "family": "insurance",
+  "category": "Insurance",
+  "group": "business",
+  "blurb": "Headline, checklist and actions beside a tall photo wearing a slowly turning round stamp of the shop's promises. Made for insurance.",
+  "tags": [
+    "hero",
+    "split",
+    "stamp",
+    "badge",
+    "motion",
+    "insurance"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "insurance-nav-bar",
+    "insurance-nav-center",
+    "insurance-hero-marquee",
+    "insurance-hero-ticket",
+    "insurance-hero-curtain",
+    "insurance-hero-collage",
+    "insurance-hero-status",
+    "insurance-hero-stripes",
+    "insurance-menu-ledger",
+    "insurance-menu-picker",
+    "insurance-menu-cards",
+    "insurance-menu-board"
+  ],
+  "links": {
+    "self": "layouts/insurance-hero-stamp.json",
+    "prompt": "prompts/insurance-hero-stamp.md",
+    "promptShort": "prompts/insurance-hero-stamp.short.md"
+  }
+}

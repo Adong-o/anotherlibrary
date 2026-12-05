@@ -1,0 +1,78 @@
+{
+  "id": "wedding-hero-marquee",
+  "name": "Poster with ticker",
+  "family": "wedding",
+  "category": "Weddings and events",
+  "group": "business",
+  "blurb": "A poster headline that rises word by word beside two overlapping photos, with a ticker of the services scrolling underneath. Made for weddings and events.",
+  "tags": [
+    "hero",
+    "ticker",
+    "poster",
+    "photos",
+    "motion",
+    "wedding"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "wedding-nav-bar",
+    "wedding-nav-center",
+    "wedding-hero-stamp",
+    "wedding-hero-ticket",
+    "wedding-hero-curtain",
+    "wedding-hero-collage",
+    "wedding-hero-status",
+    "wedding-hero-stripes",
+    "wedding-menu-ledger",
+    "wedding-menu-picker",
+    "wedding-menu-cards",
+    "wedding-menu-board"
+  ],
+  "links": {
+    "self": "layouts/wedding-hero-marquee.json",
+    "prompt": "prompts/wedding-hero-marquee.md",
+    "promptShort": "prompts/wedding-hero-marquee.short.md"
+  }
+}

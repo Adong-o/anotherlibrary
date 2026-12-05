@@ -1,0 +1,78 @@
+{
+  "id": "bar-team-spotlight",
+  "name": "Spotlight and the rest",
+  "family": "bar",
+  "category": "Bars and breweries",
+  "group": "business",
+  "blurb": "One person gets the stage with a large portrait, a quote and their specialities; the others sit beside as a compact list. Made for bars and breweries.",
+  "tags": [
+    "team",
+    "featured",
+    "portrait",
+    "quote",
+    "motion",
+    "bar"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bar-nav-bar",
+    "bar-nav-center",
+    "bar-hero-marquee",
+    "bar-hero-stamp",
+    "bar-hero-ticket",
+    "bar-hero-curtain",
+    "bar-hero-collage",
+    "bar-hero-status",
+    "bar-hero-stripes",
+    "bar-menu-ledger",
+    "bar-menu-picker",
+    "bar-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/bar-team-spotlight.json",
+    "prompt": "prompts/bar-team-spotlight.md",
+    "promptShort": "prompts/bar-team-spotlight.short.md"
+  }
+}

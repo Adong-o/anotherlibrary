@@ -1,0 +1,78 @@
+{
+  "id": "farm-team-spotlight",
+  "name": "Spotlight and the rest",
+  "family": "farm",
+  "category": "Farms and local food",
+  "group": "business",
+  "blurb": "One person gets the stage with a large portrait, a quote and their specialities; the others sit beside as a compact list. Made for farms and local food.",
+  "tags": [
+    "team",
+    "featured",
+    "portrait",
+    "quote",
+    "motion",
+    "farm"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "farm-nav-bar",
+    "farm-nav-center",
+    "farm-hero-marquee",
+    "farm-hero-stamp",
+    "farm-hero-ticket",
+    "farm-hero-curtain",
+    "farm-hero-collage",
+    "farm-hero-status",
+    "farm-hero-stripes",
+    "farm-menu-ledger",
+    "farm-menu-picker",
+    "farm-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/farm-team-spotlight.json",
+    "prompt": "prompts/farm-team-spotlight.md",
+    "promptShort": "prompts/farm-team-spotlight.short.md"
+  }
+}

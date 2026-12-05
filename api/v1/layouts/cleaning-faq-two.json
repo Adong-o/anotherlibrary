@@ -1,0 +1,78 @@
+{
+  "id": "cleaning-faq-two",
+  "name": "Questions with a contact card",
+  "family": "cleaning",
+  "category": "Cleaning and home services",
+  "group": "business",
+  "blurb": "Four plain answers in an accordion beside a card with the phone number, email and the time we usually reply. Made for cleaning and home services.",
+  "tags": [
+    "faq",
+    "accordion",
+    "contact",
+    "details",
+    "motion",
+    "cleaning"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cleaning-nav-bar",
+    "cleaning-nav-center",
+    "cleaning-hero-marquee",
+    "cleaning-hero-stamp",
+    "cleaning-hero-ticket",
+    "cleaning-hero-curtain",
+    "cleaning-hero-collage",
+    "cleaning-hero-status",
+    "cleaning-hero-stripes",
+    "cleaning-menu-ledger",
+    "cleaning-menu-picker",
+    "cleaning-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/cleaning-faq-two.json",
+    "prompt": "prompts/cleaning-faq-two.md",
+    "promptShort": "prompts/cleaning-faq-two.short.md"
+  }
+}

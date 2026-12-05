@@ -1,0 +1,66 @@
+{
+  "id": "stats-trend-cards",
+  "name": "Figures with trend sparklines",
+  "family": "stats",
+  "category": "Stats",
+  "group": "marketing",
+  "blurb": "Three product-style stat cards that pair each figure with a delta badge and a small sparkline, for pages that want proof to look like the dashboard.",
+  "tags": [
+    "trend",
+    "sparkline",
+    "cards"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "stats-row",
+    "stats-split-cards",
+    "stats-accent-band"
+  ],
+  "links": {
+    "self": "layouts/stats-trend-cards.json",
+    "prompt": "prompts/stats-trend-cards.md",
+    "promptShort": "prompts/stats-trend-cards.short.md"
+  }
+}

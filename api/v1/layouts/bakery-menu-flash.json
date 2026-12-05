@@ -1,0 +1,78 @@
+{
+  "id": "bakery-menu-flash",
+  "name": "Flash sheet of tilted tiles",
+  "family": "bakery",
+  "category": "Bakeries and patisseries",
+  "group": "business",
+  "blurb": "A sheet of tiles pinned at slight angles, each with a numbered photo, a name and a price tag, that straighten and lift on hover. Made for bakeries and patisseries.",
+  "tags": [
+    "catalogue",
+    "tiles",
+    "photos",
+    "tilt",
+    "motion",
+    "bakery"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bakery-nav-bar",
+    "bakery-nav-center",
+    "bakery-hero-marquee",
+    "bakery-hero-stamp",
+    "bakery-hero-ticket",
+    "bakery-hero-curtain",
+    "bakery-hero-collage",
+    "bakery-hero-status",
+    "bakery-hero-stripes",
+    "bakery-menu-ledger",
+    "bakery-menu-picker",
+    "bakery-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/bakery-menu-flash.json",
+    "prompt": "prompts/bakery-menu-flash.md",
+    "promptShort": "prompts/bakery-menu-flash.short.md"
+  }
+}

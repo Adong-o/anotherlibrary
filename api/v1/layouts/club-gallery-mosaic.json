@@ -1,0 +1,78 @@
+{
+  "id": "club-gallery-mosaic",
+  "name": "Mosaic with sliding captions",
+  "family": "club",
+  "category": "Clubs and community groups",
+  "group": "business",
+  "blurb": "Seven photographs in a tight mosaic of big and small tiles; hovering one zooms it and slides its caption up from the bottom. Made for clubs and community groups.",
+  "tags": [
+    "gallery",
+    "mosaic",
+    "grid",
+    "captions",
+    "motion",
+    "club"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "club-nav-bar",
+    "club-nav-center",
+    "club-hero-marquee",
+    "club-hero-stamp",
+    "club-hero-ticket",
+    "club-hero-curtain",
+    "club-hero-collage",
+    "club-hero-status",
+    "club-hero-stripes",
+    "club-menu-ledger",
+    "club-menu-picker",
+    "club-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/club-gallery-mosaic.json",
+    "prompt": "prompts/club-gallery-mosaic.md",
+    "promptShort": "prompts/club-gallery-mosaic.short.md"
+  }
+}

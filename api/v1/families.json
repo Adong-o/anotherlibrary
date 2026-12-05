@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "nav",
+    "name": "Navigation",
+    "group": "marketing",
+    "icon": "panel-top",
+    "blurb": "Headers, mega menus, mobile drawers and app bars.",
+    "count": 8
+  },
+  {
+    "id": "hero",
+    "name": "Hero sections",
+    "group": "marketing",
+    "icon": "rocket",
+    "blurb": "First impressions: split, centered, product-led and type-led.",
+    "count": 12
+  },
+  {
+    "id": "logos",
+    "name": "Logo clouds",
+    "group": "marketing",
+    "icon": "badge-check",
+    "blurb": "Social proof strips, grids and marquees.",
+    "count": 5
+  },
+  {
+    "id": "features",
+    "name": "Features",
+    "group": "marketing",
+    "icon": "layout-grid",
+    "blurb": "Grids, bento boards, alternating rows and tabbed showcases.",
+    "count": 10
+  },
+  {
+    "id": "stats",
+    "name": "Stats",
+    "group": "marketing",
+    "icon": "chart-column",
+    "blurb": "Numbers that earn trust.",
+    "count": 4
+  },
+  {
+    "id": "steps",
+    "name": "How it works",
+    "group": "marketing",
+    "icon": "list-ordered",
+    "blurb": "Processes, timelines and onboarding steps.",
+    "count": 6
+  },
+  {
+    "id": "pricing",
+    "name": "Pricing",
+    "group": "marketing",
+    "icon": "credit-card",
+    "blurb": "Tiers, billing toggles and plan tables.",
+    "count": 9
+  },
+  {
+    "id": "compare",
+    "name": "Comparison",
+    "group": "marketing",
+    "icon": "columns-3",
+    "blurb": "Feature matrices and side by side tables.",
+    "count": 5
+  },
+  {
+    "id": "testimonials",
+    "name": "Testimonials",
+    "group": "marketing",
+    "icon": "quote",
+    "blurb": "Quotes, walls of love and carousels.",
+    "count": 8
+  },
+  {
+    "id": "cta",
+    "name": "Call to action",
+    "group": "marketing",
+    "icon": "mouse-pointer-click",
+    "blurb": "Closing sections that convert.",
+    "count": 8
+  },
+  {
+    "id": "faq",
+    "name": "FAQ",
+    "group": "marketing",
+    "icon": "circle-help",
+    "blurb": "Accordions and answer grids.",
+    "count": 7
+  },
+  {
+    "id": "footer",
+    "name": "Footers",
+    "group": "marketing",
+    "icon": "panel-bottom",
+    "blurb": "From one line to full sitemaps.",
+    "count": 6
+  },
+  {
+    "id": "blog",
+    "name": "Blog and content",
+    "group": "marketing",
+    "icon": "newspaper",
+    "blurb": "Post grids, featured stories and lists.",
+    "count": 6
+  },
+  {
+    "id": "team",
+    "name": "Team",
+    "group": "marketing",
+    "icon": "users",
+    "blurb": "People, roles and about sections.",
+    "count": 6
+  },
+  {
+    "id": "contact",
+    "name": "Contact",
+    "group": "marketing",
+    "icon": "mail",
+    "blurb": "Forms, support cards and office details.",
+    "count": 6
+  },
+  {
+    "id": "newsletter",
+    "name": "Newsletter",
+    "group": "marketing",
+    "icon": "send",
+    "blurb": "Email capture blocks.",
+    "count": 5
+  },
+  {
+    "id": "banner",
+    "name": "Announcement bars and alerts",
+    "group": "marketing",
+    "icon": "bell",
+    "blurb": "Announcements, notices and inline alerts.",
+    "count": 5
+  },
+  {
+    "id": "data",
+    "name": "Tables, lists and activity",
+    "group": "components",
+    "icon": "table-2",
+    "blurb": "Data tables, lists, timelines, pagination, comments and notification panels.",
+    "count": 10
+  },
+  {
+    "id": "forms",
+    "name": "Forms and inputs",
+    "group": "components",
+    "icon": "text-cursor-input",
+    "blurb": "Multi-step forms, settings forms, uploads, pickers and survey layouts.",
+    "count": 8
+  },
+  {
+    "id": "filters",
+    "name": "Filters and search",
+    "group": "components",
+    "icon": "list-filter",
+    "blurb": "Filter bars, faceted sidebars, chip rows, range sliders, sort menus and search with filters.",
+    "count": 8
+  },
+  {
+    "id": "modal",
+    "name": "Modals and drawers",
+    "group": "components",
+    "icon": "app-window",
+    "blurb": "Dialogs, popups, command palettes and side drawers. No JavaScript.",
+    "count": 11
+  },
+  {
+    "id": "cards",
+    "name": "Cards",
+    "group": "components",
+    "icon": "square-stack",
+    "blurb": "Product, profile, article and stat cards.",
+    "count": 11
+  },
+  {
+    "id": "empty",
+    "name": "Empty and error states",
+    "group": "components",
+    "icon": "inbox",
+    "blurb": "404s, maintenance pages and blank slates.",
+    "count": 11
+  },
+  {
+    "id": "elements",
+    "name": "UI elements",
+    "group": "components",
+    "icon": "toggle-right",
+    "blurb": "Buttons, tabs, toggles, badges, tooltips and other small parts.",
+    "count": 13
+  },
+  {
+    "id": "auth",
+    "name": "Sign in and sign up",
+    "group": "auth",
+    "icon": "log-in",
+    "blurb": "Login, registration, recovery, passkey and two-factor screens.",
+    "count": 1
+  },
+  {
+    "id": "mobile",
+    "name": "Onboarding and system screens",
+    "group": "mobile",
+    "icon": "smartphone",
+    "blurb": "Welcome, permissions, paywalls, profile, settings, notifications and empty states.",
+    "count": 1
+  },
+  {
+    "id": "appsite",
+    "name": "App landing sections",
+    "group": "appsite",
+    "icon": "tablet-smartphone",
+    "blurb": "Hero, screenshot and download sections for mobile app websites.",
+    "count": 3
+  },
+  {
+    "id": "restaurant",
+    "name": "Restaurants and cafes",
+    "group": "business",
+    "icon": "chef-hat",
+    "blurb": "Menus, reservations and story sections for restaurants, cafes, bakeries and bars.",
+    "count": 33
+  },
+  {
+    "id": "wellness",
+    "name": "Health, beauty and fitness",
+    "group": "business",
+    "icon": "stethoscope",
+    "blurb": "Clinics, dentists, gyms, yoga studios, salons, spas and pet care.",
+    "count": 33
+  },
+  {
+    "id": "hospitality",
+    "name": "Hotels, travel and events",
+    "group": "business",
+    "icon": "bed-double",
+    "blurb": "Rooms, booking bars, itineraries, event schedules and wedding pages.",
+    "count": 33
+  },
+  {
+    "id": "portfolio",
+    "name": "Portfolio and personal",
+    "group": "business",
+    "icon": "briefcase",
+    "blurb": "Giant-name intros, project indexes with hover previews, case studies, skills, process, testimonials, contact pages, resumes and link-in-bio pages.",
+    "count": 27
+  },
+  {
+    "id": "shop",
+    "name": "Shop and e-commerce",
+    "group": "commerce",
+    "icon": "shopping-bag",
+    "blurb": "Product grids, product pages, carts and checkout.",
+    "count": 3
+  },
+  {
+    "id": "gallery",
+    "name": "Galleries",
+    "group": "marketing",
+    "icon": "images",
+    "blurb": "Image grids, masonry walls, lightboxes and photo strips.",
+    "count": 5
+  },
+  {
+    "id": "about",
+    "name": "About and story",
+    "group": "marketing",
+    "icon": "info",
+    "blurb": "Mission statements, founder notes, values and company stories.",
+    "count": 5
+  },
+  {
+    "id": "timeline",
+    "name": "Timelines and roadmaps",
+    "group": "marketing",
+    "icon": "milestone",
+    "blurb": "Company history, product roadmaps and release timelines.",
+    "count": 4
+  },
+  {
+    "id": "integrations",
+    "name": "Integrations",
+    "group": "marketing",
+    "icon": "plug",
+    "blurb": "App directories, connection diagrams and categorized logo grids.",
+    "count": 4
+  },
+  {
+    "id": "casestudies",
+    "name": "Case studies",
+    "group": "marketing",
+    "icon": "file-text",
+    "blurb": "Customer stories with results, quotes and numbers.",
+    "count": 4
+  },
+  {
+    "id": "press",
+    "name": "Press and awards",
+    "group": "marketing",
+    "icon": "award",
+    "blurb": "Press mentions, awards, badges and review scores.",
+    "count": 4
+  },
+  {
+    "id": "video",
+    "name": "Video sections",
+    "group": "marketing",
+    "icon": "circle-play",
+    "blurb": "Product films, demo players and video testimonials.",
+    "count": 4
+  },
+  {
+    "id": "download",
+    "name": "Download and install",
+    "group": "marketing",
+    "icon": "download",
+    "blurb": "Install commands, platform pickers and download blocks.",
+    "count": 4
+  },
+  {
+    "id": "waitlist",
+    "name": "Waitlist and launch",
+    "group": "marketing",
+    "icon": "hourglass",
+    "blurb": "Countdowns, early access forms and pre-launch pages.",
+    "count": 3
+  },
+  {
+    "id": "careers",
+    "name": "Careers",
+    "group": "marketing",
+    "icon": "briefcase",
+    "blurb": "Open roles, perks, culture blocks and hiring steps.",
+    "count": 4
+  },
+  {
+    "id": "services",
+    "name": "Services",
+    "group": "marketing",
+    "icon": "wrench",
+    "blurb": "Service lists, packages and offers for studios and firms.",
+    "count": 4
+  },
+  {
+    "id": "bento",
+    "name": "Bento grids",
+    "group": "marketing",
+    "icon": "grid-2x2",
+    "blurb": "Mixed-size tile grids that show many things at once.",
+    "count": 8
+  },
+  {
+    "id": "developers",
+    "name": "Developer sections",
+    "group": "marketing",
+    "icon": "terminal",
+    "blurb": "Code samples, API teasers, SDK lists and changelog highlights.",
+    "count": 8
+  },
+  {
+    "id": "buttons",
+    "name": "Buttons and links",
+    "group": "components",
+    "icon": "mouse-pointer-click",
+    "blurb": "Button sets, groups, split buttons and link styles.",
+    "count": 9
+  },
+  {
+    "id": "inputs",
+    "name": "Inputs and selects",
+    "group": "components",
+    "icon": "text-cursor-input",
+    "blurb": "Text fields, selects, textareas, search boxes and input groups.",
+    "count": 7
+  },
+  {
+    "id": "toggles",
+    "name": "Toggles and checkboxes",
+    "group": "components",
+    "icon": "toggle-left",
+    "blurb": "Switches, checkboxes, radio cards and selection controls.",
+    "count": 6
+  },
+  {
+    "id": "tabs",
+    "name": "Tabs and segmented controls",
+    "group": "components",
+    "icon": "folders",
+    "blurb": "Tab bars, pills, segmented controls and vertical tabs.",
+    "count": 6
+  },
+  {
+    "id": "badges",
+    "name": "Badges, tags and chips",
+    "group": "components",
+    "icon": "tag",
+    "blurb": "Status badges, tag lists, chips and counters.",
+    "count": 5
+  },
+  {
+    "id": "alerts",
+    "name": "Alerts and callouts",
+    "group": "components",
+    "icon": "triangle-alert",
+    "blurb": "Inline alerts, notices and callout boxes.",
+    "count": 6
+  },
+  {
+    "id": "toasts",
+    "name": "Toasts and notices",
+    "group": "components",
+    "icon": "bell-ring",
+    "blurb": "Stacked toasts and short-lived notices.",
+    "count": 5
+  },
+  {
+    "id": "progress",
+    "name": "Progress and loaders",
+    "group": "components",
+    "icon": "loader",
+    "blurb": "Progress bars, steps, spinners and skeleton screens.",
+    "count": 6
+  },
+  {
+    "id": "avatars",
+    "name": "Avatars and presence",
+    "group": "components",
+    "icon": "circle-user-round",
+    "blurb": "Avatar groups, presence dots and people lists.",
+    "count": 5
+  },
+  {
+    "id": "accordions",
+    "name": "Accordions",
+    "group": "components",
+    "icon": "chevrons-up-down",
+    "blurb": "Disclosure lists, nested panels and settings groups.",
+    "count": 4
+  },
+  {
+    "id": "carousels",
+    "name": "Carousels",
+    "group": "components",
+    "icon": "gallery-horizontal",
+    "blurb": "Scroll-snap carousels with arrows, dots and peeking cards.",
+    "count": 8
+  },
+  {
+    "id": "pagination",
+    "name": "Pagination and breadcrumbs",
+    "group": "components",
+    "icon": "ellipsis",
+    "blurb": "Page controls, load-more rows and breadcrumb trails.",
+    "count": 5
+  },
+  {
+    "id": "pickers",
+    "name": "Date and time pickers",
+    "group": "components",
+    "icon": "calendar-clock",
+    "blurb": "Calendars, ranges, time slots and scheduling pickers.",
+    "count": 9
+  },
+  {
+    "id": "menus",
+    "name": "Menus and dropdowns",
+    "group": "components",
+    "icon": "menu",
+    "blurb": "Dropdowns, context menus, user menus and action lists.",
+    "count": 6
+  },
+  {
+    "id": "tooltips",
+    "name": "Tooltips and popovers",
+    "group": "components",
+    "icon": "message-square",
+    "blurb": "Hints, popovers, hover cards and help bubbles.",
+    "count": 5
+  },
+  {
+    "id": "drawers",
+    "name": "Drawers and sheets",
+    "group": "components",
+    "icon": "panel-right",
+    "blurb": "Side drawers, bottom sheets and slide-over panels.",
+    "count": 8
+  },
+  {
+    "id": "command",
+    "name": "Command palettes",
+    "group": "components",
+    "icon": "command",
+    "blurb": "Searchable command menus with groups and shortcuts.",
+    "count": 8
+  },
+  {
+    "id": "search",
+    "name": "Search boxes",
+    "group": "components",
+    "icon": "search",
+    "blurb": "Search fields with suggestions, recents and scopes.",
+    "count": 9
+  },
+  {
+    "id": "steppers",
+    "name": "Steppers and wizards",
+    "group": "components",
+    "icon": "route",
+    "blurb": "Step indicators and multi-step flows.",
+    "count": 5
+  },
+  {
+    "id": "lists",
+    "name": "Lists and rows",
+    "group": "components",
+    "icon": "list",
+    "blurb": "Rich list rows with avatars, meta and actions.",
+    "count": 7
+  },
+  {
+    "id": "feeds",
+    "name": "Activity feeds",
+    "group": "components",
+    "icon": "activity",
+    "blurb": "Timelines, audit logs and event streams.",
+    "count": 10
+  },
+  {
+    "id": "comments",
+    "name": "Comments and threads",
+    "group": "components",
+    "icon": "message-square-text",
+    "blurb": "Comment threads, replies, reactions and composers.",
+    "count": 5
+  },
+  {
+    "id": "kpis",
+    "name": "Stat cards and KPIs",
+    "group": "components",
+    "icon": "gauge",
+    "blurb": "Number cards with deltas, sparklines and targets.",
+    "count": 6
+  },
+  {
+    "id": "charts",
+    "name": "Charts and graphs",
+    "group": "components",
+    "icon": "chart-line",
+    "blurb": "Line, bar, donut and heat charts drawn with SVG and CSS.",
+    "count": 15
+  },
+  {
+    "id": "upload",
+    "name": "File uploads",
+    "group": "components",
+    "icon": "upload",
+    "blurb": "Dropzones, file lists and upload progress.",
+    "count": 9
+  },
+  {
+    "id": "ratings",
+    "name": "Ratings and feedback",
+    "group": "components",
+    "icon": "thumbs-up",
+    "blurb": "Star ratings, NPS scales and feedback prompts.",
+    "count": 5
+  },
+  {
+    "id": "mediaui",
+    "name": "Media players",
+    "group": "components",
+    "icon": "play",
+    "blurb": "Audio and video player controls.",
+    "count": 8
+  },
+  {
+    "id": "codeui",
+    "name": "Code blocks and terminals",
+    "group": "components",
+    "icon": "square-terminal",
+    "blurb": "Code panels, terminal windows and install snippets.",
+    "count": 9
+  },
+  {
+    "id": "mapui",
+    "name": "Map panels",
+    "group": "components",
+    "icon": "map",
+    "blurb": "Map placeholders with pins, lists and detail cards.",
+    "count": 8
+  },
+  {
+    "id": "tree",
+    "name": "Trees and file lists",
+    "group": "components",
+    "icon": "folder-tree",
+    "blurb": "Folder trees, nested lists and breadcrumb pickers.",
+    "count": 8
+  },
+  {
+    "id": "sidebars",
+    "name": "Sidebars",
+    "group": "components",
+    "icon": "panel-left",
+    "blurb": "Navigation sidebars, collapsible rails and section lists.",
+    "count": 9
+  },
+  {
+    "id": "toolbars",
+    "name": "Toolbars and editors",
+    "group": "components",
+    "icon": "pen-line",
+    "blurb": "Editor toolbars, formatting bars and floating actions.",
+    "count": 9
+  },
+  {
+    "id": "otp",
+    "name": "Code inputs",
+    "group": "components",
+    "icon": "rectangle-ellipsis",
+    "blurb": "One-time code boxes and PIN pads.",
+    "count": 4
+  },
+  {
+    "id": "colorui",
+    "name": "Color and style pickers",
+    "group": "components",
+    "icon": "palette",
+    "blurb": "Swatches, theme pickers and style selectors.",
+    "count": 9
+  },
+  {
+    "id": "ranges",
+    "name": "Range sliders",
+    "group": "components",
+    "icon": "sliders-horizontal",
+    "blurb": "Single and dual range controls with histograms.",
+    "count": 9
+  },
+  {
+    "id": "tables",
+    "name": "Tables",
+    "group": "components",
+    "icon": "table",
+    "blurb": "Dense, sortable and responsive tables.",
+    "count": 6
+  },
+  {
+    "id": "skeletons",
+    "name": "Loading states",
+    "group": "components",
+    "icon": "loader-circle",
+    "blurb": "Skeleton screens and shimmer placeholders.",
+    "count": 6
+  },
+  {
+    "id": "appsite-nav",
+    "name": "App site headers",
+    "group": "appsite",
+    "icon": "menu",
+    "blurb": "Headers with an app icon, a few links, a rating and a download button.",
+    "count": 2
+  },
+  {
+    "id": "appsite-screens",
+    "name": "App screenshot galleries",
+    "group": "appsite",
+    "icon": "images",
+    "blurb": "Scrolling and tabbed screenshot showcases.",
+    "count": 2
+  },
+  {
+    "id": "appsite-features",
+    "name": "App feature tours",
+    "group": "appsite",
+    "icon": "layout-list",
+    "blurb": "Feature rows paired with phone screens.",
+    "count": 2
+  },
+  {
+    "id": "appsite-download",
+    "name": "Download sections",
+    "group": "appsite",
+    "icon": "download",
+    "blurb": "Store buttons, QR codes and platform notes.",
+    "count": 2
+  },
+  {
+    "id": "appsite-reviews",
+    "name": "App reviews",
+    "group": "appsite",
+    "icon": "star",
+    "blurb": "Ratings, review walls and press strips for apps.",
+    "count": 2
+  },
+  {
+    "id": "appsite-faq",
+    "name": "App questions and support",
+    "group": "appsite",
+    "icon": "circle-help",
+    "blurb": "FAQ, support links and changelog teasers for apps.",
+    "count": 2
+  },
+  {
+    "id": "appsite-footer",
+    "name": "App site footers",
+    "group": "appsite",
+    "icon": "panel-bottom",
+    "blurb": "Footers with store buttons, a code to scan and the links people look for.",
+    "count": 2
+  },
+  {
+    "id": "cafe",
+    "name": "Cafes and bakeries",
+    "group": "business",
+    "icon": "coffee",
+    "blurb": "Menus, daily specials, opening hours and story blocks.",
+    "count": 34
+  },
+  {
+    "id": "bar",
+    "name": "Bars and breweries",
+    "group": "business",
+    "icon": "beer",
+    "blurb": "Drinks menus, events and tasting room pages.",
+    "count": 33
+  },
+  {
+    "id": "clinic",
+    "name": "Clinics and doctors",
+    "group": "business",
+    "icon": "stethoscope",
+    "blurb": "Services, practitioners, booking and patient info.",
+    "count": 32
+  },
+  {
+    "id": "dental",
+    "name": "Dentists",
+    "group": "business",
+    "icon": "smile",
+    "blurb": "Treatments, smile galleries, booking and insurance info.",
+    "count": 32
+  },
+  {
+    "id": "gym",
+    "name": "Gyms and studios",
+    "group": "business",
+    "icon": "dumbbell",
+    "blurb": "Class schedules, trainers, memberships and trials.",
+    "count": 33
+  },
+  {
+    "id": "yoga",
+    "name": "Yoga and retreats",
+    "group": "business",
+    "icon": "flower-2",
+    "blurb": "Class timetables, teachers, retreats and passes.",
+    "count": 33
+  },
+  {
+    "id": "salon",
+    "name": "Salons and spas",
+    "group": "business",
+    "icon": "scissors",
+    "blurb": "Treatments, price lists, stylists and booking.",
+    "count": 33
+  },
+  {
+    "id": "barber",
+    "name": "Barbershops",
+    "group": "business",
+    "icon": "scissors-line-dashed",
+    "blurb": "Services, barbers, walk-in times and gift cards.",
+    "count": 34
+  },
+  {
+    "id": "tattoo",
+    "name": "Tattoo studios",
+    "group": "business",
+    "icon": "pen-tool",
+    "blurb": "Flash sheets, artists, aftercare, booking and portfolios.",
+    "count": 33
+  },
+  {
+    "id": "bakery",
+    "name": "Bakeries and patisseries",
+    "group": "business",
+    "icon": "croissant",
+    "blurb": "Bake boards, pre-orders, cakes and market days.",
+    "count": 33
+  },
+  {
+    "id": "winery",
+    "name": "Wineries and vineyards",
+    "group": "business",
+    "icon": "wine",
+    "blurb": "Tastings, the cellar, club memberships and harvest events.",
+    "count": 34
+  },
+  {
+    "id": "jewelry",
+    "name": "Jewelers",
+    "group": "business",
+    "icon": "gem",
+    "blurb": "Collections, custom pieces, repairs and appointments.",
+    "count": 33
+  },
+  {
+    "id": "craft",
+    "name": "Makers, pottery and craft",
+    "group": "business",
+    "icon": "brush",
+    "blurb": "Workshops, studio shops, commissions and open days.",
+    "count": 33
+  },
+  {
+    "id": "trades",
+    "name": "Plumbers, electricians and trades",
+    "group": "business",
+    "icon": "wrench",
+    "blurb": "Call-out pricing, coverage areas, quick quotes and emergency lines.",
+    "count": 33
+  },
+  {
+    "id": "travel",
+    "name": "Tours and travel agencies",
+    "group": "business",
+    "icon": "compass",
+    "blurb": "Destinations, itineraries, packages and enquiries.",
+    "count": 33
+  },
+  {
+    "id": "wedding",
+    "name": "Weddings and events",
+    "group": "business",
+    "icon": "party-popper",
+    "blurb": "Venues, packages, galleries and enquiry forms.",
+    "count": 34
+  },
+  {
+    "id": "venue",
+    "name": "Venues and coworking",
+    "group": "business",
+    "icon": "building",
+    "blurb": "Spaces, capacity, amenities and tour booking.",
+    "count": 32
+  },
+  {
+    "id": "architecture",
+    "name": "Architecture and interiors",
+    "group": "business",
+    "icon": "ruler",
+    "blurb": "Project showcases, studios and process pages.",
+    "count": 32
+  },
+  {
+    "id": "realestate",
+    "name": "Estate agents",
+    "group": "business",
+    "icon": "house",
+    "blurb": "Search, listings, valuations, agents and viewing requests.",
+    "count": 33
+  },
+  {
+    "id": "construction",
+    "name": "Construction and trades",
+    "group": "business",
+    "icon": "hammer",
+    "blurb": "Photo heroes, services, projects, process, quote forms, crews and footers for builders and trades.",
+    "count": 11
+  },
+  {
+    "id": "cleaning",
+    "name": "Cleaning and home services",
+    "group": "business",
+    "icon": "sparkles",
+    "blurb": "Service tiers, instant quotes and area coverage.",
+    "count": 32
+  },
+  {
+    "id": "auto",
+    "name": "Auto repair and dealers",
+    "group": "business",
+    "icon": "car",
+    "blurb": "Service menus, inventory grids and appointment forms.",
+    "count": 33
+  },
+  {
+    "id": "law",
+    "name": "Law firms",
+    "group": "business",
+    "icon": "scale",
+    "blurb": "Practice areas, attorneys, results and consultation forms.",
+    "count": 32
+  },
+  {
+    "id": "accounting",
+    "name": "Accounting and advisors",
+    "group": "business",
+    "icon": "calculator",
+    "blurb": "Services, packages, resources and contact blocks.",
+    "count": 32
+  },
+  {
+    "id": "consulting",
+    "name": "Consulting",
+    "group": "business",
+    "icon": "presentation",
+    "blurb": "Offers, method pages, case notes and booking.",
+    "count": 33
+  },
+  {
+    "id": "agency",
+    "name": "Creative agencies",
+    "group": "business",
+    "icon": "palette",
+    "blurb": "Work grids, capabilities, clients and studio pages.",
+    "count": 32
+  },
+  {
+    "id": "photography",
+    "name": "Photographers",
+    "group": "business",
+    "icon": "camera",
+    "blurb": "Portfolios, packages, galleries and booking.",
+    "count": 33
+  },
+  {
+    "id": "film",
+    "name": "Film and video studios",
+    "group": "business",
+    "icon": "clapperboard",
+    "blurb": "Showreels, projects, crew and enquiries.",
+    "count": 32
+  },
+  {
+    "id": "music",
+    "name": "Bands and musicians",
+    "group": "business",
+    "icon": "music",
+    "blurb": "Releases, tour dates, press kits and merch.",
+    "count": 33
+  },
+  {
+    "id": "school",
+    "name": "Schools and nurseries",
+    "group": "business",
+    "icon": "school",
+    "blurb": "Programs, admissions, staff and calendars.",
+    "count": 32
+  },
+  {
+    "id": "university",
+    "name": "Universities and courses",
+    "group": "business",
+    "icon": "graduation-cap",
+    "blurb": "Departments, courses, admissions and campus life.",
+    "count": 32
+  },
+  {
+    "id": "nonprofit",
+    "name": "Nonprofits and charities",
+    "group": "business",
+    "icon": "heart",
+    "blurb": "Missions, donation tiers, impact numbers and volunteers.",
+    "count": 32
+  },
+  {
+    "id": "club",
+    "name": "Clubs and community groups",
+    "group": "business",
+    "icon": "users",
+    "blurb": "Meetings, news, membership and notice boards.",
+    "count": 32
+  },
+  {
+    "id": "museum",
+    "name": "Museums and galleries",
+    "group": "business",
+    "icon": "landmark",
+    "blurb": "Exhibitions, visit info, tickets and collections.",
+    "count": 33
+  },
+  {
+    "id": "vet",
+    "name": "Vets and pet care",
+    "group": "business",
+    "icon": "paw-print",
+    "blurb": "Services, team, emergency info and booking.",
+    "count": 32
+  },
+  {
+    "id": "tutoring",
+    "name": "Tutoring and academies",
+    "group": "business",
+    "icon": "book-open-check",
+    "blurb": "Subjects, tutors, plans and trial lessons.",
+    "count": 33
+  },
+  {
+    "id": "conference",
+    "name": "Conferences and meetups",
+    "group": "business",
+    "icon": "presentation",
+    "blurb": "Agendas, speakers, venues and tickets.",
+    "count": 36
+  },
+  {
+    "id": "festival",
+    "name": "Festivals and ticketing",
+    "group": "business",
+    "icon": "tickets",
+    "blurb": "Line-ups, schedules, passes and venue maps.",
+    "count": 33
+  },
+  {
+    "id": "farm",
+    "name": "Farms and local food",
+    "group": "business",
+    "icon": "wheat",
+    "blurb": "Seasonal boxes, markets and producer stories.",
+    "count": 33
+  },
+  {
+    "id": "florist",
+    "name": "Florists and gift shops",
+    "group": "business",
+    "icon": "flower",
+    "blurb": "Collections, occasions, delivery and custom orders.",
+    "count": 33
+  },
+  {
+    "id": "bookshop",
+    "name": "Bookshops and libraries",
+    "group": "business",
+    "icon": "library-big",
+    "blurb": "Shelves, events, staff picks and membership.",
+    "count": 33
+  },
+  {
+    "id": "logistics",
+    "name": "Logistics and freight",
+    "group": "business",
+    "icon": "truck",
+    "blurb": "Services, tracking, coverage and quote forms.",
+    "count": 32
+  },
+  {
+    "id": "energy",
+    "name": "Energy and solar",
+    "group": "business",
+    "icon": "sun",
+    "blurb": "Calculators, packages, installs and financing.",
+    "count": 32
+  },
+  {
+    "id": "insurance",
+    "name": "Insurance",
+    "group": "business",
+    "icon": "umbrella",
+    "blurb": "Plans, quotes, claims and agent finders.",
+    "count": 32
+  },
+  {
+    "id": "pharmacy",
+    "name": "Pharmacies",
+    "group": "business",
+    "icon": "pill",
+    "blurb": "Services, refills, health tips and store hours.",
+    "count": 32
+  },
+  {
+    "id": "seniors",
+    "name": "Senior care",
+    "group": "business",
+    "icon": "heart-pulse",
+    "blurb": "Care plans, communities, staff and tours.",
+    "count": 32
+  },
+  {
+    "id": "sports",
+    "name": "Sports clubs",
+    "group": "business",
+    "icon": "trophy",
+    "blurb": "Fixtures, squads, tickets and membership.",
+    "count": 33
+  },
+  {
+    "id": "outdoor",
+    "name": "Outdoor and adventure",
+    "group": "business",
+    "icon": "mountain",
+    "blurb": "Trips, gear lists, guides and booking.",
+    "count": 33
+  },
+  {
+    "id": "shop-nav",
+    "name": "Shop headers",
+    "group": "commerce",
+    "icon": "menu",
+    "blurb": "Headers with search, a bag count, category strips and mega menus.",
+    "count": 3
+  },
+  {
+    "id": "shop-footer",
+    "name": "Shop footers",
+    "group": "commerce",
+    "icon": "panel-bottom",
+    "blurb": "Footers with help links, payment methods and a sign up.",
+    "count": 2
+  },
+  {
+    "id": "shop-help",
+    "name": "Shipping, returns and help",
+    "group": "commerce",
+    "icon": "life-buoy",
+    "blurb": "Delivery, returns, sizing and care answers shoppers look for.",
+    "count": 2
+  },
+  {
+    "id": "shop-grid",
+    "name": "Product grids",
+    "group": "commerce",
+    "icon": "layout-grid",
+    "blurb": "Listing grids with quick add, badges and filters.",
+    "count": 2
+  },
+  {
+    "id": "shop-product",
+    "name": "Product pages",
+    "group": "commerce",
+    "icon": "package-open",
+    "blurb": "Galleries, options, details and buy boxes.",
+    "count": 1
+  },
+  {
+    "id": "shop-cart",
+    "name": "Carts and mini carts",
+    "group": "commerce",
+    "icon": "shopping-cart",
+    "blurb": "Cart pages, drawers and order summaries.",
+    "count": 1
+  },
+  {
+    "id": "shop-collections",
+    "name": "Collections and categories",
+    "group": "commerce",
+    "icon": "tags",
+    "blurb": "Category tiles, collection heroes and lookbooks.",
+    "count": 2
+  },
+  {
+    "id": "shop-reviews",
+    "name": "Product reviews",
+    "group": "commerce",
+    "icon": "star",
+    "blurb": "Review lists, summaries and photo galleries.",
+    "count": 2
+  },
+  {
+    "id": "shop-offers",
+    "name": "Offers and sales",
+    "group": "commerce",
+    "icon": "percent",
+    "blurb": "Sale heroes, countdown strips and bundle blocks.",
+    "count": 2
+  },
+  {
+    "id": "shop-subscribe",
+    "name": "Subscription boxes",
+    "group": "commerce",
+    "icon": "repeat",
+    "blurb": "Plan pickers, box contents and skip controls.",
+    "count": 2
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "id": "menus-context-menu",
+  "name": "Context menu",
+  "family": "menus",
+  "category": "Menus and dropdowns",
+  "group": "components",
+  "blurb": "A right-click style menu floating over a file thumbnail, with submenu arrows, shortcut keys, a starred item and a red delete action.",
+  "tags": [
+    "context",
+    "right-click",
+    "files"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "menus-dropdown-actions",
+    "menus-user-menu",
+    "menus-select",
+    "menus-view-options",
+    "menus-flyout"
+  ],
+  "links": {
+    "self": "layouts/menus-context-menu.json",
+    "prompt": "prompts/menus-context-menu.md",
+    "promptShort": "prompts/menus-context-menu.short.md"
+  }
+}

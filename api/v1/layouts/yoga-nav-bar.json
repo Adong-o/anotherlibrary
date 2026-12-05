@@ -1,0 +1,78 @@
+{
+  "id": "yoga-nav-bar",
+  "name": "Sticky bar with menu",
+  "family": "yoga",
+  "category": "Yoga and retreats",
+  "group": "business",
+  "blurb": "A sticky bar with the brand mark, section links that underline on hover, the phone number and a booking button; a menu drawer on phones. Made for yoga and retreats.",
+  "tags": [
+    "navigation",
+    "sticky",
+    "header",
+    "menu",
+    "motion",
+    "yoga"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "yoga-nav-center",
+    "yoga-hero-marquee",
+    "yoga-hero-stamp",
+    "yoga-hero-ticket",
+    "yoga-hero-curtain",
+    "yoga-hero-collage",
+    "yoga-hero-status",
+    "yoga-hero-stripes",
+    "yoga-menu-ledger",
+    "yoga-menu-picker",
+    "yoga-menu-cards",
+    "yoga-menu-board"
+  ],
+  "links": {
+    "self": "layouts/yoga-nav-bar.json",
+    "prompt": "prompts/yoga-nav-bar.md",
+    "promptShort": "prompts/yoga-nav-bar.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "insurance-triage-picker",
+  "name": "Is it urgent? checker",
+  "family": "insurance",
+  "category": "Insurance",
+  "group": "business",
+  "blurb": "Five everyday situations to pick from; the answer beside it grades how soon to come in on a three step meter, says what to do now and points to the right service. Made for insurance.",
+  "tags": [
+    "triage",
+    "urgency",
+    "help-me-choose",
+    "interactive",
+    "motion",
+    "insurance"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "insurance-nav-bar",
+    "insurance-nav-center",
+    "insurance-hero-marquee",
+    "insurance-hero-stamp",
+    "insurance-hero-ticket",
+    "insurance-hero-curtain",
+    "insurance-hero-collage",
+    "insurance-hero-status",
+    "insurance-hero-stripes",
+    "insurance-menu-ledger",
+    "insurance-menu-picker",
+    "insurance-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/insurance-triage-picker.json",
+    "prompt": "prompts/insurance-triage-picker.md",
+    "promptShort": "prompts/insurance-triage-picker.short.md"
+  }
+}

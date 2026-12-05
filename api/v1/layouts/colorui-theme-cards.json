@@ -1,0 +1,72 @@
+{
+  "id": "colorui-theme-cards",
+  "name": "Theme cards",
+  "family": "colorui",
+  "category": "Color and style pickers",
+  "group": "components",
+  "blurb": "Light, dark or system: three selectable cards with an icon, a name and a one-line description, a tick on the chosen card and a Save button. Stacks on phones, three across from tablet width.",
+  "tags": [
+    "theme",
+    "dark-mode",
+    "radio-cards",
+    "settings"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "colorui-swatch-grid",
+    "colorui-appearance",
+    "colorui-gradient-presets",
+    "colorui-font-cards",
+    "colorui-picker-panel",
+    "colorui-contrast",
+    "colorui-shades",
+    "colorui-style-cards"
+  ],
+  "links": {
+    "self": "layouts/colorui-theme-cards.json",
+    "prompt": "prompts/colorui-theme-cards.md",
+    "promptShort": "prompts/colorui-theme-cards.short.md"
+  }
+}

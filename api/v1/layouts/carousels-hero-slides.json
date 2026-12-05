@@ -1,0 +1,71 @@
+{
+  "id": "carousels-hero-slides",
+  "name": "Hero slides with dots",
+  "family": "carousels",
+  "category": "Carousels",
+  "group": "components",
+  "blurb": "A three-slide photo banner: each slide has a kicker, headline, line of copy and button over a scrim, with previous and next buttons, progress dots and a cross-fade. Radios switch slides, so arrow keys work.",
+  "tags": [
+    "carousel",
+    "hero",
+    "fade",
+    "photo"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "carousels-snap-cards",
+    "carousels-testimonial-fade",
+    "carousels-gallery-thumbs",
+    "carousels-product-peek",
+    "carousels-story-cards",
+    "carousels-card-stack",
+    "carousels-paged-grid"
+  ],
+  "links": {
+    "self": "layouts/carousels-hero-slides.json",
+    "prompt": "prompts/carousels-hero-slides.md",
+    "promptShort": "prompts/carousels-hero-slides.short.md"
+  }
+}

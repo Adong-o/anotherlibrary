@@ -1,0 +1,72 @@
+{
+  "id": "pricing-single-plan",
+  "name": "One plan, everything included",
+  "family": "pricing",
+  "category": "Pricing",
+  "group": "marketing",
+  "blurb": "One plan told with confidence: a two-column inclusion list and a money-back promise on the left, a filled price card with one big button and a sales link on the right.",
+  "tags": [
+    "single-plan",
+    "guarantee",
+    "checklist",
+    "card"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pricing-tiers-toggle",
+    "pricing-three-plain",
+    "pricing-four-tiers",
+    "pricing-compare-table",
+    "pricing-usage-steps",
+    "pricing-rows",
+    "pricing-service-packages",
+    "pricing-with-faq"
+  ],
+  "links": {
+    "self": "layouts/pricing-single-plan.json",
+    "prompt": "prompts/pricing-single-plan.md",
+    "promptShort": "prompts/pricing-single-plan.short.md"
+  }
+}

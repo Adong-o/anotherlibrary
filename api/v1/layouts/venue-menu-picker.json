@@ -1,0 +1,78 @@
+{
+  "id": "venue-menu-picker",
+  "name": "Pick a service, see the detail",
+  "family": "venue",
+  "category": "Venues and coworking",
+  "group": "business",
+  "blurb": "A list of services on one side and a photo, price, length and booking link for the chosen one on the other, switched with no script. Made for venues and coworking.",
+  "tags": [
+    "services",
+    "picker",
+    "radio",
+    "photo",
+    "motion",
+    "venue"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "venue-nav-bar",
+    "venue-nav-center",
+    "venue-hero-marquee",
+    "venue-hero-stamp",
+    "venue-hero-ticket",
+    "venue-hero-curtain",
+    "venue-hero-collage",
+    "venue-hero-status",
+    "venue-hero-stripes",
+    "venue-menu-ledger",
+    "venue-menu-cards",
+    "venue-menu-board"
+  ],
+  "links": {
+    "self": "layouts/venue-menu-picker.json",
+    "prompt": "prompts/venue-menu-picker.md",
+    "promptShort": "prompts/venue-menu-picker.short.md"
+  }
+}

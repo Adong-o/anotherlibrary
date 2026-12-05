@@ -1,0 +1,67 @@
+{
+  "id": "ratings-nps",
+  "name": "Net promoter score scale",
+  "family": "ratings",
+  "category": "Ratings and feedback",
+  "group": "components",
+  "blurb": "The zero to ten recommendation question as a row of radio buttons that wraps to two lines on phones, with end labels and a submit button.",
+  "tags": [
+    "nps",
+    "scale",
+    "survey"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "ratings-stars-input",
+    "ratings-summary",
+    "ratings-faces",
+    "ratings-helpful"
+  ],
+  "links": {
+    "self": "layouts/ratings-nps.json",
+    "prompt": "prompts/ratings-nps.md",
+    "promptShort": "prompts/ratings-nps.short.md"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "filters-chip-bar",
+  "name": "Category chip bar",
+  "family": "filters",
+  "category": "Filters and search",
+  "group": "components",
+  "blurb": "One row of category chips that scrolls sideways on phones, with a Filters button and an active count at the end. The chips are real radio inputs, so the chosen one lights up without JavaScript.",
+  "tags": [
+    "chips",
+    "categories",
+    "scroll-snap",
+    "radio"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "filters-facet-sidebar",
+    "filters-price-histogram",
+    "filters-sort-view-toolbar",
+    "filters-applied-chips",
+    "filters-swatches-sizes",
+    "filters-search-sheet",
+    "filters-dropdown-bar"
+  ],
+  "links": {
+    "self": "layouts/filters-chip-bar.json",
+    "prompt": "prompts/filters-chip-bar.md",
+    "promptShort": "prompts/filters-chip-bar.short.md"
+  }
+}

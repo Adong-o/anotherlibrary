@@ -1,0 +1,72 @@
+{
+  "id": "codeui-api-response",
+  "name": "API response viewer",
+  "family": "codeui",
+  "category": "Code blocks and terminals",
+  "group": "components",
+  "blurb": "An HTTP response panel: a green 200 OK badge with the request line, timing and size, a coloured JSON body, and a collapsed list of response headers in a native details element.",
+  "tags": [
+    "api",
+    "json",
+    "response",
+    "http"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "codeui-code-block",
+    "codeui-terminal",
+    "codeui-install-tabs",
+    "codeui-diff",
+    "codeui-file-tabs",
+    "codeui-quick-commands",
+    "codeui-request-response",
+    "codeui-error-trace"
+  ],
+  "links": {
+    "self": "layouts/codeui-api-response.json",
+    "prompt": "prompts/codeui-api-response.md",
+    "promptShort": "prompts/codeui-api-response.short.md"
+  }
+}

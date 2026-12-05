@@ -1,0 +1,74 @@
+{
+  "id": "modal-form-create",
+  "name": "Create project form",
+  "family": "modal",
+  "category": "Modals and drawers",
+  "group": "components",
+  "blurb": "A dialog with a short form: project name, description and a visibility choice shown as three radio cards (private, team, public), then Cancel and Create buttons. Opens with the native popover API.",
+  "tags": [
+    "dialog",
+    "form",
+    "radio-cards",
+    "create"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "modal-confirm",
+    "modal-share",
+    "modal-upgrade",
+    "modal-lightbox",
+    "modal-delete-typed",
+    "modal-preferences",
+    "modal-tour",
+    "modal-success",
+    "modal-subscribe-split",
+    "modal-action-sheet"
+  ],
+  "links": {
+    "self": "layouts/modal-form-create.json",
+    "prompt": "prompts/modal-form-create.md",
+    "promptShort": "prompts/modal-form-create.short.md"
+  }
+}

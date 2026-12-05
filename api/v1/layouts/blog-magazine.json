@@ -1,0 +1,69 @@
+{
+  "id": "blog-magazine",
+  "name": "Magazine lead",
+  "family": "blog",
+  "category": "Blog and content",
+  "group": "marketing",
+  "blurb": "A tall lead story with the headline set over the photograph on a scrim, flanked by two compact cards. Feels like a news front page; the cards stack under the lead on phones.",
+  "tags": [
+    "magazine",
+    "overlay",
+    "lead-story",
+    "photo"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "blog-card-grid",
+    "blog-featured-list",
+    "blog-text-list",
+    "blog-horizontal-cards",
+    "blog-filter-chips"
+  ],
+  "links": {
+    "self": "layouts/blog-magazine.json",
+    "prompt": "prompts/blog-magazine.md",
+    "promptShort": "prompts/blog-magazine.short.md"
+  }
+}

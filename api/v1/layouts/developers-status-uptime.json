@@ -1,0 +1,71 @@
+{
+  "id": "developers-status-uptime",
+  "name": "Status board with an uptime strip",
+  "family": "developers",
+  "category": "Developer sections",
+  "group": "marketing",
+  "blurb": "An all systems operational banner with a pulsing dot, a sixty day uptime strip where each day is a bar (two amber ones mark small incidents), and a service list with status badges and uptime figures.",
+  "tags": [
+    "status",
+    "uptime",
+    "reliability",
+    "trust"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "developers-install-terminal",
+    "developers-code-tabs",
+    "developers-request-response",
+    "developers-sdk-grid",
+    "developers-changelog",
+    "developers-benchmarks",
+    "developers-live-feed"
+  ],
+  "links": {
+    "self": "layouts/developers-status-uptime.json",
+    "prompt": "prompts/developers-status-uptime.md",
+    "promptShort": "prompts/developers-status-uptime.short.md"
+  }
+}

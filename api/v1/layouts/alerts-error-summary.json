@@ -1,0 +1,68 @@
+{
+  "id": "alerts-error-summary",
+  "name": "Form error summary",
+  "family": "alerts",
+  "category": "Alerts and callouts",
+  "group": "components",
+  "blurb": "An accessible validation summary above a form: a danger alert listing every problem as a link to its field, then the invalid fields with inline messages.",
+  "tags": [
+    "form",
+    "validation",
+    "errors"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "alerts-inline",
+    "alerts-callouts",
+    "alerts-banners",
+    "alerts-compact",
+    "alerts-announcement"
+  ],
+  "links": {
+    "self": "layouts/alerts-error-summary.json",
+    "prompt": "prompts/alerts-error-summary.md",
+    "promptShort": "prompts/alerts-error-summary.short.md"
+  }
+}

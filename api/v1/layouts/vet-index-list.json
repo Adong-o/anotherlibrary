@@ -1,0 +1,78 @@
+{
+  "id": "vet-index-list",
+  "name": "Numbered index",
+  "family": "vet",
+  "category": "Vets and pet care",
+  "group": "business",
+  "blurb": "Large numbered rows with a one line description and an arrow; the row under the pointer slides, tints and reveals its action. Made for vets and pet care.",
+  "tags": [
+    "services",
+    "index",
+    "numbered",
+    "rows",
+    "motion",
+    "vet"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "vet-nav-bar",
+    "vet-nav-center",
+    "vet-hero-marquee",
+    "vet-hero-stamp",
+    "vet-hero-ticket",
+    "vet-hero-curtain",
+    "vet-hero-collage",
+    "vet-hero-status",
+    "vet-hero-stripes",
+    "vet-menu-ledger",
+    "vet-menu-picker",
+    "vet-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/vet-index-list.json",
+    "prompt": "prompts/vet-index-list.md",
+    "promptShort": "prompts/vet-index-list.short.md"
+  }
+}

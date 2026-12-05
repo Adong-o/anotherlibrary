@@ -1,0 +1,78 @@
+{
+  "id": "trades-hero-status",
+  "name": "Editorial with live status",
+  "family": "trades",
+  "category": "Plumbers, electricians and trades",
+  "group": "business",
+  "blurb": "A giant editorial headline with an open-now chip, then a letterboxed photo that drifts slowly under a row of numbers. Made for plumbers, electricians and trades.",
+  "tags": [
+    "hero",
+    "editorial",
+    "status",
+    "letterbox",
+    "motion",
+    "trades"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "trades-nav-bar",
+    "trades-nav-center",
+    "trades-hero-marquee",
+    "trades-hero-stamp",
+    "trades-hero-ticket",
+    "trades-hero-curtain",
+    "trades-hero-collage",
+    "trades-hero-stripes",
+    "trades-menu-ledger",
+    "trades-menu-picker",
+    "trades-menu-cards",
+    "trades-menu-board"
+  ],
+  "links": {
+    "self": "layouts/trades-hero-status.json",
+    "prompt": "prompts/trades-hero-status.md",
+    "promptShort": "prompts/trades-hero-status.short.md"
+  }
+}

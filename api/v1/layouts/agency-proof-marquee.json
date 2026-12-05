@@ -1,0 +1,78 @@
+{
+  "id": "agency-proof-marquee",
+  "name": "Ribbon of short reviews",
+  "family": "agency",
+  "category": "Creative agencies",
+  "group": "business",
+  "blurb": "A rating line, then a ribbon of one line reviews with stars and names sliding past in a loop; a swipeable row without motion. Made for creative agencies.",
+  "tags": [
+    "reviews",
+    "ribbon",
+    "marquee",
+    "quotes",
+    "motion",
+    "agency"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "agency-nav-bar",
+    "agency-nav-center",
+    "agency-hero-marquee",
+    "agency-hero-stamp",
+    "agency-hero-ticket",
+    "agency-hero-curtain",
+    "agency-hero-collage",
+    "agency-hero-status",
+    "agency-hero-stripes",
+    "agency-menu-ledger",
+    "agency-menu-picker",
+    "agency-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/agency-proof-marquee.json",
+    "prompt": "prompts/agency-proof-marquee.md",
+    "promptShort": "prompts/agency-proof-marquee.short.md"
+  }
+}

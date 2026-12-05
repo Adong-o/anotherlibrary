@@ -1,0 +1,69 @@
+{
+  "id": "lists-notifications",
+  "name": "Notification list",
+  "family": "lists",
+  "category": "Lists and rows",
+  "group": "components",
+  "blurb": "An inbox of activity: unread rows get a tinted background and an accent dot, names and objects are bolded in the sentence and a header offers Mark all as read.",
+  "tags": [
+    "notifications",
+    "unread",
+    "activity"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "lists-settings",
+    "lists-contacts",
+    "lists-checklist",
+    "lists-media",
+    "lists-files",
+    "lists-ranked"
+  ],
+  "links": {
+    "self": "layouts/lists-notifications.json",
+    "prompt": "prompts/lists-notifications.md",
+    "promptShort": "prompts/lists-notifications.short.md"
+  }
+}

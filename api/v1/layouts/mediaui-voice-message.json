@@ -1,0 +1,71 @@
+{
+  "id": "mediaui-voice-message",
+  "name": "Voice message bubbles",
+  "family": "mediaui",
+  "category": "Media players",
+  "group": "components",
+  "blurb": "Two voice message bubbles in a chat, one received with an avatar and one sent: a play button, a waveform with the played part tinted, and the length. Each play button toggles on its own.",
+  "tags": [
+    "voice-message",
+    "chat",
+    "waveform",
+    "bubble"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "mediaui-audio-player",
+    "mediaui-mini-player",
+    "mediaui-video-player",
+    "mediaui-podcast-episode",
+    "mediaui-playlist",
+    "mediaui-recorder",
+    "mediaui-video-cards"
+  ],
+  "links": {
+    "self": "layouts/mediaui-voice-message.json",
+    "prompt": "prompts/mediaui-voice-message.md",
+    "promptShort": "prompts/mediaui-voice-message.short.md"
+  }
+}

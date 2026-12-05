@@ -1,0 +1,69 @@
+{
+  "id": "steps-numbered-row",
+  "name": "Connected row of four",
+  "family": "steps",
+  "category": "How it works",
+  "group": "marketing",
+  "blurb": "Four numbered circles joined by a dashed line, each with a title and a sentence. Runs left to right on desktop and stacks into a simple list on phones.",
+  "tags": [
+    "row",
+    "numbered",
+    "connected",
+    "four-steps"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "steps-vertical-timeline",
+    "steps-icon-cards",
+    "steps-large-numerals",
+    "steps-photo-strip",
+    "steps-onboarding-checklist"
+  ],
+  "links": {
+    "self": "layouts/steps-numbered-row.json",
+    "prompt": "prompts/steps-numbered-row.md",
+    "promptShort": "prompts/steps-numbered-row.short.md"
+  }
+}

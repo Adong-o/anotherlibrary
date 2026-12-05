@@ -1,0 +1,70 @@
+{
+  "id": "appsite-nav-platform",
+  "name": "Header with an iPhone or Android switch",
+  "family": "appsite-nav",
+  "category": "App site headers",
+  "group": "appsite",
+  "blurb": "The app icon with its name and a one line tagline, four links, and a small sliding switch for iPhone or Android that changes what the button beside it says. It works with no script. On a phone the switch moves into the menu as two buttons.",
+  "tags": [
+    "header",
+    "app",
+    "download",
+    "switch",
+    "platform",
+    "segmented",
+    "interactive",
+    "sticky",
+    "mobile-menu"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "appsite-nav-bar"
+  ],
+  "links": {
+    "self": "layouts/appsite-nav-platform.json",
+    "prompt": "prompts/appsite-nav-platform.md",
+    "promptShort": "prompts/appsite-nav-platform.short.md"
+  }
+}

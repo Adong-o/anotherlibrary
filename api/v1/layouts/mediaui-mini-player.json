@@ -1,0 +1,71 @@
+{
+  "id": "mediaui-mini-player",
+  "name": "Mini player bar",
+  "family": "mediaui",
+  "category": "Media players",
+  "group": "components",
+  "blurb": "A compact now playing bar: a thin progress line along the top, a small cover, the song and artist (cut with an ellipsis when long) and previous, play and next controls. Skip buttons hide on very narrow screens.",
+  "tags": [
+    "mini-player",
+    "bar",
+    "now-playing",
+    "compact"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "mediaui-audio-player",
+    "mediaui-video-player",
+    "mediaui-podcast-episode",
+    "mediaui-playlist",
+    "mediaui-voice-message",
+    "mediaui-recorder",
+    "mediaui-video-cards"
+  ],
+  "links": {
+    "self": "layouts/mediaui-mini-player.json",
+    "prompt": "prompts/mediaui-mini-player.md",
+    "promptShort": "prompts/mediaui-mini-player.short.md"
+  }
+}

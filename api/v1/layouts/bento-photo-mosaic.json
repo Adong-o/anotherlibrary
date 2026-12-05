@@ -1,0 +1,72 @@
+{
+  "id": "bento-photo-mosaic",
+  "name": "Photo mosaic with a statement tile",
+  "family": "bento",
+  "category": "Bento grids",
+  "group": "marketing",
+  "blurb": "Four photographs in different shapes with captions under a dark scrim, a statement tile with a link and a figure tile. Pictures drift slowly and zoom a little on hover, so the grid feels alive without noise.",
+  "tags": [
+    "photos",
+    "mosaic",
+    "gallery",
+    "statement",
+    "captions"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bento-capabilities",
+    "bento-assistant-stream",
+    "bento-stats-mosaic",
+    "bento-prompt-wall",
+    "bento-agent-flow",
+    "bento-model-compare",
+    "bento-orbit"
+  ],
+  "links": {
+    "self": "layouts/bento-photo-mosaic.json",
+    "prompt": "prompts/bento-photo-mosaic.md",
+    "promptShort": "prompts/bento-photo-mosaic.short.md"
+  }
+}

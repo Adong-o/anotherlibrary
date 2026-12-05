@@ -1,0 +1,78 @@
+{
+  "id": "energy-quote-calc",
+  "name": "Instant quote calculator",
+  "family": "energy",
+  "category": "Energy and solar",
+  "group": "business",
+  "blurb": "Choose the job, when you need it and any extras and the estimate adds up beside you as you click, with no script; one button sends the request. Made for energy and solar.",
+  "tags": [
+    "quote",
+    "calculator",
+    "estimate",
+    "form",
+    "motion",
+    "energy"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "energy-nav-bar",
+    "energy-nav-center",
+    "energy-hero-marquee",
+    "energy-hero-stamp",
+    "energy-hero-ticket",
+    "energy-hero-curtain",
+    "energy-hero-collage",
+    "energy-hero-status",
+    "energy-hero-stripes",
+    "energy-menu-ledger",
+    "energy-menu-picker",
+    "energy-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/energy-quote-calc.json",
+    "prompt": "prompts/energy-quote-calc.md",
+    "promptShort": "prompts/energy-quote-calc.short.md"
+  }
+}

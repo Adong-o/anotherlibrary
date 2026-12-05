@@ -1,0 +1,68 @@
+{
+  "id": "logos-stat-centered",
+  "name": "Stat with portraits and logos",
+  "family": "logos",
+  "category": "Logo clouds",
+  "group": "marketing",
+  "blurb": "A centered big number with a row of customer portraits and a star rating, followed by a quiet logo line. Combines head count, quality and brand proof in a single glance.",
+  "tags": [
+    "stat",
+    "avatars",
+    "rating",
+    "centered"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "logos-strip",
+    "logos-grid-bordered",
+    "logos-marquee",
+    "logos-caption-split"
+  ],
+  "links": {
+    "self": "layouts/logos-stat-centered.json",
+    "prompt": "prompts/logos-stat-centered.md",
+    "promptShort": "prompts/logos-stat-centered.short.md"
+  }
+}

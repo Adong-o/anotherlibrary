@@ -1,0 +1,71 @@
+{
+  "id": "command-workspace-switcher",
+  "name": "Workspace switcher",
+  "family": "command",
+  "category": "Command palettes",
+  "group": "components",
+  "blurb": "A switcher palette: a filter field, three workspaces with square avatars and member counts (the current one ticked), a person list for quick account switching and a Create workspace action.",
+  "tags": [
+    "palette",
+    "workspace",
+    "switcher",
+    "accounts"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "command-basic",
+    "command-shortcuts",
+    "command-preview-pane",
+    "command-nested",
+    "command-ask-ai",
+    "command-recents",
+    "command-dialog"
+  ],
+  "links": {
+    "self": "layouts/command-workspace-switcher.json",
+    "prompt": "prompts/command-workspace-switcher.md",
+    "promptShort": "prompts/command-workspace-switcher.short.md"
+  }
+}

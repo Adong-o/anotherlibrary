@@ -1,0 +1,70 @@
+{
+  "id": "appsite-download-band",
+  "name": "Slim download band with app icon, rating and store buttons",
+  "family": "appsite-download",
+  "category": "Download sections",
+  "group": "appsite",
+  "blurb": "One compact row in a soft panel: the app icon with a light that sweeps across it, the name and a rating, the two store buttons and a small code to scan on wide screens. It wraps neatly on a phone.",
+  "tags": [
+    "download",
+    "cta",
+    "band",
+    "app-icon",
+    "rating",
+    "store",
+    "compact",
+    "app",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "appsite-download-panel"
+  ],
+  "links": {
+    "self": "layouts/appsite-download-band.json",
+    "prompt": "prompts/appsite-download-band.md",
+    "promptShort": "prompts/appsite-download-band.short.md"
+  }
+}

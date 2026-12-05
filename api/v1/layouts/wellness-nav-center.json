@@ -1,0 +1,78 @@
+{
+  "id": "wellness-nav-center",
+  "name": "Centered brand, split links",
+  "family": "wellness",
+  "category": "Health, beauty and fitness",
+  "group": "business",
+  "blurb": "The brand sits in the middle with three links on each side and a booking button on the far right; one tidy menu on a phone. Made for health, beauty and fitness.",
+  "tags": [
+    "navigation",
+    "centered",
+    "header",
+    "split",
+    "motion",
+    "wellness"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "wellness-nav-bar",
+    "wellness-hero-marquee",
+    "wellness-hero-stamp",
+    "wellness-hero-ticket",
+    "wellness-hero-curtain",
+    "wellness-hero-collage",
+    "wellness-hero-status",
+    "wellness-hero-stripes",
+    "wellness-menu-ledger",
+    "wellness-menu-picker",
+    "wellness-menu-cards",
+    "wellness-menu-board"
+  ],
+  "links": {
+    "self": "layouts/wellness-nav-center.json",
+    "prompt": "prompts/wellness-nav-center.md",
+    "promptShort": "prompts/wellness-nav-center.short.md"
+  }
+}

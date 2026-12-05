@@ -1,0 +1,78 @@
+{
+  "id": "wedding-proof-marquee",
+  "name": "Ribbon of short reviews",
+  "family": "wedding",
+  "category": "Weddings and events",
+  "group": "business",
+  "blurb": "A rating line, then a ribbon of one line reviews with stars and names sliding past in a loop; a swipeable row without motion. Made for weddings and events.",
+  "tags": [
+    "reviews",
+    "ribbon",
+    "marquee",
+    "quotes",
+    "motion",
+    "wedding"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "wedding-nav-bar",
+    "wedding-nav-center",
+    "wedding-hero-marquee",
+    "wedding-hero-stamp",
+    "wedding-hero-ticket",
+    "wedding-hero-curtain",
+    "wedding-hero-collage",
+    "wedding-hero-status",
+    "wedding-hero-stripes",
+    "wedding-menu-ledger",
+    "wedding-menu-picker",
+    "wedding-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/wedding-proof-marquee.json",
+    "prompt": "prompts/wedding-proof-marquee.md",
+    "promptShort": "prompts/wedding-proof-marquee.short.md"
+  }
+}

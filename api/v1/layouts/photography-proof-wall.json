@@ -1,0 +1,78 @@
+{
+  "id": "photography-proof-wall",
+  "name": "Rating and a wall of quotes",
+  "family": "photography",
+  "category": "Photographers",
+  "group": "business",
+  "blurb": "A large rating with stars and the review count above three quote cards at staggered heights that bob gently. Made for photographers.",
+  "tags": [
+    "reviews",
+    "rating",
+    "quotes",
+    "cards",
+    "motion",
+    "photography"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "photography-nav-bar",
+    "photography-nav-center",
+    "photography-hero-marquee",
+    "photography-hero-stamp",
+    "photography-hero-ticket",
+    "photography-hero-curtain",
+    "photography-hero-collage",
+    "photography-hero-status",
+    "photography-hero-stripes",
+    "photography-menu-ledger",
+    "photography-menu-picker",
+    "photography-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/photography-proof-wall.json",
+    "prompt": "prompts/photography-proof-wall.md",
+    "promptShort": "prompts/photography-proof-wall.short.md"
+  }
+}

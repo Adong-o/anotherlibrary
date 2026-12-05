@@ -1,0 +1,72 @@
+{
+  "id": "colorui-shades",
+  "name": "Shade scale",
+  "family": "colorui",
+  "category": "Color and style pickers",
+  "group": "components",
+  "blurb": "A ten-step shade scale from 50 to 900 generated from the accent colour, each chip labelled with its step and the base step marked. Five chips per row on phones, all ten in one row from tablet width.",
+  "tags": [
+    "shades",
+    "scale",
+    "palette",
+    "tokens"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "colorui-swatch-grid",
+    "colorui-theme-cards",
+    "colorui-appearance",
+    "colorui-gradient-presets",
+    "colorui-font-cards",
+    "colorui-picker-panel",
+    "colorui-contrast",
+    "colorui-style-cards"
+  ],
+  "links": {
+    "self": "layouts/colorui-shades.json",
+    "prompt": "prompts/colorui-shades.md",
+    "promptShort": "prompts/colorui-shades.short.md"
+  }
+}

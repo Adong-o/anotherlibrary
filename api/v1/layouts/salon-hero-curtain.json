@@ -1,0 +1,78 @@
+{
+  "id": "salon-hero-curtain",
+  "name": "Curtain reveal with info bar",
+  "family": "salon",
+  "category": "Salons and spas",
+  "group": "business",
+  "blurb": "A full photograph opens like a curtain behind a centered headline, with hours, address and phone in a bar along the bottom. Made for salons and spas.",
+  "tags": [
+    "hero",
+    "full-bleed",
+    "reveal",
+    "info-bar",
+    "motion",
+    "salon"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "salon-nav-bar",
+    "salon-nav-center",
+    "salon-hero-marquee",
+    "salon-hero-stamp",
+    "salon-hero-ticket",
+    "salon-hero-collage",
+    "salon-hero-status",
+    "salon-hero-stripes",
+    "salon-menu-ledger",
+    "salon-menu-picker",
+    "salon-menu-cards",
+    "salon-menu-board"
+  ],
+  "links": {
+    "self": "layouts/salon-hero-curtain.json",
+    "prompt": "prompts/salon-hero-curtain.md",
+    "promptShort": "prompts/salon-hero-curtain.short.md"
+  }
+}

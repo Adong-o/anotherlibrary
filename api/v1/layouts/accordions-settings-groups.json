@@ -1,0 +1,66 @@
+{
+  "id": "accordions-settings-groups",
+  "name": "Settings groups with counts",
+  "family": "accordions",
+  "category": "Accordions",
+  "group": "components",
+  "blurb": "Collapsible settings sections that can all stay open: each header shows how many options are on, and the body holds real checkboxes with descriptions.",
+  "tags": [
+    "settings",
+    "checkboxes",
+    "multi-open"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "accordions-simple",
+    "accordions-cards",
+    "accordions-icon-rows"
+  ],
+  "links": {
+    "self": "layouts/accordions-settings-groups.json",
+    "prompt": "prompts/accordions-settings-groups.md",
+    "promptShort": "prompts/accordions-settings-groups.short.md"
+  }
+}

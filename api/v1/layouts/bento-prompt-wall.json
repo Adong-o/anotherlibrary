@@ -1,0 +1,72 @@
+{
+  "id": "bento-prompt-wall",
+  "name": "A wall of things to ask",
+  "family": "bento",
+  "category": "Bento grids",
+  "group": "marketing",
+  "blurb": "Nine example prompts in a masonry wall, each with a category chip and a try link. Some tiles are tinted and one is dark, tiles rise in one after another and lift when you point at them.",
+  "tags": [
+    "prompts",
+    "masonry",
+    "examples",
+    "gallery",
+    "ai"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bento-capabilities",
+    "bento-assistant-stream",
+    "bento-stats-mosaic",
+    "bento-agent-flow",
+    "bento-model-compare",
+    "bento-orbit",
+    "bento-photo-mosaic"
+  ],
+  "links": {
+    "self": "layouts/bento-prompt-wall.json",
+    "prompt": "prompts/bento-prompt-wall.md",
+    "promptShort": "prompts/bento-prompt-wall.short.md"
+  }
+}

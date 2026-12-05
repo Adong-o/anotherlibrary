@@ -1,0 +1,78 @@
+{
+  "id": "architecture-hero-collage",
+  "name": "Tilted collage with stickers",
+  "family": "architecture",
+  "category": "Architecture and interiors",
+  "group": "business",
+  "blurb": "Three tilted photographs pinned like a mood board, with a rating sticker and an open-now chip, beside a confident headline. Made for architecture and interiors.",
+  "tags": [
+    "hero",
+    "collage",
+    "stickers",
+    "tilt",
+    "motion",
+    "architecture"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "architecture-nav-bar",
+    "architecture-nav-center",
+    "architecture-hero-marquee",
+    "architecture-hero-stamp",
+    "architecture-hero-ticket",
+    "architecture-hero-curtain",
+    "architecture-hero-status",
+    "architecture-hero-stripes",
+    "architecture-menu-ledger",
+    "architecture-menu-picker",
+    "architecture-menu-cards",
+    "architecture-menu-board"
+  ],
+  "links": {
+    "self": "layouts/architecture-hero-collage.json",
+    "prompt": "prompts/architecture-hero-collage.md",
+    "promptShort": "prompts/architecture-hero-collage.short.md"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "charts-gauge",
+  "name": "Goal gauge with target",
+  "family": "charts",
+  "category": "Charts and graphs",
+  "group": "components",
+  "blurb": "A half circle gauge for a quarterly goal: a rounded progress arc on a quiet track, a tick at the target, the percentage and amount in the middle, a pace note with an icon and three small figures beneath.",
+  "tags": [
+    "gauge",
+    "goal",
+    "target",
+    "progress"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "charts-columns",
+    "charts-grouped",
+    "charts-line-area",
+    "charts-multi-line",
+    "charts-stacked-area",
+    "charts-bars-ranked",
+    "charts-bars-stacked",
+    "charts-donut",
+    "charts-heatmap",
+    "charts-scatter",
+    "charts-usage-meters",
+    "charts-bullet-goals"
+  ],
+  "links": {
+    "self": "layouts/charts-gauge.json",
+    "prompt": "prompts/charts-gauge.md",
+    "promptShort": "prompts/charts-gauge.short.md"
+  }
+}

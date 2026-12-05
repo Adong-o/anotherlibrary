@@ -1,0 +1,78 @@
+{
+  "id": "film-visit-strip",
+  "name": "Three facts strip",
+  "family": "film",
+  "category": "Film and video studios",
+  "group": "business",
+  "blurb": "A slim band of three facts with icon tiles: opening hours, address and phone, each lifting slightly as the page loads. Made for film and video studios.",
+  "tags": [
+    "visit",
+    "hours",
+    "strip",
+    "contact",
+    "compact",
+    "film"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "film-nav-bar",
+    "film-nav-center",
+    "film-hero-marquee",
+    "film-hero-stamp",
+    "film-hero-ticket",
+    "film-hero-curtain",
+    "film-hero-collage",
+    "film-hero-status",
+    "film-hero-stripes",
+    "film-menu-ledger",
+    "film-menu-picker",
+    "film-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/film-visit-strip.json",
+    "prompt": "prompts/film-visit-strip.md",
+    "promptShort": "prompts/film-visit-strip.short.md"
+  }
+}

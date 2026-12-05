@@ -1,0 +1,78 @@
+{
+  "id": "vet-proof-wall",
+  "name": "Rating and a wall of quotes",
+  "family": "vet",
+  "category": "Vets and pet care",
+  "group": "business",
+  "blurb": "A large rating with stars and the review count above three quote cards at staggered heights that bob gently. Made for vets and pet care.",
+  "tags": [
+    "reviews",
+    "rating",
+    "quotes",
+    "cards",
+    "motion",
+    "vet"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "vet-nav-bar",
+    "vet-nav-center",
+    "vet-hero-marquee",
+    "vet-hero-stamp",
+    "vet-hero-ticket",
+    "vet-hero-curtain",
+    "vet-hero-collage",
+    "vet-hero-status",
+    "vet-hero-stripes",
+    "vet-menu-ledger",
+    "vet-menu-picker",
+    "vet-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/vet-proof-wall.json",
+    "prompt": "prompts/vet-proof-wall.md",
+    "promptShort": "prompts/vet-proof-wall.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "nonprofit-hero-status",
+  "name": "Editorial with live status",
+  "family": "nonprofit",
+  "category": "Nonprofits and charities",
+  "group": "business",
+  "blurb": "A giant editorial headline with an open-now chip, then a letterboxed photo that drifts slowly under a row of numbers. Made for nonprofits and charities.",
+  "tags": [
+    "hero",
+    "editorial",
+    "status",
+    "letterbox",
+    "motion",
+    "nonprofit"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "nonprofit-nav-bar",
+    "nonprofit-nav-center",
+    "nonprofit-hero-marquee",
+    "nonprofit-hero-stamp",
+    "nonprofit-hero-ticket",
+    "nonprofit-hero-curtain",
+    "nonprofit-hero-collage",
+    "nonprofit-hero-stripes",
+    "nonprofit-menu-ledger",
+    "nonprofit-menu-picker",
+    "nonprofit-menu-cards",
+    "nonprofit-menu-board"
+  ],
+  "links": {
+    "self": "layouts/nonprofit-hero-status.json",
+    "prompt": "prompts/nonprofit-hero-status.md",
+    "promptShort": "prompts/nonprofit-hero-status.short.md"
+  }
+}

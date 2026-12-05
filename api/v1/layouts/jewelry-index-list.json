@@ -1,0 +1,78 @@
+{
+  "id": "jewelry-index-list",
+  "name": "Numbered index",
+  "family": "jewelry",
+  "category": "Jewelers",
+  "group": "business",
+  "blurb": "Large numbered rows with a one line description and an arrow; the row under the pointer slides, tints and reveals its action. Made for jewelers.",
+  "tags": [
+    "services",
+    "index",
+    "numbered",
+    "rows",
+    "motion",
+    "jewelry"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "jewelry-nav-bar",
+    "jewelry-nav-center",
+    "jewelry-hero-marquee",
+    "jewelry-hero-stamp",
+    "jewelry-hero-ticket",
+    "jewelry-hero-curtain",
+    "jewelry-hero-collage",
+    "jewelry-hero-status",
+    "jewelry-hero-stripes",
+    "jewelry-menu-ledger",
+    "jewelry-menu-picker",
+    "jewelry-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/jewelry-index-list.json",
+    "prompt": "prompts/jewelry-index-list.md",
+    "promptShort": "prompts/jewelry-index-list.short.md"
+  }
+}

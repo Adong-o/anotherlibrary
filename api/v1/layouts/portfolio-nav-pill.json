@@ -1,0 +1,79 @@
+{
+  "id": "portfolio-nav-pill",
+  "name": "Floating pill navigation",
+  "family": "portfolio",
+  "category": "Portfolio and personal",
+  "group": "business",
+  "blurb": "A glass pill that floats at the top and stays there while you scroll: monogram, four links with a soft highlight, a pulsing availability dot and one button. Folds into a menu on phones.",
+  "tags": [
+    "nav",
+    "sticky",
+    "pill",
+    "glass",
+    "floating",
+    "status",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "portfolio-nav-index",
+    "portfolio-hero-giant",
+    "portfolio-hero-roles",
+    "portfolio-hero-card",
+    "portfolio-hero-terminal",
+    "portfolio-work-index",
+    "portfolio-work-grid",
+    "portfolio-work-rail",
+    "portfolio-work-case",
+    "portfolio-about-sticky",
+    "portfolio-about-timeline",
+    "portfolio-skills-marquee"
+  ],
+  "links": {
+    "self": "layouts/portfolio-nav-pill.json",
+    "prompt": "prompts/portfolio-nav-pill.md",
+    "promptShort": "prompts/portfolio-nav-pill.short.md"
+  }
+}

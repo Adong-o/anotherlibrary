@@ -1,0 +1,78 @@
+{
+  "id": "winery-nav-center",
+  "name": "Centered brand, split links",
+  "family": "winery",
+  "category": "Wineries and vineyards",
+  "group": "business",
+  "blurb": "The brand sits in the middle with three links on each side and a booking button on the far right; one tidy menu on a phone. Made for wineries and vineyards.",
+  "tags": [
+    "navigation",
+    "centered",
+    "header",
+    "split",
+    "motion",
+    "winery"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "winery-nav-bar",
+    "winery-hero-marquee",
+    "winery-hero-stamp",
+    "winery-hero-ticket",
+    "winery-hero-curtain",
+    "winery-hero-collage",
+    "winery-hero-status",
+    "winery-hero-stripes",
+    "winery-menu-ledger",
+    "winery-menu-picker",
+    "winery-menu-cards",
+    "winery-menu-board"
+  ],
+  "links": {
+    "self": "layouts/winery-nav-center.json",
+    "prompt": "prompts/winery-nav-center.md",
+    "promptShort": "prompts/winery-nav-center.short.md"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.tmp/
+*.log
+.DS_Store
+# development build output (run: npm run build)
+assets/app.js
+assets/app.js.map
+assets/site.css

@@ -1,0 +1,67 @@
+{
+  "id": "services-numbered-list",
+  "name": "Numbered service list",
+  "family": "services",
+  "category": "Services",
+  "group": "marketing",
+  "blurb": "Five services as large rows: index number, name in display type, a short description and tags, with an arrow that nudges on hover. Agency-style and typographic, no icons or cards.",
+  "tags": [
+    "list",
+    "numbered",
+    "agency",
+    "typographic"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "services-photo-cards",
+    "services-package-tiers",
+    "services-accordion-contact"
+  ],
+  "links": {
+    "self": "layouts/services-numbered-list.json",
+    "prompt": "prompts/services-numbered-list.md",
+    "promptShort": "prompts/services-numbered-list.short.md"
+  }
+}

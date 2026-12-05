@@ -1,0 +1,78 @@
+{
+  "id": "cleaning-hero-collage",
+  "name": "Tilted collage with stickers",
+  "family": "cleaning",
+  "category": "Cleaning and home services",
+  "group": "business",
+  "blurb": "Three tilted photographs pinned like a mood board, with a rating sticker and an open-now chip, beside a confident headline. Made for cleaning and home services.",
+  "tags": [
+    "hero",
+    "collage",
+    "stickers",
+    "tilt",
+    "motion",
+    "cleaning"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cleaning-nav-bar",
+    "cleaning-nav-center",
+    "cleaning-hero-marquee",
+    "cleaning-hero-stamp",
+    "cleaning-hero-ticket",
+    "cleaning-hero-curtain",
+    "cleaning-hero-status",
+    "cleaning-hero-stripes",
+    "cleaning-menu-ledger",
+    "cleaning-menu-picker",
+    "cleaning-menu-cards",
+    "cleaning-menu-board"
+  ],
+  "links": {
+    "self": "layouts/cleaning-hero-collage.json",
+    "prompt": "prompts/cleaning-hero-collage.md",
+    "promptShort": "prompts/cleaning-hero-collage.short.md"
+  }
+}

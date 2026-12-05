@@ -1,0 +1,78 @@
+{
+  "id": "university-hero-status",
+  "name": "Editorial with live status",
+  "family": "university",
+  "category": "Universities and courses",
+  "group": "business",
+  "blurb": "A giant editorial headline with an open-now chip, then a letterboxed photo that drifts slowly under a row of numbers. Made for universities and courses.",
+  "tags": [
+    "hero",
+    "editorial",
+    "status",
+    "letterbox",
+    "motion",
+    "university"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "university-nav-bar",
+    "university-nav-center",
+    "university-hero-marquee",
+    "university-hero-stamp",
+    "university-hero-ticket",
+    "university-hero-curtain",
+    "university-hero-collage",
+    "university-hero-stripes",
+    "university-menu-ledger",
+    "university-menu-picker",
+    "university-menu-cards",
+    "university-menu-board"
+  ],
+  "links": {
+    "self": "layouts/university-hero-status.json",
+    "prompt": "prompts/university-hero-status.md",
+    "promptShort": "prompts/university-hero-status.short.md"
+  }
+}

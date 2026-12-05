@@ -1,0 +1,78 @@
+{
+  "id": "cleaning-cta-marquee",
+  "name": "Giant marquee call to action",
+  "family": "cleaning",
+  "category": "Cleaning and home services",
+  "group": "business",
+  "blurb": "A dark band where the booking line scrolls huge in solid and outlined type, with a short pitch and two buttons sitting under it. Made for cleaning and home services.",
+  "tags": [
+    "cta",
+    "marquee",
+    "type",
+    "dark",
+    "motion",
+    "cleaning"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cleaning-nav-bar",
+    "cleaning-nav-center",
+    "cleaning-hero-marquee",
+    "cleaning-hero-stamp",
+    "cleaning-hero-ticket",
+    "cleaning-hero-curtain",
+    "cleaning-hero-collage",
+    "cleaning-hero-status",
+    "cleaning-hero-stripes",
+    "cleaning-menu-ledger",
+    "cleaning-menu-picker",
+    "cleaning-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/cleaning-cta-marquee.json",
+    "prompt": "prompts/cleaning-cta-marquee.md",
+    "promptShort": "prompts/cleaning-cta-marquee.short.md"
+  }
+}

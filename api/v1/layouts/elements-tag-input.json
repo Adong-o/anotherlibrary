@@ -1,0 +1,76 @@
+{
+  "id": "elements-tag-input",
+  "name": "Tag input",
+  "family": "elements",
+  "category": "UI elements",
+  "group": "components",
+  "blurb": "A topics field: removable tag chips inside a field-shaped box with a text input at the end, a hint, suggested tags as links and a Save button. Selecting a chip removes it, with no script.",
+  "tags": [
+    "tags",
+    "chips",
+    "input",
+    "form"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "elements-breadcrumb-chevron",
+    "elements-breadcrumb-collapsed",
+    "elements-divider-set",
+    "elements-loaders",
+    "elements-button-groups",
+    "elements-speed-dial",
+    "elements-bottom-nav",
+    "elements-keyboard-cheatsheet",
+    "elements-scroll-area",
+    "elements-status-dots",
+    "elements-flip-card",
+    "elements-resizable-split"
+  ],
+  "links": {
+    "self": "layouts/elements-tag-input.json",
+    "prompt": "prompts/elements-tag-input.md",
+    "promptShort": "prompts/elements-tag-input.short.md"
+  }
+}

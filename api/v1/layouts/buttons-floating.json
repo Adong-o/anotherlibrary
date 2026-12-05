@@ -1,0 +1,71 @@
+{
+  "id": "buttons-floating",
+  "name": "Floating action buttons",
+  "family": "buttons",
+  "category": "Buttons and links",
+  "group": "components",
+  "blurb": "Three mini screens showing a round floating action button, an extended one with a label and a speed dial that opens a stack of quick actions.",
+  "tags": [
+    "fab",
+    "mobile",
+    "speed-dial"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "buttons-variants",
+    "buttons-icons",
+    "buttons-states",
+    "buttons-groups",
+    "buttons-sign-in",
+    "buttons-cta-pairs",
+    "buttons-toggle",
+    "buttons-links"
+  ],
+  "links": {
+    "self": "layouts/buttons-floating.json",
+    "prompt": "prompts/buttons-floating.md",
+    "promptShort": "prompts/buttons-floating.short.md"
+  }
+}

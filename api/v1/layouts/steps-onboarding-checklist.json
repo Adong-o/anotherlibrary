@@ -1,0 +1,69 @@
+{
+  "id": "steps-onboarding-checklist",
+  "name": "Onboarding checklist card",
+  "family": "steps",
+  "category": "How it works",
+  "group": "marketing",
+  "blurb": "A product-style setup card: a progress bar with two of four done, completed tasks struck through, the current task highlighted with its action and the rest waiting. Sits beside a short pitch.",
+  "tags": [
+    "checklist",
+    "progress",
+    "onboarding",
+    "card"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "steps-numbered-row",
+    "steps-vertical-timeline",
+    "steps-icon-cards",
+    "steps-large-numerals",
+    "steps-photo-strip"
+  ],
+  "links": {
+    "self": "layouts/steps-onboarding-checklist.json",
+    "prompt": "prompts/steps-onboarding-checklist.md",
+    "promptShort": "prompts/steps-onboarding-checklist.short.md"
+  }
+}

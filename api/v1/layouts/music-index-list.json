@@ -1,0 +1,78 @@
+{
+  "id": "music-index-list",
+  "name": "Numbered index",
+  "family": "music",
+  "category": "Bands and musicians",
+  "group": "business",
+  "blurb": "Large numbered rows with a one line description and an arrow; the row under the pointer slides, tints and reveals its action. Made for bands and musicians.",
+  "tags": [
+    "services",
+    "index",
+    "numbered",
+    "rows",
+    "motion",
+    "music"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "music-nav-bar",
+    "music-nav-center",
+    "music-hero-marquee",
+    "music-hero-stamp",
+    "music-hero-ticket",
+    "music-hero-curtain",
+    "music-hero-collage",
+    "music-hero-status",
+    "music-hero-stripes",
+    "music-menu-ledger",
+    "music-menu-picker",
+    "music-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/music-index-list.json",
+    "prompt": "prompts/music-index-list.md",
+    "promptShort": "prompts/music-index-list.short.md"
+  }
+}

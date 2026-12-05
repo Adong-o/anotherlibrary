@@ -1,0 +1,71 @@
+{
+  "id": "testimonials-marquee",
+  "name": "Scrolling quote wall",
+  "family": "testimonials",
+  "category": "Testimonials",
+  "group": "marketing",
+  "blurb": "A heading above a row of compact quote cards that wraps into a tidy wall when still and scrolls sideways, pausing on hover, when animation is on. Faded edges, no controls to learn.",
+  "tags": [
+    "marquee",
+    "wall",
+    "compact",
+    "animated"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "testimonials-big-quote",
+    "testimonials-three-cards",
+    "testimonials-masonry",
+    "testimonials-video",
+    "testimonials-carousel",
+    "testimonials-rating-list",
+    "testimonials-metric-strip"
+  ],
+  "links": {
+    "self": "layouts/testimonials-marquee.json",
+    "prompt": "prompts/testimonials-marquee.md",
+    "promptShort": "prompts/testimonials-marquee.short.md"
+  }
+}

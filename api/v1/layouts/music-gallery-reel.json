@@ -1,0 +1,78 @@
+{
+  "id": "music-gallery-reel",
+  "name": "Two reels in opposite directions",
+  "family": "music",
+  "category": "Bands and musicians",
+  "group": "business",
+  "blurb": "Two rows of photographs that drift past in opposite directions and slow to a stop under the pointer; a swipeable pair of rows when still. Made for bands and musicians.",
+  "tags": [
+    "gallery",
+    "reel",
+    "marquee",
+    "photos",
+    "motion",
+    "music"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "music-nav-bar",
+    "music-nav-center",
+    "music-hero-marquee",
+    "music-hero-stamp",
+    "music-hero-ticket",
+    "music-hero-curtain",
+    "music-hero-collage",
+    "music-hero-status",
+    "music-hero-stripes",
+    "music-menu-ledger",
+    "music-menu-picker",
+    "music-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/music-gallery-reel.json",
+    "prompt": "prompts/music-gallery-reel.md",
+    "promptShort": "prompts/music-gallery-reel.short.md"
+  }
+}

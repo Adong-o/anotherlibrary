@@ -1,0 +1,78 @@
+{
+  "id": "seniors-book-form",
+  "name": "Booking form with steps",
+  "family": "seniors",
+  "category": "Senior care",
+  "group": "business",
+  "blurb": "A short request form with a service picker, time chips and notes beside the four steps of what happens next; it opens an email to the business. Made for senior care.",
+  "tags": [
+    "booking",
+    "form",
+    "steps",
+    "contact",
+    "motion",
+    "seniors"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "seniors-nav-bar",
+    "seniors-nav-center",
+    "seniors-hero-marquee",
+    "seniors-hero-stamp",
+    "seniors-hero-ticket",
+    "seniors-hero-curtain",
+    "seniors-hero-collage",
+    "seniors-hero-status",
+    "seniors-hero-stripes",
+    "seniors-menu-ledger",
+    "seniors-menu-picker",
+    "seniors-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/seniors-book-form.json",
+    "prompt": "prompts/seniors-book-form.md",
+    "promptShort": "prompts/seniors-book-form.short.md"
+  }
+}

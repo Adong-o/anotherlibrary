@@ -1,0 +1,78 @@
+{
+  "id": "gym-menu-picker",
+  "name": "Pick a service, see the detail",
+  "family": "gym",
+  "category": "Gyms and studios",
+  "group": "business",
+  "blurb": "A list of services on one side and a photo, price, length and booking link for the chosen one on the other, switched with no script. Made for gyms and studios.",
+  "tags": [
+    "services",
+    "picker",
+    "radio",
+    "photo",
+    "motion",
+    "gym"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "gym-nav-bar",
+    "gym-nav-center",
+    "gym-hero-marquee",
+    "gym-hero-stamp",
+    "gym-hero-ticket",
+    "gym-hero-curtain",
+    "gym-hero-collage",
+    "gym-hero-status",
+    "gym-hero-stripes",
+    "gym-menu-ledger",
+    "gym-menu-cards",
+    "gym-menu-board"
+  ],
+  "links": {
+    "self": "layouts/gym-menu-picker.json",
+    "prompt": "prompts/gym-menu-picker.md",
+    "promptShort": "prompts/gym-menu-picker.short.md"
+  }
+}

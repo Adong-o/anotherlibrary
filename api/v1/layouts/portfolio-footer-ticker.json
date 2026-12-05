@@ -1,0 +1,79 @@
+{
+  "id": "portfolio-footer-ticker",
+  "name": "Ticker and columns footer",
+  "family": "portfolio",
+  "category": "Portfolio and personal",
+  "group": "business",
+  "blurb": "A running strip of availability words across the top, then four tidy columns (who you are, the pages, recent work, how to reach you) and a thin base line. The strip pauses on hover.",
+  "tags": [
+    "footer",
+    "ticker",
+    "marquee",
+    "columns",
+    "links",
+    "availability",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "portfolio-nav-pill",
+    "portfolio-nav-index",
+    "portfolio-hero-giant",
+    "portfolio-hero-roles",
+    "portfolio-hero-card",
+    "portfolio-hero-terminal",
+    "portfolio-work-index",
+    "portfolio-work-grid",
+    "portfolio-work-rail",
+    "portfolio-work-case",
+    "portfolio-about-sticky",
+    "portfolio-about-timeline"
+  ],
+  "links": {
+    "self": "layouts/portfolio-footer-ticker.json",
+    "prompt": "prompts/portfolio-footer-ticker.md",
+    "promptShort": "prompts/portfolio-footer-ticker.short.md"
+  }
+}

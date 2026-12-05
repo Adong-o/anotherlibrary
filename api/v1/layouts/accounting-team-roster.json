@@ -1,0 +1,78 @@
+{
+  "id": "accounting-team-roster",
+  "name": "Roster with next free times",
+  "family": "accounting",
+  "category": "Accounting and advisors",
+  "group": "business",
+  "blurb": "A row of portrait cards with each person's name, speciality and next free time, and a link to book with them by name. Made for accounting and advisors.",
+  "tags": [
+    "team",
+    "roster",
+    "portraits",
+    "booking",
+    "motion",
+    "accounting"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "accounting-nav-bar",
+    "accounting-nav-center",
+    "accounting-hero-marquee",
+    "accounting-hero-stamp",
+    "accounting-hero-ticket",
+    "accounting-hero-curtain",
+    "accounting-hero-collage",
+    "accounting-hero-status",
+    "accounting-hero-stripes",
+    "accounting-menu-ledger",
+    "accounting-menu-picker",
+    "accounting-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/accounting-team-roster.json",
+    "prompt": "prompts/accounting-team-roster.md",
+    "promptShort": "prompts/accounting-team-roster.short.md"
+  }
+}

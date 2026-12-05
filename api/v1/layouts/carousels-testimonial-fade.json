@@ -1,0 +1,71 @@
+{
+  "id": "carousels-testimonial-fade",
+  "name": "Testimonial fade",
+  "family": "carousels",
+  "category": "Carousels",
+  "group": "components",
+  "blurb": "A quote carousel: five stars, a large quote, the person with avatar and role, and three avatar buttons underneath that switch between voices with a soft cross-fade.",
+  "tags": [
+    "carousel",
+    "testimonial",
+    "avatars",
+    "fade"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "carousels-snap-cards",
+    "carousels-hero-slides",
+    "carousels-gallery-thumbs",
+    "carousels-product-peek",
+    "carousels-story-cards",
+    "carousels-card-stack",
+    "carousels-paged-grid"
+  ],
+  "links": {
+    "self": "layouts/carousels-testimonial-fade.json",
+    "prompt": "prompts/carousels-testimonial-fade.md",
+    "promptShort": "prompts/carousels-testimonial-fade.short.md"
+  }
+}

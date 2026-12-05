@@ -1,0 +1,72 @@
+{
+  "id": "search-bar-pill",
+  "name": "Pill search bar",
+  "family": "search",
+  "category": "Search boxes",
+  "group": "components",
+  "blurb": "A rounded search bar with a leading icon, a roomy input and an attached Search button that lights up on focus, with a row of popular searches as link chips underneath.",
+  "tags": [
+    "search",
+    "pill",
+    "chips",
+    "hero"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "search-autocomplete",
+    "search-scoped-tabs",
+    "search-results-page",
+    "search-expandable",
+    "search-recent-trending",
+    "search-product-instant",
+    "search-multi-field",
+    "search-docs-dialog"
+  ],
+  "links": {
+    "self": "layouts/search-bar-pill.json",
+    "prompt": "prompts/search-bar-pill.md",
+    "promptShort": "prompts/search-bar-pill.short.md"
+  }
+}

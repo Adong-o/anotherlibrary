@@ -1,0 +1,78 @@
+{
+  "id": "nonprofit-nav-center",
+  "name": "Centered brand, split links",
+  "family": "nonprofit",
+  "category": "Nonprofits and charities",
+  "group": "business",
+  "blurb": "The brand sits in the middle with three links on each side and a booking button on the far right; one tidy menu on a phone. Made for nonprofits and charities.",
+  "tags": [
+    "navigation",
+    "centered",
+    "header",
+    "split",
+    "motion",
+    "nonprofit"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "nonprofit-nav-bar",
+    "nonprofit-hero-marquee",
+    "nonprofit-hero-stamp",
+    "nonprofit-hero-ticket",
+    "nonprofit-hero-curtain",
+    "nonprofit-hero-collage",
+    "nonprofit-hero-status",
+    "nonprofit-hero-stripes",
+    "nonprofit-menu-ledger",
+    "nonprofit-menu-picker",
+    "nonprofit-menu-cards",
+    "nonprofit-menu-board"
+  ],
+  "links": {
+    "self": "layouts/nonprofit-nav-center.json",
+    "prompt": "prompts/nonprofit-nav-center.md",
+    "promptShort": "prompts/nonprofit-nav-center.short.md"
+  }
+}

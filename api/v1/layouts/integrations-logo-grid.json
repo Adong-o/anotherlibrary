@@ -1,0 +1,67 @@
+{
+  "id": "integrations-logo-grid",
+  "name": "App grid with browse link",
+  "family": "integrations",
+  "category": "Integrations",
+  "group": "marketing",
+  "blurb": "Twelve app tiles in a bordered four-by-three grid, each with an icon and name, followed by an and-more line and a browse-all action. Shows breadth fast; three columns on tablets, two on phones.",
+  "tags": [
+    "grid",
+    "apps",
+    "bordered",
+    "directory-teaser"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "integrations-category-tabs",
+    "integrations-hub",
+    "integrations-directory"
+  ],
+  "links": {
+    "self": "layouts/integrations-logo-grid.json",
+    "prompt": "prompts/integrations-logo-grid.md",
+    "promptShort": "prompts/integrations-logo-grid.short.md"
+  }
+}

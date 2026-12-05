@@ -1,0 +1,75 @@
+{
+  "id": "hero-waitlist-card",
+  "name": "Pitch with signup card",
+  "family": "hero",
+  "category": "Hero sections",
+  "group": "marketing",
+  "blurb": "The pitch and a rating line on the left; on the right a card with a short signup form, a perks list and a privacy note, so the page converts without scrolling.",
+  "tags": [
+    "form",
+    "signup",
+    "card",
+    "waitlist"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "hero-centered",
+    "hero-split-photo",
+    "hero-photo-full",
+    "hero-editorial-type",
+    "hero-search",
+    "hero-product-tabs",
+    "hero-app-phone",
+    "hero-video",
+    "hero-bento",
+    "hero-collage",
+    "hero-developer"
+  ],
+  "links": {
+    "self": "layouts/hero-waitlist-card.json",
+    "prompt": "prompts/hero-waitlist-card.md",
+    "promptShort": "prompts/hero-waitlist-card.short.md"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "developers-request-response",
+  "name": "A request and its response, side by side",
+  "family": "developers",
+  "category": "Developer sections",
+  "group": "marketing",
+  "blurb": "Two dark windows joined by a glowing wire: the HTTP request on the left, and on the right the 200 OK reply with timing and size. The reply writes itself a moment after the request, so the page tells the whole story.",
+  "tags": [
+    "api",
+    "http",
+    "json",
+    "request",
+    "response"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "developers-install-terminal",
+    "developers-code-tabs",
+    "developers-sdk-grid",
+    "developers-changelog",
+    "developers-benchmarks",
+    "developers-live-feed",
+    "developers-status-uptime"
+  ],
+  "links": {
+    "self": "layouts/developers-request-response.json",
+    "prompt": "prompts/developers-request-response.md",
+    "promptShort": "prompts/developers-request-response.short.md"
+  }
+}

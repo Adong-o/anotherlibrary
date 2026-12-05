@@ -1,0 +1,76 @@
+{
+  "id": "elements-status-dots",
+  "name": "Presence and status dots",
+  "family": "elements",
+  "category": "UI elements",
+  "group": "components",
+  "blurb": "Presence indicators: four people with avatars and a coloured dot (online, away, in a meeting, offline) beside a text label, so colour is never the only signal. The online dot pulses gently.",
+  "tags": [
+    "status",
+    "presence",
+    "avatar",
+    "dot"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "elements-breadcrumb-chevron",
+    "elements-breadcrumb-collapsed",
+    "elements-divider-set",
+    "elements-loaders",
+    "elements-button-groups",
+    "elements-speed-dial",
+    "elements-bottom-nav",
+    "elements-tag-input",
+    "elements-keyboard-cheatsheet",
+    "elements-scroll-area",
+    "elements-flip-card",
+    "elements-resizable-split"
+  ],
+  "links": {
+    "self": "layouts/elements-status-dots.json",
+    "prompt": "prompts/elements-status-dots.md",
+    "promptShort": "prompts/elements-status-dots.short.md"
+  }
+}

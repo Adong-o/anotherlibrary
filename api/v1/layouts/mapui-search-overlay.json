@@ -1,0 +1,71 @@
+{
+  "id": "mapui-search-overlay",
+  "name": "Map with search and controls",
+  "family": "mapui",
+  "category": "Map panels",
+  "group": "components",
+  "blurb": "A full map with a floating search bar and filter button, a scrolling row of category chips, a Search this area pill, five pins and zoom and locate buttons in the corner. Chips toggle with checkboxes.",
+  "tags": [
+    "map",
+    "search",
+    "chips",
+    "zoom"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "mapui-store-locator",
+    "mapui-place-card",
+    "mapui-directions",
+    "mapui-delivery-tracker",
+    "mapui-listing-map",
+    "mapui-location-card",
+    "mapui-coverage"
+  ],
+  "links": {
+    "self": "layouts/mapui-search-overlay.json",
+    "prompt": "prompts/mapui-search-overlay.md",
+    "promptShort": "prompts/mapui-search-overlay.short.md"
+  }
+}

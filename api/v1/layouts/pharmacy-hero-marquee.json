@@ -1,0 +1,78 @@
+{
+  "id": "pharmacy-hero-marquee",
+  "name": "Poster with ticker",
+  "family": "pharmacy",
+  "category": "Pharmacies",
+  "group": "business",
+  "blurb": "A poster headline that rises word by word beside two overlapping photos, with a ticker of the services scrolling underneath. Made for pharmacies.",
+  "tags": [
+    "hero",
+    "ticker",
+    "poster",
+    "photos",
+    "motion",
+    "pharmacy"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pharmacy-nav-bar",
+    "pharmacy-nav-center",
+    "pharmacy-hero-stamp",
+    "pharmacy-hero-ticket",
+    "pharmacy-hero-curtain",
+    "pharmacy-hero-collage",
+    "pharmacy-hero-status",
+    "pharmacy-hero-stripes",
+    "pharmacy-menu-ledger",
+    "pharmacy-menu-picker",
+    "pharmacy-menu-cards",
+    "pharmacy-menu-board"
+  ],
+  "links": {
+    "self": "layouts/pharmacy-hero-marquee.json",
+    "prompt": "prompts/pharmacy-hero-marquee.md",
+    "promptShort": "prompts/pharmacy-hero-marquee.short.md"
+  }
+}

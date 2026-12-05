@@ -1,0 +1,78 @@
+{
+  "id": "film-nav-bar",
+  "name": "Sticky bar with menu",
+  "family": "film",
+  "category": "Film and video studios",
+  "group": "business",
+  "blurb": "A sticky bar with the brand mark, section links that underline on hover, the phone number and a booking button; a menu drawer on phones. Made for film and video studios.",
+  "tags": [
+    "navigation",
+    "sticky",
+    "header",
+    "menu",
+    "motion",
+    "film"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "film-nav-center",
+    "film-hero-marquee",
+    "film-hero-stamp",
+    "film-hero-ticket",
+    "film-hero-curtain",
+    "film-hero-collage",
+    "film-hero-status",
+    "film-hero-stripes",
+    "film-menu-ledger",
+    "film-menu-picker",
+    "film-menu-cards",
+    "film-menu-board"
+  ],
+  "links": {
+    "self": "layouts/film-nav-bar.json",
+    "prompt": "prompts/film-nav-bar.md",
+    "promptShort": "prompts/film-nav-bar.short.md"
+  }
+}

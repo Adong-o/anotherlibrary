@@ -1,0 +1,68 @@
+{
+  "id": "alerts-callouts",
+  "name": "Callouts with a side rule",
+  "family": "alerts",
+  "category": "Alerts and callouts",
+  "group": "components",
+  "blurb": "Documentation-style callouts for a tip, a note and a warning: a thick colored side rule, a tinted body, a bold label and a follow-up link.",
+  "tags": [
+    "callout",
+    "docs",
+    "side-rule"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "alerts-inline",
+    "alerts-banners",
+    "alerts-error-summary",
+    "alerts-compact",
+    "alerts-announcement"
+  ],
+  "links": {
+    "self": "layouts/alerts-callouts.json",
+    "prompt": "prompts/alerts-callouts.md",
+    "promptShort": "prompts/alerts-callouts.short.md"
+  }
+}

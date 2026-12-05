@@ -1,0 +1,71 @@
+{
+  "id": "buttons-links",
+  "name": "Link styles",
+  "family": "buttons",
+  "category": "Buttons and links",
+  "group": "components",
+  "blurb": "Text link treatments for body copy and calls to action: plain inline links, an arrow that nudges on hover, an underline that grows and a muted footer-style link row.",
+  "tags": [
+    "links",
+    "underline",
+    "arrow"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "buttons-variants",
+    "buttons-icons",
+    "buttons-states",
+    "buttons-groups",
+    "buttons-sign-in",
+    "buttons-cta-pairs",
+    "buttons-floating",
+    "buttons-toggle"
+  ],
+  "links": {
+    "self": "layouts/buttons-links.json",
+    "prompt": "prompts/buttons-links.md",
+    "promptShort": "prompts/buttons-links.short.md"
+  }
+}

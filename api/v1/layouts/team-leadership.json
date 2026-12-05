@@ -1,0 +1,69 @@
+{
+  "id": "team-leadership",
+  "name": "Leadership with bios",
+  "family": "team",
+  "category": "Team",
+  "group": "marketing",
+  "blurb": "Two leaders side by side, each with a large portrait, name, role, a short bio and contact links. For about pages that introduce founders properly. Stacks on phones.",
+  "tags": [
+    "leadership",
+    "bios",
+    "founders",
+    "two-up"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "team-portrait-grid",
+    "team-circles",
+    "team-directory-rows",
+    "team-hover-overlay",
+    "team-hiring-split"
+  ],
+  "links": {
+    "self": "layouts/team-leadership.json",
+    "prompt": "prompts/team-leadership.md",
+    "promptShort": "prompts/team-leadership.short.md"
+  }
+}

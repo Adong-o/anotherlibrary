@@ -1,0 +1,72 @@
+{
+  "id": "upload-queue",
+  "name": "Upload queue with progress",
+  "family": "upload",
+  "category": "File uploads",
+  "group": "components",
+  "blurb": "A list of three uploads in different states: one with a progress bar and a cancel button, one finished with a green tick, and one failed with the reason and a Retry button. Progress uses a native progress element.",
+  "tags": [
+    "queue",
+    "progress",
+    "status",
+    "retry"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "upload-dropzone",
+    "upload-avatar",
+    "upload-image-grid",
+    "upload-attachments",
+    "upload-progress-ring",
+    "upload-csv-import",
+    "upload-cover-banner",
+    "upload-document-slots"
+  ],
+  "links": {
+    "self": "layouts/upload-queue.json",
+    "prompt": "prompts/upload-queue.md",
+    "promptShort": "prompts/upload-queue.short.md"
+  }
+}

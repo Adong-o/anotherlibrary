@@ -1,0 +1,74 @@
+{
+  "id": "modal-upgrade",
+  "name": "Upgrade to Pro",
+  "family": "modal",
+  "category": "Modals and drawers",
+  "group": "components",
+  "blurb": "An upgrade dialog with a photograph banner, a Pro badge, a headline, a short list of what unlocks, the price and a full-width Upgrade button with a quiet Maybe later link underneath.",
+  "tags": [
+    "dialog",
+    "upgrade",
+    "pricing",
+    "photo"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "modal-confirm",
+    "modal-form-create",
+    "modal-share",
+    "modal-lightbox",
+    "modal-delete-typed",
+    "modal-preferences",
+    "modal-tour",
+    "modal-success",
+    "modal-subscribe-split",
+    "modal-action-sheet"
+  ],
+  "links": {
+    "self": "layouts/modal-upgrade.json",
+    "prompt": "prompts/modal-upgrade.md",
+    "promptShort": "prompts/modal-upgrade.short.md"
+  }
+}

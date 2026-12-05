@@ -1,0 +1,68 @@
+{
+  "id": "shop-grid-editorial",
+  "name": "Editorial grid with a story tile",
+  "family": "shop-grid",
+  "category": "Product grids",
+  "group": "commerce",
+  "blurb": "A magazine style grid: one big feature product with its story and price, six smaller products, and an accent coloured tile with a turning badge for what the shop stands for. Two columns on a phone.",
+  "tags": [
+    "grid",
+    "products",
+    "editorial",
+    "feature",
+    "story",
+    "badge",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "shop-grid-filter"
+  ],
+  "links": {
+    "self": "layouts/shop-grid-editorial.json",
+    "prompt": "prompts/shop-grid-editorial.md",
+    "promptShort": "prompts/shop-grid-editorial.short.md"
+  }
+}

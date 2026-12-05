@@ -1,0 +1,78 @@
+{
+  "id": "dental-hero-curtain",
+  "name": "Curtain reveal with info bar",
+  "family": "dental",
+  "category": "Dentists",
+  "group": "business",
+  "blurb": "A full photograph opens like a curtain behind a centered headline, with hours, address and phone in a bar along the bottom. Made for dentists.",
+  "tags": [
+    "hero",
+    "full-bleed",
+    "reveal",
+    "info-bar",
+    "motion",
+    "dental"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "dental-nav-bar",
+    "dental-nav-center",
+    "dental-hero-marquee",
+    "dental-hero-stamp",
+    "dental-hero-ticket",
+    "dental-hero-collage",
+    "dental-hero-status",
+    "dental-hero-stripes",
+    "dental-menu-ledger",
+    "dental-menu-picker",
+    "dental-menu-cards",
+    "dental-menu-board"
+  ],
+  "links": {
+    "self": "layouts/dental-hero-curtain.json",
+    "prompt": "prompts/dental-hero-curtain.md",
+    "promptShort": "prompts/dental-hero-curtain.short.md"
+  }
+}

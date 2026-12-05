@@ -1,0 +1,72 @@
+{
+  "id": "search-product-instant",
+  "name": "Instant product results",
+  "family": "search",
+  "category": "Search boxes",
+  "group": "components",
+  "blurb": "Instant shop search: product rows with photo thumbnails, rating stars and prices that open to the product, matching categories as chips, and a See all 48 results link at the bottom.",
+  "tags": [
+    "search",
+    "products",
+    "photo",
+    "shop"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "search-bar-pill",
+    "search-autocomplete",
+    "search-scoped-tabs",
+    "search-results-page",
+    "search-expandable",
+    "search-recent-trending",
+    "search-multi-field",
+    "search-docs-dialog"
+  ],
+  "links": {
+    "self": "layouts/search-product-instant.json",
+    "prompt": "prompts/search-product-instant.md",
+    "promptShort": "prompts/search-product-instant.short.md"
+  }
+}

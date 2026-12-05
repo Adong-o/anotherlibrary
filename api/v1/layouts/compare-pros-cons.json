@@ -1,0 +1,68 @@
+{
+  "id": "compare-pros-cons",
+  "name": "Honest pros and cons",
+  "family": "compare",
+  "category": "Comparison",
+  "group": "marketing",
+  "blurb": "Two plain lists, what you get and what to know, with a verdict card beneath that says who it suits and who should look elsewhere. Builds trust by admitting limits.",
+  "tags": [
+    "pros-cons",
+    "honest",
+    "verdict",
+    "lists"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "compare-us-vs-them",
+    "compare-before-after-cards",
+    "compare-photo-before-after",
+    "compare-grouped-matrix"
+  ],
+  "links": {
+    "self": "layouts/compare-pros-cons.json",
+    "prompt": "prompts/compare-pros-cons.md",
+    "promptShort": "prompts/compare-pros-cons.short.md"
+  }
+}

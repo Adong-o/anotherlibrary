@@ -1,0 +1,68 @@
+{
+  "id": "banner-privacy-notice",
+  "name": "Cookie consent card",
+  "family": "banner",
+  "category": "Announcement bars and alerts",
+  "group": "marketing",
+  "blurb": "A small floating card with a cookie icon, one honest sentence and three equal-weight actions: accept, reject and settings. Dismisses without a script; actions stack on narrow screens.",
+  "tags": [
+    "cookie",
+    "consent",
+    "card",
+    "privacy"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "banner-top-announcement",
+    "banner-offer-countdown",
+    "banner-inline-alerts",
+    "banner-sale-photo"
+  ],
+  "links": {
+    "self": "layouts/banner-privacy-notice.json",
+    "prompt": "prompts/banner-privacy-notice.md",
+    "promptShort": "prompts/banner-privacy-notice.short.md"
+  }
+}

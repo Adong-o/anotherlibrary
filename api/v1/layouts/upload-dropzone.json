@@ -1,0 +1,72 @@
+{
+  "id": "upload-dropzone",
+  "name": "Drag and drop zone",
+  "family": "upload",
+  "category": "File uploads",
+  "group": "components",
+  "blurb": "A large dashed dropzone with an upload icon, a Drop files here line with a browse link, the accepted types and a submit button. The real file input covers the zone, so click, keyboard and dropping all work.",
+  "tags": [
+    "dropzone",
+    "file-input",
+    "drag-drop",
+    "upload"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "upload-queue",
+    "upload-avatar",
+    "upload-image-grid",
+    "upload-attachments",
+    "upload-progress-ring",
+    "upload-csv-import",
+    "upload-cover-banner",
+    "upload-document-slots"
+  ],
+  "links": {
+    "self": "layouts/upload-dropzone.json",
+    "prompt": "prompts/upload-dropzone.md",
+    "promptShort": "prompts/upload-dropzone.short.md"
+  }
+}

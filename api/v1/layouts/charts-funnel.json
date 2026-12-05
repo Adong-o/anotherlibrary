@@ -1,0 +1,76 @@
+{
+  "id": "charts-funnel",
+  "name": "Conversion funnel",
+  "family": "charts",
+  "category": "Charts and graphs",
+  "group": "components",
+  "blurb": "A five step conversion funnel: each step as a centred bar scaled to its count, the name and number on the left with the share of the previous step, and the overall conversion rate summed up at the bottom.",
+  "tags": [
+    "funnel",
+    "conversion",
+    "steps",
+    "analytics"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "charts-columns",
+    "charts-grouped",
+    "charts-line-area",
+    "charts-multi-line",
+    "charts-stacked-area",
+    "charts-bars-ranked",
+    "charts-bars-stacked",
+    "charts-donut",
+    "charts-heatmap",
+    "charts-scatter",
+    "charts-gauge",
+    "charts-usage-meters"
+  ],
+  "links": {
+    "self": "layouts/charts-funnel.json",
+    "prompt": "prompts/charts-funnel.md",
+    "promptShort": "prompts/charts-funnel.short.md"
+  }
+}

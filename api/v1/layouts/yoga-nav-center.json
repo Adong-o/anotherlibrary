@@ -1,0 +1,78 @@
+{
+  "id": "yoga-nav-center",
+  "name": "Centered brand, split links",
+  "family": "yoga",
+  "category": "Yoga and retreats",
+  "group": "business",
+  "blurb": "The brand sits in the middle with three links on each side and a booking button on the far right; one tidy menu on a phone. Made for yoga and retreats.",
+  "tags": [
+    "navigation",
+    "centered",
+    "header",
+    "split",
+    "motion",
+    "yoga"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "yoga-nav-bar",
+    "yoga-hero-marquee",
+    "yoga-hero-stamp",
+    "yoga-hero-ticket",
+    "yoga-hero-curtain",
+    "yoga-hero-collage",
+    "yoga-hero-status",
+    "yoga-hero-stripes",
+    "yoga-menu-ledger",
+    "yoga-menu-picker",
+    "yoga-menu-cards",
+    "yoga-menu-board"
+  ],
+  "links": {
+    "self": "layouts/yoga-nav-center.json",
+    "prompt": "prompts/yoga-nav-center.md",
+    "promptShort": "prompts/yoga-nav-center.short.md"
+  }
+}

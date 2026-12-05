@@ -1,0 +1,79 @@
+{
+  "id": "portfolio-hero-giant",
+  "name": "Giant name with turning badge",
+  "family": "portfolio",
+  "category": "Portfolio and personal",
+  "group": "business",
+  "blurb": "Your name set as large as the screen allows, letter by letter, the last name in outline. A round badge turns beside the intro, with a portrait, two buttons and a ticker of the things you make.",
+  "tags": [
+    "hero",
+    "giant-type",
+    "name",
+    "outline",
+    "badge",
+    "ticker",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "portfolio-nav-pill",
+    "portfolio-nav-index",
+    "portfolio-hero-roles",
+    "portfolio-hero-card",
+    "portfolio-hero-terminal",
+    "portfolio-work-index",
+    "portfolio-work-grid",
+    "portfolio-work-rail",
+    "portfolio-work-case",
+    "portfolio-about-sticky",
+    "portfolio-about-timeline",
+    "portfolio-skills-marquee"
+  ],
+  "links": {
+    "self": "layouts/portfolio-hero-giant.json",
+    "prompt": "prompts/portfolio-hero-giant.md",
+    "promptShort": "prompts/portfolio-hero-giant.short.md"
+  }
+}

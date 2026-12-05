@@ -1,0 +1,69 @@
+{
+  "id": "blog-filter-chips",
+  "name": "Category filter chips",
+  "family": "blog",
+  "category": "Blog and content",
+  "group": "marketing",
+  "blurb": "Pill filters (All, Product, Engineering, Company) that hide the cards outside the chosen category, using only radio inputs and :has(). Works with keyboard and without a script.",
+  "tags": [
+    "filter",
+    "chips",
+    "radio",
+    "css-only"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "blog-card-grid",
+    "blog-featured-list",
+    "blog-text-list",
+    "blog-horizontal-cards",
+    "blog-magazine"
+  ],
+  "links": {
+    "self": "layouts/blog-filter-chips.json",
+    "prompt": "prompts/blog-filter-chips.md",
+    "promptShort": "prompts/blog-filter-chips.short.md"
+  }
+}

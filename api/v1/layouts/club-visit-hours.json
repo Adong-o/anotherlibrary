@@ -1,0 +1,78 @@
+{
+  "id": "club-visit-hours",
+  "name": "Find us: map and hours",
+  "family": "club",
+  "category": "Clubs and community groups",
+  "group": "business",
+  "blurb": "An illustrated street map with a pulsing pin on one side and the address, opening hours and ways to get in touch on the other. Made for clubs and community groups.",
+  "tags": [
+    "visit",
+    "map",
+    "hours",
+    "contact",
+    "motion",
+    "club"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "club-nav-bar",
+    "club-nav-center",
+    "club-hero-marquee",
+    "club-hero-stamp",
+    "club-hero-ticket",
+    "club-hero-curtain",
+    "club-hero-collage",
+    "club-hero-status",
+    "club-hero-stripes",
+    "club-menu-ledger",
+    "club-menu-picker",
+    "club-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/club-visit-hours.json",
+    "prompt": "prompts/club-visit-hours.md",
+    "promptShort": "prompts/club-visit-hours.short.md"
+  }
+}

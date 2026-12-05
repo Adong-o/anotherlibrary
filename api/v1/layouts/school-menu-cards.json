@@ -1,0 +1,78 @@
+{
+  "id": "school-menu-cards",
+  "name": "Service cards with lift",
+  "family": "school",
+  "category": "Schools and nurseries",
+  "group": "business",
+  "blurb": "Three by two cards with an icon, a short description, price and length; the most booked one is marked, and each card lifts on hover. Made for schools and nurseries.",
+  "tags": [
+    "services",
+    "cards",
+    "grid",
+    "icons",
+    "motion",
+    "school"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "school-nav-bar",
+    "school-nav-center",
+    "school-hero-marquee",
+    "school-hero-stamp",
+    "school-hero-ticket",
+    "school-hero-curtain",
+    "school-hero-collage",
+    "school-hero-status",
+    "school-hero-stripes",
+    "school-menu-ledger",
+    "school-menu-picker",
+    "school-menu-board"
+  ],
+  "links": {
+    "self": "layouts/school-menu-cards.json",
+    "prompt": "prompts/school-menu-cards.md",
+    "promptShort": "prompts/school-menu-cards.short.md"
+  }
+}

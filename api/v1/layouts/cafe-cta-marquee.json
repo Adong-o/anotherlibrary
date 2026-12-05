@@ -1,0 +1,78 @@
+{
+  "id": "cafe-cta-marquee",
+  "name": "Giant marquee call to action",
+  "family": "cafe",
+  "category": "Cafes and bakeries",
+  "group": "business",
+  "blurb": "A dark band where the booking line scrolls huge in solid and outlined type, with a short pitch and two buttons sitting under it. Made for cafes and bakeries.",
+  "tags": [
+    "cta",
+    "marquee",
+    "type",
+    "dark",
+    "motion",
+    "cafe"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cafe-nav-bar",
+    "cafe-nav-center",
+    "cafe-hero-marquee",
+    "cafe-hero-stamp",
+    "cafe-hero-ticket",
+    "cafe-hero-curtain",
+    "cafe-hero-collage",
+    "cafe-hero-status",
+    "cafe-hero-stripes",
+    "cafe-menu-ledger",
+    "cafe-menu-picker",
+    "cafe-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/cafe-cta-marquee.json",
+    "prompt": "prompts/cafe-cta-marquee.md",
+    "promptShort": "prompts/cafe-cta-marquee.short.md"
+  }
+}

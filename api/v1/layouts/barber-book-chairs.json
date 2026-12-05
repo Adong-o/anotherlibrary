@@ -1,0 +1,77 @@
+{
+  "id": "barber-book-chairs",
+  "name": "Pick your chair",
+  "family": "barber",
+  "category": "Barbershops",
+  "group": "business",
+  "blurb": "Four chairs, each with its barber and a status; pick one and its next free times open below, each one a ready-made booking request. Made for barbershops.",
+  "tags": [
+    "booking",
+    "barber",
+    "chairs",
+    "slots",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "barber-nav-bar",
+    "barber-nav-center",
+    "barber-hero-marquee",
+    "barber-hero-stamp",
+    "barber-hero-ticket",
+    "barber-hero-curtain",
+    "barber-hero-collage",
+    "barber-hero-status",
+    "barber-hero-stripes",
+    "barber-menu-ledger",
+    "barber-menu-picker",
+    "barber-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/barber-book-chairs.json",
+    "prompt": "prompts/barber-book-chairs.md",
+    "promptShort": "prompts/barber-book-chairs.short.md"
+  }
+}

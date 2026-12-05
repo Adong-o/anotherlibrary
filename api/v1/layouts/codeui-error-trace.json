@@ -1,0 +1,72 @@
+{
+  "id": "codeui-error-trace",
+  "name": "Error with code excerpt",
+  "family": "codeui",
+  "category": "Code blocks and terminals",
+  "group": "components",
+  "blurb": "An error panel: a red header with the error name and message, the file and line, a code excerpt with the failing line highlighted and marked with an arrow, and a collapsed stack trace in a details element.",
+  "tags": [
+    "error",
+    "stack-trace",
+    "debug",
+    "excerpt"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "codeui-code-block",
+    "codeui-terminal",
+    "codeui-install-tabs",
+    "codeui-diff",
+    "codeui-file-tabs",
+    "codeui-api-response",
+    "codeui-quick-commands",
+    "codeui-request-response"
+  ],
+  "links": {
+    "self": "layouts/codeui-error-trace.json",
+    "prompt": "prompts/codeui-error-trace.md",
+    "promptShort": "prompts/codeui-error-trace.short.md"
+  }
+}

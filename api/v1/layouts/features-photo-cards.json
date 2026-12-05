@@ -1,0 +1,73 @@
+{
+  "id": "features-photo-cards",
+  "name": "Photo cards",
+  "family": "features",
+  "category": "Features",
+  "group": "marketing",
+  "blurb": "Three cards that each lead with a photograph, then a title, one sentence and a learn-more link. Good when the features are about people and places, not screens.",
+  "tags": [
+    "photo",
+    "cards",
+    "three-up",
+    "links"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "features-grid",
+    "features-alternating",
+    "features-bento",
+    "features-sticky-list",
+    "features-tabs-showcase",
+    "features-numbered",
+    "features-checklist-card",
+    "features-flanking-phone",
+    "features-divider-list"
+  ],
+  "links": {
+    "self": "layouts/features-photo-cards.json",
+    "prompt": "prompts/features-photo-cards.md",
+    "promptShort": "prompts/features-photo-cards.short.md"
+  }
+}

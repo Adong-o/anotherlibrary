@@ -1,0 +1,23 @@
+# Runs on every pull request and push: the design checks, the tests, the site build and the SEO audit.
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Lint every design
+        run: npm run check:quick
+      - name: Tests
+        run: npm test
+      - name: Is a new design too close to an existing one?
+        run: node tools/similar.mjs --contrib --fail-over 0.92
+      - name: Build the site and audit every page
+        run: npm run build:site && node tools/seo.mjs dist/site --audit --og none
+      - name: The npm package installs and runs
+        run: npm run smoke:pack

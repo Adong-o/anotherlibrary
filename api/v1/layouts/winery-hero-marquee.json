@@ -1,0 +1,78 @@
+{
+  "id": "winery-hero-marquee",
+  "name": "Poster with ticker",
+  "family": "winery",
+  "category": "Wineries and vineyards",
+  "group": "business",
+  "blurb": "A poster headline that rises word by word beside two overlapping photos, with a ticker of the services scrolling underneath. Made for wineries and vineyards.",
+  "tags": [
+    "hero",
+    "ticker",
+    "poster",
+    "photos",
+    "motion",
+    "winery"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "winery-nav-bar",
+    "winery-nav-center",
+    "winery-hero-stamp",
+    "winery-hero-ticket",
+    "winery-hero-curtain",
+    "winery-hero-collage",
+    "winery-hero-status",
+    "winery-hero-stripes",
+    "winery-menu-ledger",
+    "winery-menu-picker",
+    "winery-menu-cards",
+    "winery-menu-board"
+  ],
+  "links": {
+    "self": "layouts/winery-hero-marquee.json",
+    "prompt": "prompts/winery-hero-marquee.md",
+    "promptShort": "prompts/winery-hero-marquee.short.md"
+  }
+}

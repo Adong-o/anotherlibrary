@@ -1,0 +1,74 @@
+{
+  "id": "empty-no-results",
+  "name": "No search results",
+  "family": "empty",
+  "category": "Empty and error states",
+  "group": "components",
+  "blurb": "A no-results state for search: a search-x icon, the query echoed back, a Did you mean suggestion, four related searches as chips and a Clear all filters button.",
+  "tags": [
+    "no-results",
+    "search",
+    "suggestions",
+    "chips"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "empty-404-numerals",
+    "empty-404-search",
+    "empty-404-photo",
+    "empty-maintenance",
+    "empty-500",
+    "empty-403",
+    "empty-offline",
+    "empty-blank-slate",
+    "empty-inbox-zero",
+    "empty-link-expired"
+  ],
+  "links": {
+    "self": "layouts/empty-no-results.json",
+    "prompt": "prompts/empty-no-results.md",
+    "promptShort": "prompts/empty-no-results.short.md"
+  }
+}

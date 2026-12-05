@@ -1,0 +1,67 @@
+{
+  "id": "casestudies-challenge-result",
+  "name": "Challenge, solution, result",
+  "family": "casestudies",
+  "category": "Case studies",
+  "group": "marketing",
+  "blurb": "A story laid out as three labelled columns, Challenge, Solution and Result, under a wide photograph and the customer wordmark. Gives a full case study the shape buyers expect.",
+  "tags": [
+    "story",
+    "three-part",
+    "photo",
+    "structured"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "casestudies-featured",
+    "casestudies-metric-cards",
+    "casestudies-result-rows"
+  ],
+  "links": {
+    "self": "layouts/casestudies-challenge-result.json",
+    "prompt": "prompts/casestudies-challenge-result.md",
+    "promptShort": "prompts/casestudies-challenge-result.short.md"
+  }
+}

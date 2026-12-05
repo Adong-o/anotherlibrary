@@ -1,0 +1,78 @@
+{
+  "id": "yoga-team-spotlight",
+  "name": "Spotlight and the rest",
+  "family": "yoga",
+  "category": "Yoga and retreats",
+  "group": "business",
+  "blurb": "One person gets the stage with a large portrait, a quote and their specialities; the others sit beside as a compact list. Made for yoga and retreats.",
+  "tags": [
+    "team",
+    "featured",
+    "portrait",
+    "quote",
+    "motion",
+    "yoga"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "yoga-nav-bar",
+    "yoga-nav-center",
+    "yoga-hero-marquee",
+    "yoga-hero-stamp",
+    "yoga-hero-ticket",
+    "yoga-hero-curtain",
+    "yoga-hero-collage",
+    "yoga-hero-status",
+    "yoga-hero-stripes",
+    "yoga-menu-ledger",
+    "yoga-menu-picker",
+    "yoga-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/yoga-team-spotlight.json",
+    "prompt": "prompts/yoga-team-spotlight.md",
+    "promptShort": "prompts/yoga-team-spotlight.short.md"
+  }
+}

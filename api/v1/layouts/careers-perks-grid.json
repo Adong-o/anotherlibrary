@@ -1,0 +1,67 @@
+{
+  "id": "careers-perks-grid",
+  "name": "Perks grid",
+  "family": "careers",
+  "category": "Careers",
+  "group": "marketing",
+  "blurb": "Six benefits as simple icon cells in a three-by-two grid under a centered heading, with no boxes and only hairlines between them. Honest, short lines; two columns on tablets and one on phones.",
+  "tags": [
+    "perks",
+    "benefits",
+    "icons",
+    "grid"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "careers-open-roles",
+    "careers-role-detail",
+    "careers-culture-quote"
+  ],
+  "links": {
+    "self": "layouts/careers-perks-grid.json",
+    "prompt": "prompts/careers-perks-grid.md",
+    "promptShort": "prompts/careers-perks-grid.short.md"
+  }
+}

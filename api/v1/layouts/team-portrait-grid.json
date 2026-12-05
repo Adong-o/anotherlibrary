@@ -1,0 +1,69 @@
+{
+  "id": "team-portrait-grid",
+  "name": "Portrait grid",
+  "family": "team",
+  "category": "Team",
+  "group": "marketing",
+  "blurb": "Eight people as tall portrait photographs with name and role beneath, four across on desktop, two on phones. Plain and honest: the faces do the work.",
+  "tags": [
+    "grid",
+    "portraits",
+    "photo",
+    "eight-people"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "team-circles",
+    "team-leadership",
+    "team-directory-rows",
+    "team-hover-overlay",
+    "team-hiring-split"
+  ],
+  "links": {
+    "self": "layouts/team-portrait-grid.json",
+    "prompt": "prompts/team-portrait-grid.md",
+    "promptShort": "prompts/team-portrait-grid.short.md"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "filters-search-sheet",
+  "name": "Search with filter sheet",
+  "family": "filters",
+  "category": "Filters and search",
+  "group": "components",
+  "blurb": "A search field with a Filters button inside it. The button opens a native popover sheet with type, licence and freshness options, a Reset button and Apply. Esc and a click outside close it.",
+  "tags": [
+    "search",
+    "popover",
+    "sheet",
+    "filters"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "filters-chip-bar",
+    "filters-facet-sidebar",
+    "filters-price-histogram",
+    "filters-sort-view-toolbar",
+    "filters-applied-chips",
+    "filters-swatches-sizes",
+    "filters-dropdown-bar"
+  ],
+  "links": {
+    "self": "layouts/filters-search-sheet.json",
+    "prompt": "prompts/filters-search-sheet.md",
+    "promptShort": "prompts/filters-search-sheet.short.md"
+  }
+}

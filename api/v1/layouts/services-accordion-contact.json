@@ -1,0 +1,67 @@
+{
+  "id": "services-accordion-contact",
+  "name": "Service list with contact card",
+  "family": "services",
+  "category": "Services",
+  "group": "marketing",
+  "blurb": "An exclusive accordion of five services, each opening to a description and a checklist, beside a sticky card with a team portrait and a book-a-call button. Stacks on phones.",
+  "tags": [
+    "accordion",
+    "contact-card",
+    "sticky",
+    "two-column"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "services-numbered-list",
+    "services-photo-cards",
+    "services-package-tiers"
+  ],
+  "links": {
+    "self": "layouts/services-accordion-contact.json",
+    "prompt": "prompts/services-accordion-contact.md",
+    "promptShort": "prompts/services-accordion-contact.short.md"
+  }
+}

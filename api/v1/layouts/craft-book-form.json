@@ -1,0 +1,78 @@
+{
+  "id": "craft-book-form",
+  "name": "Booking form with steps",
+  "family": "craft",
+  "category": "Makers, pottery and craft",
+  "group": "business",
+  "blurb": "A short request form with a service picker, time chips and notes beside the four steps of what happens next; it opens an email to the business. Made for makers, pottery and craft.",
+  "tags": [
+    "booking",
+    "form",
+    "steps",
+    "contact",
+    "motion",
+    "craft"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "craft-nav-bar",
+    "craft-nav-center",
+    "craft-hero-marquee",
+    "craft-hero-stamp",
+    "craft-hero-ticket",
+    "craft-hero-curtain",
+    "craft-hero-collage",
+    "craft-hero-status",
+    "craft-hero-stripes",
+    "craft-menu-ledger",
+    "craft-menu-picker",
+    "craft-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/craft-book-form.json",
+    "prompt": "prompts/craft-book-form.md",
+    "promptShort": "prompts/craft-book-form.short.md"
+  }
+}

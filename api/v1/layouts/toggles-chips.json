@@ -1,0 +1,68 @@
+{
+  "id": "toggles-chips",
+  "name": "Selectable chips",
+  "family": "toggles",
+  "category": "Toggles and checkboxes",
+  "group": "components",
+  "blurb": "Multi-select topic chips that gain a check mark and an accent tint, plus a single-select row for experience level, both wrapping to any width.",
+  "tags": [
+    "chips",
+    "multi-select",
+    "filters"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "toggles-switch-list",
+    "toggles-switch-styles",
+    "toggles-checkbox-group",
+    "toggles-radio-cards",
+    "toggles-radio-list"
+  ],
+  "links": {
+    "self": "layouts/toggles-chips.json",
+    "prompt": "prompts/toggles-chips.md",
+    "promptShort": "prompts/toggles-chips.short.md"
+  }
+}

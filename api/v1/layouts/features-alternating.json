@@ -1,0 +1,73 @@
+{
+  "id": "features-alternating",
+  "name": "Alternating rows with product views",
+  "family": "features",
+  "category": "Features",
+  "group": "marketing",
+  "blurb": "Three feature rows that swap sides: kicker, headline, short copy, three checks and a link on one side, a product view on the other. The product view comes first on phones.",
+  "tags": [
+    "alternating",
+    "product",
+    "checklist",
+    "rows"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "features-grid",
+    "features-bento",
+    "features-sticky-list",
+    "features-tabs-showcase",
+    "features-numbered",
+    "features-photo-cards",
+    "features-checklist-card",
+    "features-flanking-phone",
+    "features-divider-list"
+  ],
+  "links": {
+    "self": "layouts/features-alternating.json",
+    "prompt": "prompts/features-alternating.md",
+    "promptShort": "prompts/features-alternating.short.md"
+  }
+}

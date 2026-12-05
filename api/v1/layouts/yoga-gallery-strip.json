@@ -1,0 +1,78 @@
+{
+  "id": "yoga-gallery-strip",
+  "name": "Film strip you can swipe",
+  "family": "yoga",
+  "category": "Yoga and retreats",
+  "group": "business",
+  "blurb": "A numbered strip of tall photographs with captions that scrolls sideways and snaps; each frame lifts and brightens as you reach it. Made for yoga and retreats.",
+  "tags": [
+    "gallery",
+    "strip",
+    "scroll-snap",
+    "lookbook",
+    "motion",
+    "yoga"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "yoga-nav-bar",
+    "yoga-nav-center",
+    "yoga-hero-marquee",
+    "yoga-hero-stamp",
+    "yoga-hero-ticket",
+    "yoga-hero-curtain",
+    "yoga-hero-collage",
+    "yoga-hero-status",
+    "yoga-hero-stripes",
+    "yoga-menu-ledger",
+    "yoga-menu-picker",
+    "yoga-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/yoga-gallery-strip.json",
+    "prompt": "prompts/yoga-gallery-strip.md",
+    "promptShort": "prompts/yoga-gallery-strip.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "law-nav-bar",
+  "name": "Sticky bar with menu",
+  "family": "law",
+  "category": "Law firms",
+  "group": "business",
+  "blurb": "A sticky bar with the brand mark, section links that underline on hover, the phone number and a booking button; a menu drawer on phones. Made for law firms.",
+  "tags": [
+    "navigation",
+    "sticky",
+    "header",
+    "menu",
+    "motion",
+    "law"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "law-nav-center",
+    "law-hero-marquee",
+    "law-hero-stamp",
+    "law-hero-ticket",
+    "law-hero-curtain",
+    "law-hero-collage",
+    "law-hero-status",
+    "law-hero-stripes",
+    "law-menu-ledger",
+    "law-menu-picker",
+    "law-menu-cards",
+    "law-menu-board"
+  ],
+  "links": {
+    "self": "layouts/law-nav-bar.json",
+    "prompt": "prompts/law-nav-bar.md",
+    "promptShort": "prompts/law-nav-bar.short.md"
+  }
+}

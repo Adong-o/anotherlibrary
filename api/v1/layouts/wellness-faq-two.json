@@ -1,0 +1,78 @@
+{
+  "id": "wellness-faq-two",
+  "name": "Questions with a contact card",
+  "family": "wellness",
+  "category": "Health, beauty and fitness",
+  "group": "business",
+  "blurb": "Four plain answers in an accordion beside a card with the phone number, email and the time we usually reply. Made for health, beauty and fitness.",
+  "tags": [
+    "faq",
+    "accordion",
+    "contact",
+    "details",
+    "motion",
+    "wellness"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "wellness-nav-bar",
+    "wellness-nav-center",
+    "wellness-hero-marquee",
+    "wellness-hero-stamp",
+    "wellness-hero-ticket",
+    "wellness-hero-curtain",
+    "wellness-hero-collage",
+    "wellness-hero-status",
+    "wellness-hero-stripes",
+    "wellness-menu-ledger",
+    "wellness-menu-picker",
+    "wellness-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/wellness-faq-two.json",
+    "prompt": "prompts/wellness-faq-two.md",
+    "promptShort": "prompts/wellness-faq-two.short.md"
+  }
+}

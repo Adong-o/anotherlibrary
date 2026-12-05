@@ -1,0 +1,78 @@
+{
+  "id": "salon-hero-marquee",
+  "name": "Poster with ticker",
+  "family": "salon",
+  "category": "Salons and spas",
+  "group": "business",
+  "blurb": "A poster headline that rises word by word beside two overlapping photos, with a ticker of the services scrolling underneath. Made for salons and spas.",
+  "tags": [
+    "hero",
+    "ticker",
+    "poster",
+    "photos",
+    "motion",
+    "salon"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "salon-nav-bar",
+    "salon-nav-center",
+    "salon-hero-stamp",
+    "salon-hero-ticket",
+    "salon-hero-curtain",
+    "salon-hero-collage",
+    "salon-hero-status",
+    "salon-hero-stripes",
+    "salon-menu-ledger",
+    "salon-menu-picker",
+    "salon-menu-cards",
+    "salon-menu-board"
+  ],
+  "links": {
+    "self": "layouts/salon-hero-marquee.json",
+    "prompt": "prompts/salon-hero-marquee.md",
+    "promptShort": "prompts/salon-hero-marquee.short.md"
+  }
+}

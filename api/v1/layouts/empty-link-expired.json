@@ -1,0 +1,74 @@
+{
+  "id": "empty-link-expired",
+  "name": "Expired link",
+  "family": "empty",
+  "category": "Empty and error states",
+  "group": "components",
+  "blurb": "A page for a sign-in or verification link that has expired: a clock icon, a security note about the 15 minute window, an email field with Send a new link and a way back to sign in.",
+  "tags": [
+    "expired",
+    "magic-link",
+    "resend",
+    "auth"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "empty-404-numerals",
+    "empty-404-search",
+    "empty-404-photo",
+    "empty-maintenance",
+    "empty-500",
+    "empty-403",
+    "empty-offline",
+    "empty-blank-slate",
+    "empty-no-results",
+    "empty-inbox-zero"
+  ],
+  "links": {
+    "self": "layouts/empty-link-expired.json",
+    "prompt": "prompts/empty-link-expired.md",
+    "promptShort": "prompts/empty-link-expired.short.md"
+  }
+}

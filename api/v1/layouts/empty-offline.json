@@ -1,0 +1,74 @@
+{
+  "id": "empty-offline",
+  "name": "You are offline",
+  "family": "empty",
+  "category": "Empty and error states",
+  "group": "components",
+  "blurb": "An offline page that reassures: a wifi-off icon, a note that edits are saved on the device and will sync later, a spinning Reconnecting pill, Try again and Open saved items buttons, and a count of offline documents.",
+  "tags": [
+    "offline",
+    "sync",
+    "pwa",
+    "retry"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "empty-404-numerals",
+    "empty-404-search",
+    "empty-404-photo",
+    "empty-maintenance",
+    "empty-500",
+    "empty-403",
+    "empty-blank-slate",
+    "empty-no-results",
+    "empty-inbox-zero",
+    "empty-link-expired"
+  ],
+  "links": {
+    "self": "layouts/empty-offline.json",
+    "prompt": "prompts/empty-offline.md",
+    "promptShort": "prompts/empty-offline.short.md"
+  }
+}

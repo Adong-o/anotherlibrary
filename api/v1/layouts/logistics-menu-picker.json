@@ -1,0 +1,78 @@
+{
+  "id": "logistics-menu-picker",
+  "name": "Pick a service, see the detail",
+  "family": "logistics",
+  "category": "Logistics and freight",
+  "group": "business",
+  "blurb": "A list of services on one side and a photo, price, length and booking link for the chosen one on the other, switched with no script. Made for logistics and freight.",
+  "tags": [
+    "services",
+    "picker",
+    "radio",
+    "photo",
+    "motion",
+    "logistics"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "logistics-nav-bar",
+    "logistics-nav-center",
+    "logistics-hero-marquee",
+    "logistics-hero-stamp",
+    "logistics-hero-ticket",
+    "logistics-hero-curtain",
+    "logistics-hero-collage",
+    "logistics-hero-status",
+    "logistics-hero-stripes",
+    "logistics-menu-ledger",
+    "logistics-menu-cards",
+    "logistics-menu-board"
+  ],
+  "links": {
+    "self": "layouts/logistics-menu-picker.json",
+    "prompt": "prompts/logistics-menu-picker.md",
+    "promptShort": "prompts/logistics-menu-picker.short.md"
+  }
+}

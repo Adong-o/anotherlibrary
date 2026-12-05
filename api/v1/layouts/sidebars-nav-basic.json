@@ -1,0 +1,72 @@
+{
+  "id": "sidebars-nav-basic",
+  "name": "App navigation sidebar",
+  "family": "sidebars",
+  "category": "Sidebars",
+  "group": "components",
+  "blurb": "The classic app sidebar: a brand row, a main group with a count badge, a labelled workspace group, and a user card pinned to the bottom. The current page is tinted and marked with aria-current.",
+  "tags": [
+    "sidebar",
+    "navigation",
+    "brand",
+    "user"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "sidebars-collapsible",
+    "sidebars-icon-rail",
+    "sidebars-workspace",
+    "sidebars-docs",
+    "sidebars-settings",
+    "sidebars-mail-folders",
+    "sidebars-two-level",
+    "sidebars-details"
+  ],
+  "links": {
+    "self": "layouts/sidebars-nav-basic.json",
+    "prompt": "prompts/sidebars-nav-basic.md",
+    "promptShort": "prompts/sidebars-nav-basic.short.md"
+  }
+}

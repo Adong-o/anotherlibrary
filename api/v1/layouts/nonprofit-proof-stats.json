@@ -1,0 +1,78 @@
+{
+  "id": "nonprofit-proof-stats",
+  "name": "Numbers on a patterned band",
+  "family": "nonprofit",
+  "category": "Nonprofits and charities",
+  "group": "business",
+  "blurb": "Four big numbers on a solid accent band with the shop's own pattern faint behind them, each rising in turn under a growing rule. Made for nonprofits and charities.",
+  "tags": [
+    "stats",
+    "numbers",
+    "band",
+    "pattern",
+    "motion",
+    "nonprofit"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "nonprofit-nav-bar",
+    "nonprofit-nav-center",
+    "nonprofit-hero-marquee",
+    "nonprofit-hero-stamp",
+    "nonprofit-hero-ticket",
+    "nonprofit-hero-curtain",
+    "nonprofit-hero-collage",
+    "nonprofit-hero-status",
+    "nonprofit-hero-stripes",
+    "nonprofit-menu-ledger",
+    "nonprofit-menu-picker",
+    "nonprofit-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/nonprofit-proof-stats.json",
+    "prompt": "prompts/nonprofit-proof-stats.md",
+    "promptShort": "prompts/nonprofit-proof-stats.short.md"
+  }
+}

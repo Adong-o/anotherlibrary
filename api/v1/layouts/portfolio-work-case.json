@@ -1,0 +1,79 @@
+{
+  "id": "portfolio-work-case",
+  "name": "Featured case study",
+  "family": "portfolio",
+  "category": "Portfolio and personal",
+  "group": "business",
+  "blurb": "One project told properly: its name in huge type, three tilted photographs, three result numbers with bars that grow, a short list of role, time and team, and a bar to move on to the next project.",
+  "tags": [
+    "work",
+    "case-study",
+    "results",
+    "collage",
+    "facts",
+    "next-project",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "portfolio-nav-pill",
+    "portfolio-nav-index",
+    "portfolio-hero-giant",
+    "portfolio-hero-roles",
+    "portfolio-hero-card",
+    "portfolio-hero-terminal",
+    "portfolio-work-index",
+    "portfolio-work-grid",
+    "portfolio-work-rail",
+    "portfolio-about-sticky",
+    "portfolio-about-timeline",
+    "portfolio-skills-marquee"
+  ],
+  "links": {
+    "self": "layouts/portfolio-work-case.json",
+    "prompt": "prompts/portfolio-work-case.md",
+    "promptShort": "prompts/portfolio-work-case.short.md"
+  }
+}

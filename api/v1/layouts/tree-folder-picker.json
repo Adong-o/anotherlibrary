@@ -1,0 +1,71 @@
+{
+  "id": "tree-folder-picker",
+  "name": "Move to folder picker",
+  "family": "tree",
+  "category": "Trees and file lists",
+  "group": "components",
+  "blurb": "A destination picker for moving files: a breadcrumb path, a list of subfolders as radio rows with file counts and a tick on the chosen one, then Cancel, New folder and Move here actions.",
+  "tags": [
+    "folder-picker",
+    "move",
+    "breadcrumb",
+    "radio"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "tree-file-explorer",
+    "tree-category-picker",
+    "tree-outline-nav",
+    "tree-org-chart",
+    "tree-nested-checklist",
+    "tree-miller-columns",
+    "tree-page-tree"
+  ],
+  "links": {
+    "self": "layouts/tree-folder-picker.json",
+    "prompt": "prompts/tree-folder-picker.md",
+    "promptShort": "prompts/tree-folder-picker.short.md"
+  }
+}

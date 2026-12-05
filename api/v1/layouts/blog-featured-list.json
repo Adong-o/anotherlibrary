@@ -1,0 +1,69 @@
+{
+  "id": "blog-featured-list",
+  "name": "Featured story with list",
+  "family": "blog",
+  "category": "Blog and content",
+  "group": "marketing",
+  "blurb": "One large lead story with a big photograph and headline beside a stacked list of four recent posts with square thumbnails. The list drops beneath the lead on tablets and phones.",
+  "tags": [
+    "featured",
+    "list",
+    "thumbnails",
+    "editorial"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "blog-card-grid",
+    "blog-text-list",
+    "blog-horizontal-cards",
+    "blog-magazine",
+    "blog-filter-chips"
+  ],
+  "links": {
+    "self": "layouts/blog-featured-list.json",
+    "prompt": "prompts/blog-featured-list.md",
+    "promptShort": "prompts/blog-featured-list.short.md"
+  }
+}

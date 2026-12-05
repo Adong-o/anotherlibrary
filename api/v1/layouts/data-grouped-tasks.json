@@ -1,0 +1,73 @@
+{
+  "id": "data-grouped-tasks",
+  "name": "Grouped task list with collapsible sections",
+  "family": "data",
+  "category": "Tables, lists and activity",
+  "group": "components",
+  "blurb": "Tasks grouped by status in native collapsible sections with a count badge, each row a checkbox, title, assignee, due date and priority. Ticking a task strikes its title through, with no script.",
+  "tags": [
+    "grouped",
+    "tasks",
+    "collapsible",
+    "checkbox"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "data-grid-sticky",
+    "data-expandable-orders",
+    "data-comparison-matrix",
+    "data-pivot-heat",
+    "data-key-value",
+    "data-timesheet",
+    "data-leaderboard-table",
+    "data-transactions",
+    "data-status-uptime"
+  ],
+  "links": {
+    "self": "layouts/data-grouped-tasks.json",
+    "prompt": "prompts/data-grouped-tasks.md",
+    "promptShort": "prompts/data-grouped-tasks.short.md"
+  }
+}

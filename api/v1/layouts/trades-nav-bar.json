@@ -1,0 +1,78 @@
+{
+  "id": "trades-nav-bar",
+  "name": "Sticky bar with menu",
+  "family": "trades",
+  "category": "Plumbers, electricians and trades",
+  "group": "business",
+  "blurb": "A sticky bar with the brand mark, section links that underline on hover, the phone number and a booking button; a menu drawer on phones. Made for plumbers, electricians and trades.",
+  "tags": [
+    "navigation",
+    "sticky",
+    "header",
+    "menu",
+    "motion",
+    "trades"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "trades-nav-center",
+    "trades-hero-marquee",
+    "trades-hero-stamp",
+    "trades-hero-ticket",
+    "trades-hero-curtain",
+    "trades-hero-collage",
+    "trades-hero-status",
+    "trades-hero-stripes",
+    "trades-menu-ledger",
+    "trades-menu-picker",
+    "trades-menu-cards",
+    "trades-menu-board"
+  ],
+  "links": {
+    "self": "layouts/trades-nav-bar.json",
+    "prompt": "prompts/trades-nav-bar.md",
+    "promptShort": "prompts/trades-nav-bar.short.md"
+  }
+}

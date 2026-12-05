@@ -1,0 +1,67 @@
+{
+  "id": "download-store-qr",
+  "name": "App stores with QR and phone",
+  "family": "download",
+  "category": "Download and install",
+  "group": "marketing",
+  "blurb": "Headline, two store buttons and a scan-to-install QR card on the left, a phone showing the app on the right. The mobile-app download block for landing pages; the phone sits above on small screens.",
+  "tags": [
+    "mobile-app",
+    "qr",
+    "store-buttons",
+    "phone"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "download-install-tabs",
+    "download-platform-cards",
+    "download-build-table"
+  ],
+  "links": {
+    "self": "layouts/download-store-qr.json",
+    "prompt": "prompts/download-store-qr.md",
+    "promptShort": "prompts/download-store-qr.short.md"
+  }
+}

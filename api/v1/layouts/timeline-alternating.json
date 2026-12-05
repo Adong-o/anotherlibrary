@@ -1,0 +1,67 @@
+{
+  "id": "timeline-alternating",
+  "name": "Alternating vertical timeline",
+  "family": "timeline",
+  "category": "Timelines and roadmaps",
+  "group": "marketing",
+  "blurb": "A centered line with entries that alternate left and right on desktop: year, title and a sentence. On phones the line moves to the left edge and every entry sits to its right.",
+  "tags": [
+    "vertical",
+    "alternating",
+    "history",
+    "milestones"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "timeline-horizontal-track",
+    "timeline-roadmap-columns",
+    "timeline-release-log"
+  ],
+  "links": {
+    "self": "layouts/timeline-alternating.json",
+    "prompt": "prompts/timeline-alternating.md",
+    "promptShort": "prompts/timeline-alternating.short.md"
+  }
+}

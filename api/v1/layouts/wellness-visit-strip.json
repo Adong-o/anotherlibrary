@@ -1,0 +1,78 @@
+{
+  "id": "wellness-visit-strip",
+  "name": "Three facts strip",
+  "family": "wellness",
+  "category": "Health, beauty and fitness",
+  "group": "business",
+  "blurb": "A slim band of three facts with icon tiles: opening hours, address and phone, each lifting slightly as the page loads. Made for health, beauty and fitness.",
+  "tags": [
+    "visit",
+    "hours",
+    "strip",
+    "contact",
+    "compact",
+    "wellness"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "wellness-nav-bar",
+    "wellness-nav-center",
+    "wellness-hero-marquee",
+    "wellness-hero-stamp",
+    "wellness-hero-ticket",
+    "wellness-hero-curtain",
+    "wellness-hero-collage",
+    "wellness-hero-status",
+    "wellness-hero-stripes",
+    "wellness-menu-ledger",
+    "wellness-menu-picker",
+    "wellness-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/wellness-visit-strip.json",
+    "prompt": "prompts/wellness-visit-strip.md",
+    "promptShort": "prompts/wellness-visit-strip.short.md"
+  }
+}

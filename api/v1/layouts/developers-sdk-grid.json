@@ -1,0 +1,72 @@
+{
+  "id": "developers-sdk-grid",
+  "name": "SDK picker with filters",
+  "family": "developers",
+  "category": "Developer sections",
+  "group": "marketing",
+  "blurb": "Eight language tiles, each with a monogram, a stable or beta badge, its install command (click to select it all) and a docs link. Server and Mobile chips filter the grid; the tiles that stay replay their entrance.",
+  "tags": [
+    "sdk",
+    "languages",
+    "filter",
+    "install",
+    "grid"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "developers-install-terminal",
+    "developers-code-tabs",
+    "developers-request-response",
+    "developers-changelog",
+    "developers-benchmarks",
+    "developers-live-feed",
+    "developers-status-uptime"
+  ],
+  "links": {
+    "self": "layouts/developers-sdk-grid.json",
+    "prompt": "prompts/developers-sdk-grid.md",
+    "promptShort": "prompts/developers-sdk-grid.short.md"
+  }
+}

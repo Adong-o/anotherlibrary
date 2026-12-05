@@ -1,0 +1,74 @@
+{
+  "id": "construction-hero-photo",
+  "name": "Full photo with trust bar",
+  "family": "construction",
+  "category": "Construction and trades",
+  "group": "business",
+  "blurb": "A full-bleed site photo under a bold left-aligned headline, two actions and a trust bar for licences, years and warranty.",
+  "tags": [
+    "photo",
+    "full-bleed",
+    "trust-bar",
+    "contractor"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "construction-hero-split",
+    "construction-hero-quote",
+    "construction-hero-mosaic",
+    "construction-hero-stats",
+    "construction-hero-stripe",
+    "construction-services-cards",
+    "construction-services-split",
+    "construction-services-tiles",
+    "construction-services-tabs",
+    "construction-services-menu"
+  ],
+  "links": {
+    "self": "layouts/construction-hero-photo.json",
+    "prompt": "prompts/construction-hero-photo.md",
+    "promptShort": "prompts/construction-hero-photo.short.md"
+  }
+}

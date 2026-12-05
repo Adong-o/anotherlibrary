@@ -1,0 +1,78 @@
+{
+  "id": "law-hero-collage",
+  "name": "Tilted collage with stickers",
+  "family": "law",
+  "category": "Law firms",
+  "group": "business",
+  "blurb": "Three tilted photographs pinned like a mood board, with a rating sticker and an open-now chip, beside a confident headline. Made for law firms.",
+  "tags": [
+    "hero",
+    "collage",
+    "stickers",
+    "tilt",
+    "motion",
+    "law"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "law-nav-bar",
+    "law-nav-center",
+    "law-hero-marquee",
+    "law-hero-stamp",
+    "law-hero-ticket",
+    "law-hero-curtain",
+    "law-hero-status",
+    "law-hero-stripes",
+    "law-menu-ledger",
+    "law-menu-picker",
+    "law-menu-cards",
+    "law-menu-board"
+  ],
+  "links": {
+    "self": "layouts/law-hero-collage.json",
+    "prompt": "prompts/law-hero-collage.md",
+    "promptShort": "prompts/law-hero-collage.short.md"
+  }
+}

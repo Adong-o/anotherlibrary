@@ -1,0 +1,74 @@
+{
+  "id": "empty-404-numerals",
+  "name": "404 with big numerals",
+  "family": "empty",
+  "category": "Empty and error states",
+  "group": "components",
+  "blurb": "A calm 404 page: oversized 4-0-4 numerals where the zero is a ring with a floating dot, an Error 404 kicker, one plain sentence and two buttons, Back to home and Contact support.",
+  "tags": [
+    "404",
+    "numerals",
+    "not-found",
+    "page"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "empty-404-search",
+    "empty-404-photo",
+    "empty-maintenance",
+    "empty-500",
+    "empty-403",
+    "empty-offline",
+    "empty-blank-slate",
+    "empty-no-results",
+    "empty-inbox-zero",
+    "empty-link-expired"
+  ],
+  "links": {
+    "self": "layouts/empty-404-numerals.json",
+    "prompt": "prompts/empty-404-numerals.md",
+    "promptShort": "prompts/empty-404-numerals.short.md"
+  }
+}

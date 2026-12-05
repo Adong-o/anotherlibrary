@@ -1,0 +1,71 @@
+{
+  "id": "mediaui-video-cards",
+  "name": "Video thumbnail cards",
+  "family": "mediaui",
+  "category": "Media players",
+  "group": "components",
+  "blurb": "A grid of three video cards: a 16 by 9 thumbnail with a duration badge and a play mark on hover, then the title, channel, views and age. The whole card is one link. One column on phones, up to three.",
+  "tags": [
+    "video",
+    "thumbnails",
+    "cards",
+    "grid"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "mediaui-audio-player",
+    "mediaui-mini-player",
+    "mediaui-video-player",
+    "mediaui-podcast-episode",
+    "mediaui-playlist",
+    "mediaui-voice-message",
+    "mediaui-recorder"
+  ],
+  "links": {
+    "self": "layouts/mediaui-video-cards.json",
+    "prompt": "prompts/mediaui-video-cards.md",
+    "promptShort": "prompts/mediaui-video-cards.short.md"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "codeui-terminal",
+  "name": "Terminal window",
+  "family": "codeui",
+  "category": "Code blocks and terminals",
+  "group": "components",
+  "blurb": "A dark terminal window with three traffic dots and a title, a prompt, a scaffold command, green tick results, the next steps and a blinking cursor on a fresh prompt. Always dark, in light and dark mode.",
+  "tags": [
+    "terminal",
+    "cli",
+    "shell",
+    "dark"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "codeui-code-block",
+    "codeui-install-tabs",
+    "codeui-diff",
+    "codeui-file-tabs",
+    "codeui-api-response",
+    "codeui-quick-commands",
+    "codeui-request-response",
+    "codeui-error-trace"
+  ],
+  "links": {
+    "self": "layouts/codeui-terminal.json",
+    "prompt": "prompts/codeui-terminal.md",
+    "promptShort": "prompts/codeui-terminal.short.md"
+  }
+}

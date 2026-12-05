@@ -1,0 +1,71 @@
+{
+  "id": "filters-swatches-sizes",
+  "name": "Colour swatches and sizes",
+  "family": "filters",
+  "category": "Filters and search",
+  "group": "components",
+  "blurb": "A product option filter: six colour swatches in a radio group with a live colour name, and size chips as checkboxes where sold-out sizes are struck through and disabled.",
+  "tags": [
+    "swatches",
+    "sizes",
+    "colour",
+    "product"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "filters-chip-bar",
+    "filters-facet-sidebar",
+    "filters-price-histogram",
+    "filters-sort-view-toolbar",
+    "filters-applied-chips",
+    "filters-search-sheet",
+    "filters-dropdown-bar"
+  ],
+  "links": {
+    "self": "layouts/filters-swatches-sizes.json",
+    "prompt": "prompts/filters-swatches-sizes.md",
+    "promptShort": "prompts/filters-swatches-sizes.short.md"
+  }
+}

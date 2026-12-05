@@ -1,0 +1,70 @@
+{
+  "id": "faq-tabs-topics",
+  "name": "Topic tabs",
+  "family": "faq",
+  "category": "FAQ",
+  "group": "marketing",
+  "blurb": "Questions grouped under four topic tabs (billing, security, product, support) that switch panels with no script. The segmented control scrolls sideways on narrow screens.",
+  "tags": [
+    "tabs",
+    "categories",
+    "radio",
+    "accordion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "faq-accordion",
+    "faq-sticky-intro",
+    "faq-card-grid",
+    "faq-search-help",
+    "faq-large-type",
+    "faq-open-columns"
+  ],
+  "links": {
+    "self": "layouts/faq-tabs-topics.json",
+    "prompt": "prompts/faq-tabs-topics.md",
+    "promptShort": "prompts/faq-tabs-topics.short.md"
+  }
+}

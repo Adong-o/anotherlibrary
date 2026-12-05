@@ -1,0 +1,78 @@
+{
+  "id": "bakery-menu-ledger",
+  "name": "Price ledger with leaders",
+  "family": "bakery",
+  "category": "Bakeries and patisseries",
+  "group": "business",
+  "blurb": "A two column price list in the style of a printed menu: names, dotted leaders, prices and a line of detail, with each row drawing in. Made for bakeries and patisseries.",
+  "tags": [
+    "services",
+    "prices",
+    "menu",
+    "ledger",
+    "motion",
+    "bakery"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bakery-nav-bar",
+    "bakery-nav-center",
+    "bakery-hero-marquee",
+    "bakery-hero-stamp",
+    "bakery-hero-ticket",
+    "bakery-hero-curtain",
+    "bakery-hero-collage",
+    "bakery-hero-status",
+    "bakery-hero-stripes",
+    "bakery-menu-picker",
+    "bakery-menu-cards",
+    "bakery-menu-board"
+  ],
+  "links": {
+    "self": "layouts/bakery-menu-ledger.json",
+    "prompt": "prompts/bakery-menu-ledger.md",
+    "promptShort": "prompts/bakery-menu-ledger.short.md"
+  }
+}

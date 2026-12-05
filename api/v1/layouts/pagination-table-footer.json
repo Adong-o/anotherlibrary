@@ -1,0 +1,67 @@
+{
+  "id": "pagination-table-footer",
+  "name": "Table footer with rows per page",
+  "family": "pagination",
+  "category": "Pagination and breadcrumbs",
+  "group": "components",
+  "blurb": "A data table footer: a rows-per-page select, the visible range out of the total and first, previous, next and last buttons that wrap neatly on phones.",
+  "tags": [
+    "table",
+    "rows-per-page",
+    "footer"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pagination-numbered",
+    "pagination-compact",
+    "pagination-load-more",
+    "pagination-cards"
+  ],
+  "links": {
+    "self": "layouts/pagination-table-footer.json",
+    "prompt": "prompts/pagination-table-footer.md",
+    "promptShort": "prompts/pagination-table-footer.short.md"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "about-founder-letter",
+  "name": "Founder letter",
+  "family": "about",
+  "category": "About and story",
+  "group": "marketing",
+  "blurb": "A narrow, book-like letter: round portrait, a large opening paragraph, two paragraphs of body copy and a signature block. Personal and slow, for the page people read to decide to trust you.",
+  "tags": [
+    "letter",
+    "founder",
+    "portrait",
+    "narrow"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "about-story-split",
+    "about-value-cards",
+    "about-statement",
+    "about-photo-collage"
+  ],
+  "links": {
+    "self": "layouts/about-founder-letter.json",
+    "prompt": "prompts/about-founder-letter.md",
+    "promptShort": "prompts/about-founder-letter.short.md"
+  }
+}

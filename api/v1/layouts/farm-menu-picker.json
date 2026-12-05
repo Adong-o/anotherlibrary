@@ -1,0 +1,78 @@
+{
+  "id": "farm-menu-picker",
+  "name": "Pick a service, see the detail",
+  "family": "farm",
+  "category": "Farms and local food",
+  "group": "business",
+  "blurb": "A list of services on one side and a photo, price, length and booking link for the chosen one on the other, switched with no script. Made for farms and local food.",
+  "tags": [
+    "services",
+    "picker",
+    "radio",
+    "photo",
+    "motion",
+    "farm"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "farm-nav-bar",
+    "farm-nav-center",
+    "farm-hero-marquee",
+    "farm-hero-stamp",
+    "farm-hero-ticket",
+    "farm-hero-curtain",
+    "farm-hero-collage",
+    "farm-hero-status",
+    "farm-hero-stripes",
+    "farm-menu-ledger",
+    "farm-menu-cards",
+    "farm-menu-board"
+  ],
+  "links": {
+    "self": "layouts/farm-menu-picker.json",
+    "prompt": "prompts/farm-menu-picker.md",
+    "promptShort": "prompts/farm-menu-picker.short.md"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "logistics-book-form",
+  "name": "Booking form with steps",
+  "family": "logistics",
+  "category": "Logistics and freight",
+  "group": "business",
+  "blurb": "A short request form with a service picker, time chips and notes beside the four steps of what happens next; it opens an email to the business. Made for logistics and freight.",
+  "tags": [
+    "booking",
+    "form",
+    "steps",
+    "contact",
+    "motion",
+    "logistics"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "logistics-nav-bar",
+    "logistics-nav-center",
+    "logistics-hero-marquee",
+    "logistics-hero-stamp",
+    "logistics-hero-ticket",
+    "logistics-hero-curtain",
+    "logistics-hero-collage",
+    "logistics-hero-status",
+    "logistics-hero-stripes",
+    "logistics-menu-ledger",
+    "logistics-menu-picker",
+    "logistics-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/logistics-book-form.json",
+    "prompt": "prompts/logistics-book-form.md",
+    "promptShort": "prompts/logistics-book-form.short.md"
+  }
+}

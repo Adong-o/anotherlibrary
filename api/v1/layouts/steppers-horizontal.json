@@ -1,0 +1,67 @@
+{
+  "id": "steppers-horizontal",
+  "name": "Horizontal steps",
+  "family": "steppers",
+  "category": "Steppers and wizards",
+  "group": "components",
+  "blurb": "Numbered steps joined by a connector line: finished steps show a check and an accent line, the current step a ring, and on phones the list turns vertical.",
+  "tags": [
+    "horizontal",
+    "numbered",
+    "responsive"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "steppers-vertical",
+    "steppers-checkout",
+    "steppers-wizard",
+    "steppers-dots"
+  ],
+  "links": {
+    "self": "layouts/steppers-horizontal.json",
+    "prompt": "prompts/steppers-horizontal.md",
+    "promptShort": "prompts/steppers-horizontal.short.md"
+  }
+}

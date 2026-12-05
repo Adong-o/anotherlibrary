@@ -1,0 +1,78 @@
+{
+  "id": "venue-gallery-strip",
+  "name": "Film strip you can swipe",
+  "family": "venue",
+  "category": "Venues and coworking",
+  "group": "business",
+  "blurb": "A numbered strip of tall photographs with captions that scrolls sideways and snaps; each frame lifts and brightens as you reach it. Made for venues and coworking.",
+  "tags": [
+    "gallery",
+    "strip",
+    "scroll-snap",
+    "lookbook",
+    "motion",
+    "venue"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "venue-nav-bar",
+    "venue-nav-center",
+    "venue-hero-marquee",
+    "venue-hero-stamp",
+    "venue-hero-ticket",
+    "venue-hero-curtain",
+    "venue-hero-collage",
+    "venue-hero-status",
+    "venue-hero-stripes",
+    "venue-menu-ledger",
+    "venue-menu-picker",
+    "venue-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/venue-gallery-strip.json",
+    "prompt": "prompts/venue-gallery-strip.md",
+    "promptShort": "prompts/venue-gallery-strip.short.md"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "construction-services-cards",
+  "name": "Photo cards",
+  "family": "construction",
+  "category": "Construction and trades",
+  "group": "business",
+  "blurb": "Six service cards, each with a project photo, an icon tile that overlaps the image, a short description and a quote link.",
+  "tags": [
+    "cards",
+    "photo",
+    "grid",
+    "services"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "construction-hero-photo",
+    "construction-hero-split",
+    "construction-hero-quote",
+    "construction-hero-mosaic",
+    "construction-hero-stats",
+    "construction-hero-stripe",
+    "construction-services-split",
+    "construction-services-tiles",
+    "construction-services-tabs",
+    "construction-services-menu"
+  ],
+  "links": {
+    "self": "layouts/construction-services-cards.json",
+    "prompt": "prompts/construction-services-cards.md",
+    "promptShort": "prompts/construction-services-cards.short.md"
+  }
+}

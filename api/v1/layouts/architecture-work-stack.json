@@ -1,0 +1,79 @@
+{
+  "id": "architecture-work-stack",
+  "name": "Stacking case studies",
+  "family": "architecture",
+  "category": "Architecture and interiors",
+  "group": "business",
+  "blurb": "Projects are large cards that stick to the top as you scroll and pile onto each other, each with a photograph, the details in big type and a way to ask about it. Made for architecture and interiors.",
+  "tags": [
+    "work",
+    "case-studies",
+    "sticky",
+    "stack",
+    "scroll",
+    "motion",
+    "architecture"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "architecture-nav-bar",
+    "architecture-nav-center",
+    "architecture-hero-marquee",
+    "architecture-hero-stamp",
+    "architecture-hero-ticket",
+    "architecture-hero-curtain",
+    "architecture-hero-collage",
+    "architecture-hero-status",
+    "architecture-hero-stripes",
+    "architecture-menu-ledger",
+    "architecture-menu-picker",
+    "architecture-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/architecture-work-stack.json",
+    "prompt": "prompts/architecture-work-stack.md",
+    "promptShort": "prompts/architecture-work-stack.short.md"
+  }
+}

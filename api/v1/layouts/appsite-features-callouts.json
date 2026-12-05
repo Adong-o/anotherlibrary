@@ -1,0 +1,68 @@
+{
+  "id": "appsite-features-callouts",
+  "name": "Phone with features pointing at it",
+  "family": "appsite-features",
+  "category": "App feature tours",
+  "group": "appsite",
+  "blurb": "One large phone in the middle that cycles through the app screens, with two features on each side joined to it by thin lines that draw in and end in a pulsing dot. On a phone the features simply follow the picture.",
+  "tags": [
+    "features",
+    "callouts",
+    "phone",
+    "diagram",
+    "lines",
+    "app",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "appsite-features-bento"
+  ],
+  "links": {
+    "self": "layouts/appsite-features-callouts.json",
+    "prompt": "prompts/appsite-features-callouts.md",
+    "promptShort": "prompts/appsite-features-callouts.short.md"
+  }
+}

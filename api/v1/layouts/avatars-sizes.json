@@ -1,0 +1,68 @@
+{
+  "id": "avatars-sizes",
+  "name": "Sizes, shapes and rings",
+  "family": "avatars",
+  "category": "Avatars and presence",
+  "group": "components",
+  "blurb": "Real portrait avatars in four sizes, circle and rounded-square shapes, initials as the fallback, a focus ring and a gradient story ring.",
+  "tags": [
+    "sizes",
+    "shapes",
+    "initials",
+    "ring"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "avatars-stacks",
+    "avatars-presence",
+    "avatars-profile-card",
+    "avatars-invite-list"
+  ],
+  "links": {
+    "self": "layouts/avatars-sizes.json",
+    "prompt": "prompts/avatars-sizes.md",
+    "promptShort": "prompts/avatars-sizes.short.md"
+  }
+}

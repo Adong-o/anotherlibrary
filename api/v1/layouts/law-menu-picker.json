@@ -1,0 +1,78 @@
+{
+  "id": "law-menu-picker",
+  "name": "Pick a service, see the detail",
+  "family": "law",
+  "category": "Law firms",
+  "group": "business",
+  "blurb": "A list of services on one side and a photo, price, length and booking link for the chosen one on the other, switched with no script. Made for law firms.",
+  "tags": [
+    "services",
+    "picker",
+    "radio",
+    "photo",
+    "motion",
+    "law"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "law-nav-bar",
+    "law-nav-center",
+    "law-hero-marquee",
+    "law-hero-stamp",
+    "law-hero-ticket",
+    "law-hero-curtain",
+    "law-hero-collage",
+    "law-hero-status",
+    "law-hero-stripes",
+    "law-menu-ledger",
+    "law-menu-cards",
+    "law-menu-board"
+  ],
+  "links": {
+    "self": "layouts/law-menu-picker.json",
+    "prompt": "prompts/law-menu-picker.md",
+    "promptShort": "prompts/law-menu-picker.short.md"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "casestudies-metric-cards",
+  "name": "Result-first cards",
+  "family": "casestudies",
+  "category": "Case studies",
+  "group": "marketing",
+  "blurb": "Three story cards that open with the headline result in big numerals, then the company wordmark, a one-sentence summary and a read link. The outcome is the hook, not the logo.",
+  "tags": [
+    "cards",
+    "metrics",
+    "results",
+    "three-up"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "casestudies-featured",
+    "casestudies-result-rows",
+    "casestudies-challenge-result"
+  ],
+  "links": {
+    "self": "layouts/casestudies-metric-cards.json",
+    "prompt": "prompts/casestudies-metric-cards.md",
+    "promptShort": "prompts/casestudies-metric-cards.short.md"
+  }
+}

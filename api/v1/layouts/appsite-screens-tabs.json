@@ -1,0 +1,68 @@
+{
+  "id": "appsite-screens-tabs",
+  "name": "Phone that changes with the tab you choose",
+  "family": "appsite-screens",
+  "category": "App screenshot galleries",
+  "group": "appsite",
+  "blurb": "Four tabs on one side, each with an icon and a title; the chosen one opens a sentence about the screen. On the other side a phone in a soft panel crossfades to that screen. Works with a click, a tap or the arrow keys.",
+  "tags": [
+    "screenshots",
+    "tabs",
+    "phone",
+    "crossfade",
+    "interactive",
+    "app",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "appsite-screens-reel"
+  ],
+  "links": {
+    "self": "layouts/appsite-screens-tabs.json",
+    "prompt": "prompts/appsite-screens-tabs.md",
+    "promptShort": "prompts/appsite-screens-tabs.short.md"
+  }
+}

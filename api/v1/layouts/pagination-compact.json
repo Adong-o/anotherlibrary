@@ -1,0 +1,67 @@
+{
+  "id": "pagination-compact",
+  "name": "Compact with page jump",
+  "family": "pagination",
+  "category": "Pagination and breadcrumbs",
+  "group": "components",
+  "blurb": "Two icon buttons around a small numeric field, so people can type a page number and jump straight there; the total pages sit right beside it.",
+  "tags": [
+    "compact",
+    "jump",
+    "input"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pagination-numbered",
+    "pagination-load-more",
+    "pagination-table-footer",
+    "pagination-cards"
+  ],
+  "links": {
+    "self": "layouts/pagination-compact.json",
+    "prompt": "prompts/pagination-compact.md",
+    "promptShort": "prompts/pagination-compact.short.md"
+  }
+}

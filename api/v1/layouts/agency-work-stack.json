@@ -1,0 +1,79 @@
+{
+  "id": "agency-work-stack",
+  "name": "Stacking case studies",
+  "family": "agency",
+  "category": "Creative agencies",
+  "group": "business",
+  "blurb": "Projects are large cards that stick to the top as you scroll and pile onto each other, each with a photograph, the details in big type and a way to ask about it. Made for creative agencies.",
+  "tags": [
+    "work",
+    "case-studies",
+    "sticky",
+    "stack",
+    "scroll",
+    "motion",
+    "agency"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "agency-nav-bar",
+    "agency-nav-center",
+    "agency-hero-marquee",
+    "agency-hero-stamp",
+    "agency-hero-ticket",
+    "agency-hero-curtain",
+    "agency-hero-collage",
+    "agency-hero-status",
+    "agency-hero-stripes",
+    "agency-menu-ledger",
+    "agency-menu-picker",
+    "agency-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/agency-work-stack.json",
+    "prompt": "prompts/agency-work-stack.md",
+    "promptShort": "prompts/agency-work-stack.short.md"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "search-results-page",
+  "name": "Results list",
+  "family": "search",
+  "category": "Search boxes",
+  "group": "components",
+  "blurb": "A classic results page: a count and timing line, a Did you mean suggestion, four results with breadcrumb path, blue title, snippet with highlighted matches and meta line, and numbered pagination.",
+  "tags": [
+    "search",
+    "results",
+    "snippets",
+    "pagination"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "search-bar-pill",
+    "search-autocomplete",
+    "search-scoped-tabs",
+    "search-expandable",
+    "search-recent-trending",
+    "search-product-instant",
+    "search-multi-field",
+    "search-docs-dialog"
+  ],
+  "links": {
+    "self": "layouts/search-results-page.json",
+    "prompt": "prompts/search-results-page.md",
+    "promptShort": "prompts/search-results-page.short.md"
+  }
+}

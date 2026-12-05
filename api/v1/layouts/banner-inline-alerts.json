@@ -1,0 +1,68 @@
+{
+  "id": "banner-inline-alerts",
+  "name": "Inline alert stack",
+  "family": "banner",
+  "category": "Announcement bars and alerts",
+  "group": "marketing",
+  "blurb": "Four inline notices in the standard states: info, success, warning and error. Each has an icon, a bold title, one line and a quiet action, tinted with the style colors and readable in dark mode.",
+  "tags": [
+    "alerts",
+    "states",
+    "inline",
+    "feedback"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "banner-top-announcement",
+    "banner-privacy-notice",
+    "banner-offer-countdown",
+    "banner-sale-photo"
+  ],
+  "links": {
+    "self": "layouts/banner-inline-alerts.json",
+    "prompt": "prompts/banner-inline-alerts.md",
+    "promptShort": "prompts/banner-inline-alerts.short.md"
+  }
+}

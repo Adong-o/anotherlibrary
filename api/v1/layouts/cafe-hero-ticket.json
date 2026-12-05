@@ -1,0 +1,78 @@
+{
+  "id": "cafe-hero-ticket",
+  "name": "Booking ticket",
+  "family": "cafe",
+  "category": "Cafes and bakeries",
+  "group": "business",
+  "blurb": "The hero is a ticket: a photo and headline on one side, next free times and a price on the stub, split by a perforation. Made for cafes and bakeries.",
+  "tags": [
+    "hero",
+    "ticket",
+    "booking",
+    "slots",
+    "motion",
+    "cafe"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cafe-nav-bar",
+    "cafe-nav-center",
+    "cafe-hero-marquee",
+    "cafe-hero-stamp",
+    "cafe-hero-curtain",
+    "cafe-hero-collage",
+    "cafe-hero-status",
+    "cafe-hero-stripes",
+    "cafe-menu-ledger",
+    "cafe-menu-picker",
+    "cafe-menu-cards",
+    "cafe-menu-board"
+  ],
+  "links": {
+    "self": "layouts/cafe-hero-ticket.json",
+    "prompt": "prompts/cafe-hero-ticket.md",
+    "promptShort": "prompts/cafe-hero-ticket.short.md"
+  }
+}

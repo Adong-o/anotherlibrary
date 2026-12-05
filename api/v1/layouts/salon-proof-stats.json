@@ -1,0 +1,78 @@
+{
+  "id": "salon-proof-stats",
+  "name": "Numbers on a patterned band",
+  "family": "salon",
+  "category": "Salons and spas",
+  "group": "business",
+  "blurb": "Four big numbers on a solid accent band with the shop's own pattern faint behind them, each rising in turn under a growing rule. Made for salons and spas.",
+  "tags": [
+    "stats",
+    "numbers",
+    "band",
+    "pattern",
+    "motion",
+    "salon"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "salon-nav-bar",
+    "salon-nav-center",
+    "salon-hero-marquee",
+    "salon-hero-stamp",
+    "salon-hero-ticket",
+    "salon-hero-curtain",
+    "salon-hero-collage",
+    "salon-hero-status",
+    "salon-hero-stripes",
+    "salon-menu-ledger",
+    "salon-menu-picker",
+    "salon-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/salon-proof-stats.json",
+    "prompt": "prompts/salon-proof-stats.md",
+    "promptShort": "prompts/salon-proof-stats.short.md"
+  }
+}

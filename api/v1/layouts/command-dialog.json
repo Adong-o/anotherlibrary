@@ -1,0 +1,71 @@
+{
+  "id": "command-dialog",
+  "name": "Search button and dialog",
+  "family": "command",
+  "category": "Command palettes",
+  "group": "components",
+  "blurb": "The usual header pattern: a search-looking button with the command-key hint opens the palette in a native popover dialog with grouped results. Esc and a click outside close it.",
+  "tags": [
+    "palette",
+    "dialog",
+    "popover",
+    "trigger"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "command-basic",
+    "command-shortcuts",
+    "command-preview-pane",
+    "command-nested",
+    "command-ask-ai",
+    "command-recents",
+    "command-workspace-switcher"
+  ],
+  "links": {
+    "self": "layouts/command-dialog.json",
+    "prompt": "prompts/command-dialog.md",
+    "promptShort": "prompts/command-dialog.short.md"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "features-numbered",
+  "name": "Numbered columns",
+  "family": "features",
+  "category": "Features",
+  "group": "marketing",
+  "blurb": "Four short columns, each under a thick rule with a large display numeral, a title and a sentence. Editorial and quiet; four columns on desktop, two on tablets, one on phones.",
+  "tags": [
+    "numbered",
+    "columns",
+    "editorial",
+    "minimal"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "features-grid",
+    "features-alternating",
+    "features-bento",
+    "features-sticky-list",
+    "features-tabs-showcase",
+    "features-photo-cards",
+    "features-checklist-card",
+    "features-flanking-phone",
+    "features-divider-list"
+  ],
+  "links": {
+    "self": "layouts/features-numbered.json",
+    "prompt": "prompts/features-numbered.md",
+    "promptShort": "prompts/features-numbered.short.md"
+  }
+}

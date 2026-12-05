@@ -1,0 +1,72 @@
+{
+  "id": "pricing-three-plain",
+  "name": "Three plans, middle highlighted",
+  "family": "pricing",
+  "category": "Pricing",
+  "group": "marketing",
+  "blurb": "Three equal plan cards without a billing toggle. The middle plan is filled with the accent tint, lifted and badged Most popular; each card has a price, a promise, one button and an inclusion list.",
+  "tags": [
+    "tiers",
+    "highlighted",
+    "cards",
+    "simple"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pricing-tiers-toggle",
+    "pricing-single-plan",
+    "pricing-four-tiers",
+    "pricing-compare-table",
+    "pricing-usage-steps",
+    "pricing-rows",
+    "pricing-service-packages",
+    "pricing-with-faq"
+  ],
+  "links": {
+    "self": "layouts/pricing-three-plain.json",
+    "prompt": "prompts/pricing-three-plain.md",
+    "promptShort": "prompts/pricing-three-plain.short.md"
+  }
+}

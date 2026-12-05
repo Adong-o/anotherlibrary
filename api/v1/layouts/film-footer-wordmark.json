@@ -1,0 +1,78 @@
+{
+  "id": "film-footer-wordmark",
+  "name": "Footer with a giant wordmark",
+  "family": "film",
+  "category": "Film and video studios",
+  "group": "business",
+  "blurb": "Contact, hours and links in tidy columns above the shop's name set as a huge wordmark that rises into view and bleeds off the bottom edge. Made for film and video studios.",
+  "tags": [
+    "footer",
+    "wordmark",
+    "columns",
+    "type",
+    "motion",
+    "film"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "film-nav-bar",
+    "film-nav-center",
+    "film-hero-marquee",
+    "film-hero-stamp",
+    "film-hero-ticket",
+    "film-hero-curtain",
+    "film-hero-collage",
+    "film-hero-status",
+    "film-hero-stripes",
+    "film-menu-ledger",
+    "film-menu-picker",
+    "film-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/film-footer-wordmark.json",
+    "prompt": "prompts/film-footer-wordmark.md",
+    "promptShort": "prompts/film-footer-wordmark.short.md"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "cards-media-row",
+  "name": "Media row card",
+  "family": "cards",
+  "category": "Cards",
+  "group": "components",
+  "blurb": "A horizontal card with a square photograph on the left and a kicker, title, excerpt and read-more link on the right. It stacks the photograph on top below 36em and keeps one tap target.",
+  "tags": [
+    "horizontal",
+    "media-object",
+    "article",
+    "photo"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cards-product",
+    "cards-profile-cover",
+    "cards-article-vertical",
+    "cards-photo-overlay",
+    "cards-event",
+    "cards-listing",
+    "cards-recipe",
+    "cards-course",
+    "cards-team-member",
+    "cards-feature-link"
+  ],
+  "links": {
+    "self": "layouts/cards-media-row.json",
+    "prompt": "prompts/cards-media-row.md",
+    "promptShort": "prompts/cards-media-row.short.md"
+  }
+}

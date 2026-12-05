@@ -1,0 +1,71 @@
+{
+  "id": "buttons-variants",
+  "name": "Variants and sizes",
+  "family": "buttons",
+  "category": "Buttons and links",
+  "group": "components",
+  "blurb": "Five button variants (primary, secondary, soft, ghost and danger), each in small, default and large, laid out as a labeled specimen board that wraps cleanly on phones.",
+  "tags": [
+    "variants",
+    "sizes",
+    "specimen"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "buttons-icons",
+    "buttons-states",
+    "buttons-groups",
+    "buttons-sign-in",
+    "buttons-cta-pairs",
+    "buttons-floating",
+    "buttons-toggle",
+    "buttons-links"
+  ],
+  "links": {
+    "self": "layouts/buttons-variants.json",
+    "prompt": "prompts/buttons-variants.md",
+    "promptShort": "prompts/buttons-variants.short.md"
+  }
+}

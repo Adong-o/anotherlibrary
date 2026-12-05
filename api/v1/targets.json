@@ -1,0 +1,65 @@
+[
+  {
+    "id": "html",
+    "name": "HTML + CSS + JS",
+    "short": "HTML",
+    "kind": "web",
+    "available": true
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "short": "React",
+    "kind": "web",
+    "available": true
+  },
+  {
+    "id": "nextjs",
+    "name": "Next.js",
+    "short": "Next.js",
+    "kind": "web",
+    "available": true
+  },
+  {
+    "id": "svelte",
+    "name": "Svelte",
+    "short": "Svelte",
+    "kind": "web",
+    "available": true
+  },
+  {
+    "id": "php",
+    "name": "PHP",
+    "short": "PHP",
+    "kind": "web",
+    "available": true
+  },
+  {
+    "id": "rust",
+    "name": "Rust (Leptos)",
+    "short": "Rust",
+    "kind": "web",
+    "available": true
+  },
+  {
+    "id": "wc",
+    "name": "Native (Web Components)",
+    "short": "Native",
+    "kind": "web",
+    "available": true
+  },
+  {
+    "id": "reactnative",
+    "name": "React Native",
+    "short": "React Native",
+    "kind": "app",
+    "available": false
+  },
+  {
+    "id": "flutter",
+    "name": "Flutter",
+    "short": "Flutter",
+    "kind": "app",
+    "available": false
+  }
+]

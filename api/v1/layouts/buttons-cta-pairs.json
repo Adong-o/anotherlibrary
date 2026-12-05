@@ -1,0 +1,71 @@
+{
+  "id": "buttons-cta-pairs",
+  "name": "Call-to-action pairs",
+  "family": "buttons",
+  "category": "Buttons and links",
+  "group": "components",
+  "blurb": "Three ways to pair a primary and a secondary action: side by side with a reassurance line, stacked full width for phones, and a button with a quiet text link.",
+  "tags": [
+    "cta",
+    "pairs",
+    "layouts"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "buttons-variants",
+    "buttons-icons",
+    "buttons-states",
+    "buttons-groups",
+    "buttons-sign-in",
+    "buttons-floating",
+    "buttons-toggle",
+    "buttons-links"
+  ],
+  "links": {
+    "self": "layouts/buttons-cta-pairs.json",
+    "prompt": "prompts/buttons-cta-pairs.md",
+    "promptShort": "prompts/buttons-cta-pairs.short.md"
+  }
+}

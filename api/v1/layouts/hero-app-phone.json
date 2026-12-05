@@ -1,0 +1,75 @@
+{
+  "id": "hero-app-phone",
+  "name": "App with phone",
+  "family": "hero",
+  "category": "Hero sections",
+  "group": "marketing",
+  "blurb": "An app pitch with download buttons and a rating line beside a phone screen on a tinted panel, with two floating notes about growth and activity. For mobile app websites.",
+  "tags": [
+    "app",
+    "phone",
+    "download",
+    "mobile"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "hero-centered",
+    "hero-split-photo",
+    "hero-photo-full",
+    "hero-editorial-type",
+    "hero-search",
+    "hero-waitlist-card",
+    "hero-product-tabs",
+    "hero-video",
+    "hero-bento",
+    "hero-collage",
+    "hero-developer"
+  ],
+  "links": {
+    "self": "layouts/hero-app-phone.json",
+    "prompt": "prompts/hero-app-phone.md",
+    "promptShort": "prompts/hero-app-phone.short.md"
+  }
+}

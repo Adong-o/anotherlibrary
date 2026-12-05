@@ -1,0 +1,72 @@
+{
+  "id": "codeui-request-response",
+  "name": "Request and response pair",
+  "family": "codeui",
+  "category": "Code blocks and terminals",
+  "group": "components",
+  "blurb": "A request and its response side by side: a fetch call on the left, the JSON result with a status badge on the right. The panes stack on phones and sit in two columns from tablet width, each scrolling on its own.",
+  "tags": [
+    "api",
+    "request",
+    "response",
+    "split"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "codeui-code-block",
+    "codeui-terminal",
+    "codeui-install-tabs",
+    "codeui-diff",
+    "codeui-file-tabs",
+    "codeui-api-response",
+    "codeui-quick-commands",
+    "codeui-error-trace"
+  ],
+  "links": {
+    "self": "layouts/codeui-request-response.json",
+    "prompt": "prompts/codeui-request-response.md",
+    "promptShort": "prompts/codeui-request-response.short.md"
+  }
+}

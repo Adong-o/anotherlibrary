@@ -1,0 +1,78 @@
+{
+  "id": "club-cta-marquee",
+  "name": "Giant marquee call to action",
+  "family": "club",
+  "category": "Clubs and community groups",
+  "group": "business",
+  "blurb": "A dark band where the booking line scrolls huge in solid and outlined type, with a short pitch and two buttons sitting under it. Made for clubs and community groups.",
+  "tags": [
+    "cta",
+    "marquee",
+    "type",
+    "dark",
+    "motion",
+    "club"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "club-nav-bar",
+    "club-nav-center",
+    "club-hero-marquee",
+    "club-hero-stamp",
+    "club-hero-ticket",
+    "club-hero-curtain",
+    "club-hero-collage",
+    "club-hero-status",
+    "club-hero-stripes",
+    "club-menu-ledger",
+    "club-menu-picker",
+    "club-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/club-cta-marquee.json",
+    "prompt": "prompts/club-cta-marquee.md",
+    "promptShort": "prompts/club-cta-marquee.short.md"
+  }
+}

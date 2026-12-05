@@ -1,0 +1,71 @@
+{
+  "id": "drawers-comments",
+  "name": "Comments panel",
+  "family": "drawers",
+  "category": "Drawers and sheets",
+  "group": "components",
+  "blurb": "A comments drawer for a document: a thread of three replies with avatars and times, a Resolve button and a composer pinned at the bottom with a text area and Comment button.",
+  "tags": [
+    "drawer",
+    "comments",
+    "thread",
+    "composer"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "drawers-details-right",
+    "drawers-nav-left",
+    "drawers-cart",
+    "drawers-filters",
+    "drawers-notifications",
+    "drawers-settings",
+    "drawers-bottom-share"
+  ],
+  "links": {
+    "self": "layouts/drawers-comments.json",
+    "prompt": "prompts/drawers-comments.md",
+    "promptShort": "prompts/drawers-comments.short.md"
+  }
+}

@@ -1,0 +1,46 @@
+// Drives the in-page editor in a real browser: select, type over words, remove an icon, select a photo.
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import puppeteer from 'puppeteer-core';
+import '../tools/prebuild.mjs';
+import { stubPhotos } from '../tools/stubs.mjs';
+const { build, previewDoc } = await import('../src/engine/index.mjs');
+const b = build('construction-hero-split', { key: 'plain-light', copy: 'sample', mark: true });
+const file = path.join(os.tmpdir(), 'al-editor-test.html');
+fs.writeFileSync(file, previewDoc(b, { editor: true, fontsHref: 'file://' + path.resolve('assets/fonts/fonts.css') }));
+const browser = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: true, args: ['--no-sandbox', '--allow-file-access-from-files'] });
+const page = await browser.newPage(); await stubPhotos(page);
+await page.setViewport({ width: 1280, height: 800 });
+await page.evaluateOnNewDocument(() => { window.__msgs = []; addEventListener('message', (e) => { if (e.data && e.data.al === 'edit') window.__msgs.push(e.data); }); });
+await page.goto('file://' + file, { waitUntil: 'load' });
+const msgs = async () => { await new Promise((r) => setTimeout(r, 120)); return page.evaluate(() => window.__msgs.splice(0)); };
+let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) fails++; };
+const center = async (sel) => page.evaluate((s) => { const r = document.querySelector(s).getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + Math.min(r.height / 2, 14) }; }, sel);
+
+let c = await center('h1[data-e]'); await page.mouse.click(c.x, c.y);
+let m = (await msgs()).filter((x) => x.op === 'select').pop();
+ok(m && m.kind === 'text' && m.label === 'Heading' && /^r\./.test(m.key), 'click selects the heading: ' + JSON.stringify(m && { k: m.kind, key: m.key }));
+await page.mouse.click(c.x, c.y);
+ok(await page.evaluate(() => !!document.querySelector('[data-al-et]')), 'second click starts text editing');
+await page.keyboard.type('Hello builders');
+m = (await msgs()).filter((x) => x.op === 'text').pop();
+ok(m && m.value === 'Hello builders' && /:t0$/.test(m.key), 'typing reports the new words: ' + JSON.stringify(m && m.value));
+await page.keyboard.press('Enter');
+ok(await page.evaluate(() => !document.querySelector('[data-al-et]') && document.querySelector('h1').textContent === 'Hello builders'), 'Enter ends editing and leaves plain text');
+c = await center('svg[data-e]'); await page.mouse.click(c.x, c.y);
+m = (await msgs()).filter((x) => x.op === 'select').pop();
+ok(m && m.kind === 'icon', 'click selects an icon: ' + (m && m.kind));
+const before = await page.evaluate(() => document.querySelectorAll('svg[data-e]').length);
+await page.keyboard.press('Delete');
+m = (await msgs()).filter((x) => x.op === 'remove').pop();
+ok(m && (await page.evaluate(() => document.querySelectorAll('svg[data-e]').length)) === before - 1, 'Delete removes the icon and reports it: ' + (m && m.key));
+c = await center('figure[data-e]'); await page.mouse.click(c.x, c.y);
+m = (await msgs()).filter((x) => x.op === 'select').pop();
+ok(m && m.kind === 'photo' && typeof m.alt === 'string', 'click selects a photo: ' + (m && m.kind));
+await page.keyboard.down('Alt'); await page.keyboard.press('ArrowUp'); await page.keyboard.up('Alt');
+m = (await msgs()).filter((x) => x.op === 'select').pop();
+ok(m && m.kind !== 'photo', 'Alt+Up selects the parent: ' + (m && m.label));
+await browser.close();
+if (fails) { console.log(fails + ' failing'); process.exit(1); }
+console.log('editor ok');

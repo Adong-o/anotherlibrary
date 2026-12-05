@@ -1,0 +1,78 @@
+{
+  "id": "florist-faq-two",
+  "name": "Questions with a contact card",
+  "family": "florist",
+  "category": "Florists and gift shops",
+  "group": "business",
+  "blurb": "Four plain answers in an accordion beside a card with the phone number, email and the time we usually reply. Made for florists and gift shops.",
+  "tags": [
+    "faq",
+    "accordion",
+    "contact",
+    "details",
+    "motion",
+    "florist"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "florist-nav-bar",
+    "florist-nav-center",
+    "florist-hero-marquee",
+    "florist-hero-stamp",
+    "florist-hero-ticket",
+    "florist-hero-curtain",
+    "florist-hero-collage",
+    "florist-hero-status",
+    "florist-hero-stripes",
+    "florist-menu-ledger",
+    "florist-menu-picker",
+    "florist-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/florist-faq-two.json",
+    "prompt": "prompts/florist-faq-two.md",
+    "promptShort": "prompts/florist-faq-two.short.md"
+  }
+}

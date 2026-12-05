@@ -1,0 +1,70 @@
+{
+  "id": "shop-subscribe-plan",
+  "name": "Subscribe and save picker",
+  "family": "shop-subscribe",
+  "category": "Subscription boxes",
+  "group": "commerce",
+  "blurb": "A product photograph beside a one-time or subscribe choice. Pick subscribe and a frequency row opens, the price drops by fifteen percent, the button changes to match and the next delivery date follows the frequency, all without a script.",
+  "tags": [
+    "subscribe",
+    "subscription",
+    "plan",
+    "frequency",
+    "price",
+    "radio",
+    "save",
+    "interactive",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "shop-subscribe-ticket"
+  ],
+  "links": {
+    "self": "layouts/shop-subscribe-plan.json",
+    "prompt": "prompts/shop-subscribe-plan.md",
+    "promptShort": "prompts/shop-subscribe-plan.short.md"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "hero-editorial-type",
+  "name": "Editorial type",
+  "family": "hero",
+  "category": "Hero sections",
+  "group": "marketing",
+  "blurb": "An oversized headline set across the full width in the style display font, with a thin meta row of intro, a short link list and one action under a strong rule. No imagery.",
+  "tags": [
+    "typographic",
+    "editorial",
+    "no-image",
+    "minimal"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "hero-centered",
+    "hero-split-photo",
+    "hero-photo-full",
+    "hero-search",
+    "hero-waitlist-card",
+    "hero-product-tabs",
+    "hero-app-phone",
+    "hero-video",
+    "hero-bento",
+    "hero-collage",
+    "hero-developer"
+  ],
+  "links": {
+    "self": "layouts/hero-editorial-type.json",
+    "prompt": "prompts/hero-editorial-type.md",
+    "promptShort": "prompts/hero-editorial-type.short.md"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "forms-onboarding-checklist",
+  "name": "Onboarding checklist",
+  "family": "forms",
+  "category": "Forms and inputs",
+  "group": "components",
+  "blurb": "A setup checklist of five tasks with custom checkboxes, an Open link on each and a segmented progress bar. CSS counters count the ticked tasks live, so the summary updates without a script.",
+  "tags": [
+    "checklist",
+    "onboarding",
+    "progress",
+    "counter"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "forms-wizard-steps",
+    "forms-profile-settings",
+    "forms-checkout-details",
+    "forms-survey-scale",
+    "forms-inline-edit",
+    "forms-feedback-faces",
+    "forms-booking-request"
+  ],
+  "links": {
+    "self": "layouts/forms-onboarding-checklist.json",
+    "prompt": "prompts/forms-onboarding-checklist.md",
+    "promptShort": "prompts/forms-onboarding-checklist.short.md"
+  }
+}

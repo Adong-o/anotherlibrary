@@ -1,0 +1,78 @@
+{
+  "id": "winery-hero-status",
+  "name": "Editorial with live status",
+  "family": "winery",
+  "category": "Wineries and vineyards",
+  "group": "business",
+  "blurb": "A giant editorial headline with an open-now chip, then a letterboxed photo that drifts slowly under a row of numbers. Made for wineries and vineyards.",
+  "tags": [
+    "hero",
+    "editorial",
+    "status",
+    "letterbox",
+    "motion",
+    "winery"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "winery-nav-bar",
+    "winery-nav-center",
+    "winery-hero-marquee",
+    "winery-hero-stamp",
+    "winery-hero-ticket",
+    "winery-hero-curtain",
+    "winery-hero-collage",
+    "winery-hero-stripes",
+    "winery-menu-ledger",
+    "winery-menu-picker",
+    "winery-menu-cards",
+    "winery-menu-board"
+  ],
+  "links": {
+    "self": "layouts/winery-hero-status.json",
+    "prompt": "prompts/winery-hero-status.md",
+    "promptShort": "prompts/winery-hero-status.short.md"
+  }
+}

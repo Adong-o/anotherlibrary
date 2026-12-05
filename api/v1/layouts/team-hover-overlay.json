@@ -1,0 +1,69 @@
+{
+  "id": "team-hover-overlay",
+  "name": "Photo cards with hover links",
+  "family": "team",
+  "category": "Team",
+  "group": "marketing",
+  "blurb": "Four portrait cards with name and role over a soft scrim; email and website links appear on hover or keyboard focus. On touch screens the links are always visible.",
+  "tags": [
+    "overlay",
+    "hover",
+    "photo",
+    "social"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "team-portrait-grid",
+    "team-circles",
+    "team-leadership",
+    "team-directory-rows",
+    "team-hiring-split"
+  ],
+  "links": {
+    "self": "layouts/team-hover-overlay.json",
+    "prompt": "prompts/team-hover-overlay.md",
+    "promptShort": "prompts/team-hover-overlay.short.md"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "drawers-cart",
+  "name": "Shopping cart drawer",
+  "family": "drawers",
+  "category": "Drawers and sheets",
+  "group": "components",
+  "blurb": "A cart drawer: a free-shipping progress bar, three items with photo thumbnails, variant text, a quantity field and price, then a pinned footer with the subtotal, Checkout and Continue shopping.",
+  "tags": [
+    "drawer",
+    "cart",
+    "shop",
+    "photo"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "drawers-details-right",
+    "drawers-nav-left",
+    "drawers-filters",
+    "drawers-notifications",
+    "drawers-settings",
+    "drawers-comments",
+    "drawers-bottom-share"
+  ],
+  "links": {
+    "self": "layouts/drawers-cart.json",
+    "prompt": "prompts/drawers-cart.md",
+    "promptShort": "prompts/drawers-cart.short.md"
+  }
+}

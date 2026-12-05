@@ -1,0 +1,67 @@
+{
+  "id": "integrations-category-tabs",
+  "name": "Categories with connect cards",
+  "family": "integrations",
+  "category": "Integrations",
+  "group": "marketing",
+  "blurb": "Four category tabs (communication, storage, finance, analytics) each revealing three app cards with a one-line benefit and a Connect button. CSS-only, keyboard friendly; tabs scroll on narrow screens.",
+  "tags": [
+    "tabs",
+    "categories",
+    "cards",
+    "radio"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "integrations-logo-grid",
+    "integrations-hub",
+    "integrations-directory"
+  ],
+  "links": {
+    "self": "layouts/integrations-category-tabs.json",
+    "prompt": "prompts/integrations-category-tabs.md",
+    "promptShort": "prompts/integrations-category-tabs.short.md"
+  }
+}

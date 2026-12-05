@@ -1,0 +1,68 @@
+{
+  "id": "footer-centered",
+  "name": "Centered stack",
+  "family": "footer",
+  "category": "Footers",
+  "group": "marketing",
+  "blurb": "Everything on the centre line: brand, a one-sentence promise, a wrapping link row, icon links and the legal line: simple, symmetrical and easy to theme.",
+  "tags": [
+    "centered",
+    "symmetrical",
+    "icons"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "footer-columns",
+    "footer-minimal",
+    "footer-newsletter",
+    "footer-wordmark",
+    "footer-theme-switch"
+  ],
+  "links": {
+    "self": "layouts/footer-centered.json",
+    "prompt": "prompts/footer-centered.md",
+    "promptShort": "prompts/footer-centered.short.md"
+  }
+}

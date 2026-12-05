@@ -1,0 +1,67 @@
+{
+  "id": "services-photo-cards",
+  "name": "Service cards with photos",
+  "family": "services",
+  "category": "Services",
+  "group": "marketing",
+  "blurb": "Three services as photo cards with a title, a short description, a from-price line and an enquire link. Real photographs of the work make an offering easy to picture.",
+  "tags": [
+    "cards",
+    "photo",
+    "pricing-from",
+    "three-up"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "services-numbered-list",
+    "services-package-tiers",
+    "services-accordion-contact"
+  ],
+  "links": {
+    "self": "layouts/services-photo-cards.json",
+    "prompt": "prompts/services-photo-cards.md",
+    "promptShort": "prompts/services-photo-cards.short.md"
+  }
+}

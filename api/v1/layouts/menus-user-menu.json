@@ -1,0 +1,68 @@
+{
+  "id": "menus-user-menu",
+  "name": "Account menu",
+  "family": "menus",
+  "category": "Menus and dropdowns",
+  "group": "components",
+  "blurb": "An avatar button in a top bar that opens an account panel: portrait, name and email, profile, billing and settings links, a help link and a sign out action.",
+  "tags": [
+    "account",
+    "avatar",
+    "topbar"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "menus-dropdown-actions",
+    "menus-context-menu",
+    "menus-select",
+    "menus-view-options",
+    "menus-flyout"
+  ],
+  "links": {
+    "self": "layouts/menus-user-menu.json",
+    "prompt": "prompts/menus-user-menu.md",
+    "promptShort": "prompts/menus-user-menu.short.md"
+  }
+}

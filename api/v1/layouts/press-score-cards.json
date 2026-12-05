@@ -1,0 +1,67 @@
+{
+  "id": "press-score-cards",
+  "name": "Review score cards",
+  "family": "press",
+  "category": "Press and awards",
+  "group": "marketing",
+  "blurb": "Three cards that show an average score, five stars, the review site and the number of reviews. Quick, scannable credibility drawn from places visitors already trust.",
+  "tags": [
+    "ratings",
+    "scores",
+    "stars",
+    "cards"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "press-quote-columns",
+    "press-award-badges",
+    "press-news-list"
+  ],
+  "links": {
+    "self": "layouts/press-score-cards.json",
+    "prompt": "prompts/press-score-cards.md",
+    "promptShort": "prompts/press-score-cards.short.md"
+  }
+}

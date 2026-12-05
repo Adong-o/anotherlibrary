@@ -1,0 +1,78 @@
+{
+  "id": "winery-visit-strip",
+  "name": "Three facts strip",
+  "family": "winery",
+  "category": "Wineries and vineyards",
+  "group": "business",
+  "blurb": "A slim band of three facts with icon tiles: opening hours, address and phone, each lifting slightly as the page loads. Made for wineries and vineyards.",
+  "tags": [
+    "visit",
+    "hours",
+    "strip",
+    "contact",
+    "compact",
+    "winery"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "winery-nav-bar",
+    "winery-nav-center",
+    "winery-hero-marquee",
+    "winery-hero-stamp",
+    "winery-hero-ticket",
+    "winery-hero-curtain",
+    "winery-hero-collage",
+    "winery-hero-status",
+    "winery-hero-stripes",
+    "winery-menu-ledger",
+    "winery-menu-picker",
+    "winery-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/winery-visit-strip.json",
+    "prompt": "prompts/winery-visit-strip.md",
+    "promptShort": "prompts/winery-visit-strip.short.md"
+  }
+}

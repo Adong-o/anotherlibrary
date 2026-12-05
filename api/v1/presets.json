@@ -1,0 +1,1798 @@
+[
+  {
+    "id": "saas",
+    "name": "SaaS product",
+    "kind": "web",
+    "blurb": "Hero, proof, features, pricing and FAQ for a software product.",
+    "industry": "",
+    "sections": [
+      "nav",
+      "hero",
+      "logos",
+      "features",
+      "steps",
+      "stats",
+      "pricing",
+      "testimonials",
+      "faq",
+      "cta",
+      "footer"
+    ],
+    "brands": [
+      "Lumen",
+      "Northwind",
+      "Pathlight",
+      "Quill",
+      "Fathom",
+      "Brightside",
+      "Tessera",
+      "Meridian"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "ai",
+    "name": "AI product",
+    "kind": "web",
+    "blurb": "Product-led page with a bento of capabilities, agents and answers with sources.",
+    "industry": "ai",
+    "sections": [
+      "nav",
+      "hero",
+      "logos",
+      "bento",
+      "features",
+      "steps",
+      "pricing",
+      "faq",
+      "cta",
+      "footer"
+    ],
+    "brands": [
+      "Synapse",
+      "Cortex",
+      "Nimbus",
+      "Halcyon",
+      "Mosaic",
+      "Relay"
+    ],
+    "ready": 10
+  },
+  {
+    "id": "devtool",
+    "name": "Developer tool",
+    "kind": "web",
+    "blurb": "Code first: install terminal, request and response, SDKs, changelog and status.",
+    "industry": "devtool",
+    "sections": [
+      "nav",
+      "hero",
+      "logos",
+      "developers",
+      "features",
+      "integrations",
+      "pricing",
+      "faq",
+      "cta",
+      "footer"
+    ],
+    "brands": [
+      "Forge",
+      "Kiln",
+      "Ledger",
+      "Packet",
+      "Rivet",
+      "Stack"
+    ],
+    "ready": 10
+  },
+  {
+    "id": "fintech",
+    "name": "Fintech or bank",
+    "kind": "web",
+    "blurb": "Accounts, cards and payments: figures, pricing, proof and a calm, trustworthy page.",
+    "industry": "fintech",
+    "sections": [
+      "nav",
+      "hero",
+      "logos",
+      "features",
+      "stats",
+      "pricing",
+      "testimonials",
+      "faq",
+      "cta",
+      "footer"
+    ],
+    "brands": [
+      "Ledgerly",
+      "Penny",
+      "Vault",
+      "Harbor",
+      "Keystone",
+      "Tally"
+    ],
+    "ready": 10
+  },
+  {
+    "id": "appsite",
+    "name": "Mobile app website",
+    "kind": "web",
+    "blurb": "Screens, features, reviews and download buttons.",
+    "industry": "",
+    "sections": [
+      "appsite-nav",
+      "appsite",
+      "appsite-screens",
+      "appsite-features",
+      "appsite-reviews",
+      "appsite-download",
+      "appsite-faq",
+      "appsite-footer"
+    ],
+    "brands": [
+      "Tempo",
+      "Orbit",
+      "Pocketful",
+      "Nudge"
+    ],
+    "ready": 8
+  },
+  {
+    "id": "portfolio",
+    "name": "Portfolio",
+    "kind": "web",
+    "blurb": "A whole personal site: hero, selected work, about, skills, process, reviews and a contact brief.",
+    "industry": "portfolio",
+    "sections": [
+      "portfolio:nav",
+      "portfolio:hero",
+      "portfolio:gallery",
+      "portfolio:about",
+      "portfolio:skills",
+      "portfolio:process",
+      "portfolio:proof",
+      "portfolio:contact",
+      "portfolio:footer"
+    ],
+    "brands": [
+      "Mara Ellis",
+      "Jon Okafor",
+      "Sana Velez",
+      "Theo Brandt",
+      "Lina Park"
+    ],
+    "ready": 9
+  },
+  {
+    "id": "bio",
+    "name": "Link in bio",
+    "kind": "web",
+    "blurb": "One page of links for a social profile: photo, name, buttons and a line about booking.",
+    "industry": "portfolio",
+    "sections": [
+      "portfolio:bio"
+    ],
+    "brands": [
+      "Mara Ellis",
+      "Jon Okafor",
+      "Sana Velez",
+      "Theo Brandt",
+      "Lina Park"
+    ],
+    "ready": 1
+  },
+  {
+    "id": "resume",
+    "name": "Online resume",
+    "kind": "web",
+    "blurb": "A one page resume that prints well: roles, skills, languages and how to reach you.",
+    "industry": "portfolio",
+    "sections": [
+      "portfolio:resume"
+    ],
+    "brands": [
+      "Mara Ellis",
+      "Jon Okafor",
+      "Sana Velez",
+      "Theo Brandt",
+      "Lina Park"
+    ],
+    "ready": 1
+  },
+  {
+    "id": "shop",
+    "name": "Online shop",
+    "kind": "web",
+    "blurb": "Collections, product grid, offers and reviews.",
+    "industry": "",
+    "sections": [
+      "shop-nav",
+      "shop",
+      "shop-collections",
+      "shop-grid",
+      "shop-product",
+      "shop-offers",
+      "shop-reviews",
+      "shop-subscribe",
+      "shop-help",
+      "shop-cart",
+      "shop-footer"
+    ],
+    "brands": [
+      "Hearth & Co",
+      "Parcel",
+      "Wren Goods",
+      "Fieldnote",
+      "Loom Supply"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-conference",
+    "name": "Conference",
+    "kind": "web",
+    "blurb": "A whole conference site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "conference",
+    "sections": [
+      "conference:nav",
+      "conference:hero",
+      "conference:team",
+      "conference:agenda",
+      "conference:services",
+      "conference:proof",
+      "conference:book",
+      "conference:visit",
+      "conference:faq",
+      "conference:cta",
+      "conference:footer"
+    ],
+    "brands": [
+      "Offsite 26",
+      "Signal Summit",
+      "Craft Week",
+      "Open Forum",
+      "Northlight",
+      "Makers Day"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-festival",
+    "name": "Festival",
+    "kind": "web",
+    "blurb": "A whole festival site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "festival",
+    "sections": [
+      "festival:nav",
+      "festival:hero",
+      "festival:services",
+      "festival:team",
+      "festival:gallery",
+      "festival:proof",
+      "festival:book",
+      "festival:visit",
+      "festival:faq",
+      "festival:cta",
+      "festival:footer"
+    ],
+    "brands": [
+      "Wandering Pines Festival",
+      "Valley Sound",
+      "Fieldlight",
+      "Open Sky Weekend",
+      "Harvest Moon"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-barber",
+    "name": "Barbershop",
+    "kind": "web",
+    "blurb": "A whole barbershop site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "barber",
+    "sections": [
+      "barber:nav",
+      "barber:hero",
+      "barber:services",
+      "barber:team",
+      "barber:gallery",
+      "barber:proof",
+      "barber:book",
+      "barber:visit",
+      "barber:faq",
+      "barber:cta",
+      "barber:footer"
+    ],
+    "brands": [
+      "Kingsway Barbers",
+      "The Brass Chair",
+      "Fade & Blade",
+      "Old Town Barber Co",
+      "Corner Cut"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-salon",
+    "name": "Hair salon",
+    "kind": "web",
+    "blurb": "A whole hair salon site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "salon",
+    "sections": [
+      "salon:nav",
+      "salon:hero",
+      "salon:services",
+      "salon:team",
+      "salon:gallery",
+      "salon:proof",
+      "salon:book",
+      "salon:visit",
+      "salon:faq",
+      "salon:cta",
+      "salon:footer"
+    ],
+    "brands": [
+      "Maison Hair",
+      "Studio Ember",
+      "Willow & Comb",
+      "The Daylight Salon",
+      "Ivory Room"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-tattoo",
+    "name": "Tattoo studio",
+    "kind": "web",
+    "blurb": "A whole tattoo studio site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "tattoo",
+    "sections": [
+      "tattoo:nav",
+      "tattoo:hero",
+      "tattoo:services",
+      "tattoo:team",
+      "tattoo:gallery",
+      "tattoo:proof",
+      "tattoo:book",
+      "tattoo:visit",
+      "tattoo:faq",
+      "tattoo:cta",
+      "tattoo:footer"
+    ],
+    "brands": [
+      "Black Lantern Tattoo",
+      "Needle & Thread",
+      "Iron Moth Studio",
+      "Quiet Ink",
+      "Saint Marrow"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-wellness",
+    "name": "Spa and wellness",
+    "kind": "web",
+    "blurb": "A whole spa and wellness site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "spa",
+    "sections": [
+      "wellness:nav",
+      "wellness:hero",
+      "wellness:services",
+      "wellness:team",
+      "wellness:gallery",
+      "wellness:proof",
+      "wellness:book",
+      "wellness:visit",
+      "wellness:faq",
+      "wellness:cta",
+      "wellness:footer"
+    ],
+    "brands": [
+      "Stillwater Spa",
+      "The Quiet Hour",
+      "Ember & Oak Wellness",
+      "Soft Landing",
+      "Haven Day Spa"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-yoga",
+    "name": "Yoga studio",
+    "kind": "web",
+    "blurb": "A whole yoga studio site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "yoga",
+    "sections": [
+      "yoga:nav",
+      "yoga:hero",
+      "yoga:services",
+      "yoga:team",
+      "yoga:gallery",
+      "yoga:proof",
+      "yoga:book",
+      "yoga:visit",
+      "yoga:faq",
+      "yoga:cta",
+      "yoga:footer"
+    ],
+    "brands": [
+      "Breathe Studio",
+      "Still Point Yoga",
+      "Mat & Moon",
+      "The Light Room",
+      "Flow & Form"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-gym",
+    "name": "Gym",
+    "kind": "web",
+    "blurb": "A whole gym site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "fitness",
+    "sections": [
+      "gym:nav",
+      "gym:hero",
+      "gym:services",
+      "gym:team",
+      "gym:gallery",
+      "gym:proof",
+      "gym:book",
+      "gym:visit",
+      "gym:faq",
+      "gym:cta",
+      "gym:footer"
+    ],
+    "brands": [
+      "Ironworks",
+      "Forge Fitness",
+      "Stride Club",
+      "Basecamp Strength",
+      "Pulse Lab"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-vet",
+    "name": "Vet clinic",
+    "kind": "web",
+    "blurb": "A whole vet clinic site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "vet",
+    "sections": [
+      "vet:nav",
+      "vet:hero",
+      "vet:services",
+      "vet:team",
+      "vet:gallery",
+      "vet:proof",
+      "vet:book",
+      "vet:visit",
+      "vet:faq",
+      "vet:cta",
+      "vet:footer"
+    ],
+    "brands": [
+      "Pawprint Vets",
+      "Maple Lane Veterinary",
+      "Gentle Paws Clinic",
+      "Harbour Vets",
+      "Tailwind Animal Care"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-cafe",
+    "name": "Cafe",
+    "kind": "web",
+    "blurb": "A whole cafe site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "cafe",
+    "sections": [
+      "cafe:nav",
+      "cafe:hero",
+      "cafe:services",
+      "cafe:team",
+      "cafe:gallery",
+      "cafe:proof",
+      "cafe:book",
+      "cafe:visit",
+      "cafe:faq",
+      "cafe:cta",
+      "cafe:footer"
+    ],
+    "brands": [
+      "Common Ground Coffee",
+      "Marlow Cafe",
+      "Tamp & Pour",
+      "Southlight Roasters",
+      "Bean Street"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-bakery",
+    "name": "Bakery",
+    "kind": "web",
+    "blurb": "A whole bakery site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "bakery",
+    "sections": [
+      "bakery:nav",
+      "bakery:hero",
+      "bakery:services",
+      "bakery:team",
+      "bakery:gallery",
+      "bakery:proof",
+      "bakery:book",
+      "bakery:visit",
+      "bakery:faq",
+      "bakery:cta",
+      "bakery:footer"
+    ],
+    "brands": [
+      "Crumb & Co",
+      "Saltwhistle Bakery",
+      "Little Oven",
+      "Rye & Rise",
+      "Flour Street Bakehouse"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-restaurant",
+    "name": "Restaurant",
+    "kind": "web",
+    "blurb": "A whole restaurant site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "restaurant",
+    "sections": [
+      "restaurant:nav",
+      "restaurant:hero",
+      "restaurant:services",
+      "restaurant:team",
+      "restaurant:gallery",
+      "restaurant:proof",
+      "restaurant:book",
+      "restaurant:visit",
+      "restaurant:faq",
+      "restaurant:cta",
+      "restaurant:footer"
+    ],
+    "brands": [
+      "Olive & Ash",
+      "Cinder Kitchen",
+      "The Salt Room",
+      "Basil Street",
+      "Ember Table"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-bar",
+    "name": "Bar or brewery",
+    "kind": "web",
+    "blurb": "A whole bar or brewery site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "bar",
+    "sections": [
+      "bar:nav",
+      "bar:hero",
+      "bar:services",
+      "bar:team",
+      "bar:gallery",
+      "bar:proof",
+      "bar:book",
+      "bar:visit",
+      "bar:faq",
+      "bar:cta",
+      "bar:footer"
+    ],
+    "brands": [
+      "The Velvet Hour",
+      "Copper & Rye",
+      "Last Orders",
+      "Nightjar Bar",
+      "The Drift"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-winery",
+    "name": "Winery",
+    "kind": "web",
+    "blurb": "A whole winery site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "winery",
+    "sections": [
+      "winery:nav",
+      "winery:hero",
+      "winery:services",
+      "winery:team",
+      "winery:gallery",
+      "winery:proof",
+      "winery:book",
+      "winery:visit",
+      "winery:faq",
+      "winery:cta",
+      "winery:footer"
+    ],
+    "brands": [
+      "Hillside Cellars",
+      "Oakridge Vineyard",
+      "Little Vine Wine Co",
+      "Stonebrook Estate",
+      "The Long Row"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-farm",
+    "name": "Farm shop",
+    "kind": "web",
+    "blurb": "A whole farm shop site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "farm",
+    "sections": [
+      "farm:nav",
+      "farm:hero",
+      "farm:services",
+      "farm:team",
+      "farm:gallery",
+      "farm:proof",
+      "farm:book",
+      "farm:visit",
+      "farm:faq",
+      "farm:cta",
+      "farm:footer"
+    ],
+    "brands": [
+      "Fieldgate Farm",
+      "Hollow Oak Growers",
+      "Greenmeadow Farm Shop",
+      "Bramble Hill",
+      "The Little Plot"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-clinic",
+    "name": "Clinic",
+    "kind": "web",
+    "blurb": "A whole clinic site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "clinic",
+    "sections": [
+      "clinic:nav",
+      "clinic:hero",
+      "clinic:services",
+      "clinic:team",
+      "clinic:gallery",
+      "clinic:proof",
+      "clinic:book",
+      "clinic:visit",
+      "clinic:faq",
+      "clinic:cta",
+      "clinic:footer"
+    ],
+    "brands": [
+      "Fernhill Clinic",
+      "Clearwater Health",
+      "Meadow Practice",
+      "Oak Street Surgery",
+      "Riverside Family Care"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-dental",
+    "name": "Dentist",
+    "kind": "web",
+    "blurb": "A whole dentist site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "dental",
+    "sections": [
+      "dental:nav",
+      "dental:hero",
+      "dental:services",
+      "dental:team",
+      "dental:gallery",
+      "dental:proof",
+      "dental:book",
+      "dental:visit",
+      "dental:faq",
+      "dental:cta",
+      "dental:footer"
+    ],
+    "brands": [
+      "Oakley Dental",
+      "Brightside Dentistry",
+      "Whitepine Dental Care",
+      "Gentle Smile Studio",
+      "Harbour Dental"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-law",
+    "name": "Law firm",
+    "kind": "web",
+    "blurb": "A whole law firm site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "law",
+    "sections": [
+      "law:nav",
+      "law:hero",
+      "law:services",
+      "law:team",
+      "law:gallery",
+      "law:proof",
+      "law:book",
+      "law:visit",
+      "law:faq",
+      "law:cta",
+      "law:footer"
+    ],
+    "brands": [
+      "Harwood & Reid",
+      "Ndegwa Law",
+      "Whitcombe Solicitors",
+      "Oakwell Legal",
+      "Barker & Finch"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-accounting",
+    "name": "Accountant",
+    "kind": "web",
+    "blurb": "A whole accountant site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "accounting",
+    "sections": [
+      "accounting:nav",
+      "accounting:hero",
+      "accounting:services",
+      "accounting:team",
+      "accounting:gallery",
+      "accounting:proof",
+      "accounting:book",
+      "accounting:visit",
+      "accounting:faq",
+      "accounting:cta",
+      "accounting:footer"
+    ],
+    "brands": [
+      "Ledgerline Accountants",
+      "Plainfigures",
+      "Brightbooks",
+      "Marsh & Co",
+      "Tidy Tax"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-auto",
+    "name": "Auto repair",
+    "kind": "web",
+    "blurb": "A whole auto repair site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "auto",
+    "sections": [
+      "auto:nav",
+      "auto:hero",
+      "auto:services",
+      "auto:team",
+      "auto:gallery",
+      "auto:proof",
+      "auto:book",
+      "auto:visit",
+      "auto:faq",
+      "auto:cta",
+      "auto:footer"
+    ],
+    "brands": [
+      "Redline Motors",
+      "Northside Garage",
+      "Wrench & Co",
+      "The Tune Shop",
+      "Torque Auto Care"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-cleaning",
+    "name": "Cleaning service",
+    "kind": "web",
+    "blurb": "A whole cleaning service site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "cleaning",
+    "sections": [
+      "cleaning:nav",
+      "cleaning:hero",
+      "cleaning:services",
+      "cleaning:team",
+      "cleaning:gallery",
+      "cleaning:proof",
+      "cleaning:book",
+      "cleaning:visit",
+      "cleaning:faq",
+      "cleaning:cta",
+      "cleaning:footer"
+    ],
+    "brands": [
+      "Brightside Cleaning",
+      "Fresh Start Cleaners",
+      "Tidy Nest",
+      "Pure & Simple",
+      "Spotless Co"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-trades",
+    "name": "Plumber or electrician",
+    "kind": "web",
+    "blurb": "A whole plumber or electrician site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "trades",
+    "sections": [
+      "trades:nav",
+      "trades:hero",
+      "trades:services",
+      "trades:team",
+      "trades:gallery",
+      "trades:proof",
+      "trades:book",
+      "trades:visit",
+      "trades:faq",
+      "trades:cta",
+      "trades:footer"
+    ],
+    "brands": [
+      "Pipeline Plumbing",
+      "Sparkline Electrical",
+      "Flowright Services",
+      "Voltage & Pipe",
+      "Tradeline Home Services"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-agency",
+    "name": "Creative agency",
+    "kind": "web",
+    "blurb": "A whole creative agency site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "agency",
+    "sections": [
+      "agency:nav",
+      "agency:hero",
+      "agency:services",
+      "agency:team",
+      "agency:gallery",
+      "agency:proof",
+      "agency:book",
+      "agency:visit",
+      "agency:faq",
+      "agency:cta",
+      "agency:footer"
+    ],
+    "brands": [
+      "Atelier North",
+      "Field & Form",
+      "Kindred Studio",
+      "Common Room",
+      "Plainview"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-photography",
+    "name": "Photographer",
+    "kind": "web",
+    "blurb": "A whole photographer site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "photography",
+    "sections": [
+      "photography:nav",
+      "photography:hero",
+      "photography:services",
+      "photography:team",
+      "photography:gallery",
+      "photography:proof",
+      "photography:book",
+      "photography:visit",
+      "photography:faq",
+      "photography:cta",
+      "photography:footer"
+    ],
+    "brands": [
+      "Nadia Kimani Photography",
+      "Halflight Studio",
+      "Quiet Frame",
+      "Golden Hour Co",
+      "Field Notes Photo"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-school",
+    "name": "School or nursery",
+    "kind": "web",
+    "blurb": "A whole school or nursery site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "school",
+    "sections": [
+      "school:nav",
+      "school:hero",
+      "school:services",
+      "school:team",
+      "school:gallery",
+      "school:proof",
+      "school:book",
+      "school:visit",
+      "school:faq",
+      "school:cta",
+      "school:footer"
+    ],
+    "brands": [
+      "Little Acorns Nursery",
+      "Sunrise Early Years",
+      "Pebble Preschool",
+      "The Garden Room",
+      "Bright Beginnings"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-nonprofit",
+    "name": "Nonprofit",
+    "kind": "web",
+    "blurb": "A whole nonprofit site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "nonprofit",
+    "sections": [
+      "nonprofit:nav",
+      "nonprofit:hero",
+      "nonprofit:services",
+      "nonprofit:team",
+      "nonprofit:gallery",
+      "nonprofit:proof",
+      "nonprofit:book",
+      "nonprofit:visit",
+      "nonprofit:faq",
+      "nonprofit:cta",
+      "nonprofit:footer"
+    ],
+    "brands": [
+      "Common Ground",
+      "Open Hands",
+      "Seedling Trust",
+      "Riverwatch",
+      "Neighbours Together"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-wedding",
+    "name": "Wedding planner",
+    "kind": "web",
+    "blurb": "A whole wedding planner site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "wedding",
+    "sections": [
+      "wedding:nav",
+      "wedding:hero",
+      "wedding:services",
+      "wedding:team",
+      "wedding:gallery",
+      "wedding:proof",
+      "wedding:book",
+      "wedding:visit",
+      "wedding:faq",
+      "wedding:cta",
+      "wedding:footer"
+    ],
+    "brands": [
+      "Willowbrook Weddings",
+      "The Garden Barn",
+      "Evergreen Events",
+      "Ivory & Fern",
+      "Saltmarsh Estate"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-florist",
+    "name": "Florist",
+    "kind": "web",
+    "blurb": "A whole florist site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "florist",
+    "sections": [
+      "florist:nav",
+      "florist:hero",
+      "florist:services",
+      "florist:team",
+      "florist:gallery",
+      "florist:proof",
+      "florist:book",
+      "florist:visit",
+      "florist:faq",
+      "florist:cta",
+      "florist:footer"
+    ],
+    "brands": [
+      "Wildfield Flowers",
+      "Petal & Stem",
+      "Marigold Studio",
+      "Blossom Street",
+      "The Flower Room"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-jewelry",
+    "name": "Jeweler",
+    "kind": "web",
+    "blurb": "A whole jeweler site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "jewelry",
+    "sections": [
+      "jewelry:nav",
+      "jewelry:hero",
+      "jewelry:services",
+      "jewelry:team",
+      "jewelry:gallery",
+      "jewelry:proof",
+      "jewelry:book",
+      "jewelry:visit",
+      "jewelry:faq",
+      "jewelry:cta",
+      "jewelry:footer"
+    ],
+    "brands": [
+      "Ember & Gold",
+      "Little Anvil Jewellery",
+      "Moonstone Studio",
+      "Atelier Pearl",
+      "Fable Jewellers"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-museum",
+    "name": "Museum or gallery",
+    "kind": "web",
+    "blurb": "A whole museum or gallery site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "gallery",
+    "sections": [
+      "museum:nav",
+      "museum:hero",
+      "museum:services",
+      "museum:team",
+      "museum:gallery",
+      "museum:proof",
+      "museum:book",
+      "museum:visit",
+      "museum:faq",
+      "museum:cta",
+      "museum:footer"
+    ],
+    "brands": [
+      "Hollow Gallery",
+      "Northlight Art Space",
+      "The Print Room",
+      "Blue Hour Gallery",
+      "Common Wall"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-craft",
+    "name": "Pottery and craft studio",
+    "kind": "web",
+    "blurb": "A whole pottery and craft studio site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "craft",
+    "sections": [
+      "craft:nav",
+      "craft:hero",
+      "craft:services",
+      "craft:team",
+      "craft:gallery",
+      "craft:proof",
+      "craft:book",
+      "craft:visit",
+      "craft:faq",
+      "craft:cta",
+      "craft:footer"
+    ],
+    "brands": [
+      "Kiln & Clay",
+      "Wheelhouse Pottery",
+      "Ash & Slip",
+      "Little Kiln Studio",
+      "Hearth Ceramics"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-bookshop",
+    "name": "Bookshop",
+    "kind": "web",
+    "blurb": "A whole bookshop site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "bookstore",
+    "sections": [
+      "bookshop:nav",
+      "bookshop:hero",
+      "bookshop:services",
+      "bookshop:team",
+      "bookshop:gallery",
+      "bookshop:proof",
+      "bookshop:book",
+      "bookshop:visit",
+      "bookshop:faq",
+      "bookshop:cta",
+      "bookshop:footer"
+    ],
+    "brands": [
+      "Folio & Fern",
+      "The Open Page",
+      "Hollow Books",
+      "Second Chapter",
+      "Margin Bookshop"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-outdoor",
+    "name": "Safari and outdoors",
+    "kind": "web",
+    "blurb": "A whole safari and outdoors site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "safari",
+    "sections": [
+      "outdoor:nav",
+      "outdoor:hero",
+      "outdoor:services",
+      "outdoor:team",
+      "outdoor:gallery",
+      "outdoor:proof",
+      "outdoor:book",
+      "outdoor:visit",
+      "outdoor:faq",
+      "outdoor:cta",
+      "outdoor:footer"
+    ],
+    "brands": [
+      "Acacia Trails",
+      "Mara Wild Co",
+      "Rift Valley Safaris",
+      "Baobab Camps",
+      "Savannah Slow Travel"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-travel",
+    "name": "Travel agency",
+    "kind": "web",
+    "blurb": "A whole travel agency site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "travel",
+    "sections": [
+      "travel:nav",
+      "travel:hero",
+      "travel:services",
+      "travel:team",
+      "travel:gallery",
+      "travel:proof",
+      "travel:book",
+      "travel:visit",
+      "travel:faq",
+      "travel:cta",
+      "travel:footer"
+    ],
+    "brands": [
+      "Slow Roads Travel",
+      "Waypoint Journeys",
+      "Meridian Trips",
+      "Kindred Escapes",
+      "North & South Tours"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-hospitality",
+    "name": "Hotel",
+    "kind": "web",
+    "blurb": "A whole hotel site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "hotel",
+    "sections": [
+      "hospitality:nav",
+      "hospitality:hero",
+      "hospitality:services",
+      "hospitality:team",
+      "hospitality:gallery",
+      "hospitality:proof",
+      "hospitality:book",
+      "hospitality:visit",
+      "hospitality:faq",
+      "hospitality:cta",
+      "hospitality:footer"
+    ],
+    "brands": [
+      "Harbour House",
+      "The Juniper Hotel",
+      "Stillwater Inn",
+      "Casa Alba",
+      "The Linden Rooms"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-music",
+    "name": "Band or musician",
+    "kind": "web",
+    "blurb": "A whole band or musician site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "music",
+    "sections": [
+      "music:nav",
+      "music:hero",
+      "music:services",
+      "music:team",
+      "music:gallery",
+      "music:proof",
+      "music:book",
+      "music:visit",
+      "music:faq",
+      "music:cta",
+      "music:footer"
+    ],
+    "brands": [
+      "The Foundry Room",
+      "Night Owl Live",
+      "Echo Hall",
+      "Redbrick Venue",
+      "The Stage Door"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-realestate",
+    "name": "Estate agent",
+    "kind": "web",
+    "blurb": "A whole estate agent site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "realestate",
+    "sections": [
+      "realestate:nav",
+      "realestate:hero",
+      "realestate:listings",
+      "realestate:services",
+      "realestate:team",
+      "realestate:proof",
+      "realestate:gallery",
+      "realestate:book",
+      "realestate:visit",
+      "realestate:faq",
+      "realestate:cta",
+      "realestate:footer"
+    ],
+    "brands": [
+      "Harlow & Finch",
+      "Northgate Homes",
+      "Oakwell Estates",
+      "Stonebridge Lettings",
+      "Fairview Property"
+    ],
+    "ready": 12
+  },
+  {
+    "id": "kit-architecture",
+    "name": "Architecture studio",
+    "kind": "web",
+    "blurb": "A whole architecture studio site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "architecture",
+    "sections": [
+      "architecture:nav",
+      "architecture:hero",
+      "architecture:services",
+      "architecture:team",
+      "architecture:gallery",
+      "architecture:proof",
+      "architecture:book",
+      "architecture:visit",
+      "architecture:faq",
+      "architecture:cta",
+      "architecture:footer"
+    ],
+    "brands": [
+      "Studio Moreau",
+      "Meier Njoroge",
+      "Lantern Architects",
+      "North Light Design",
+      "Plan & Section"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-consulting",
+    "name": "Consultancy",
+    "kind": "web",
+    "blurb": "A whole consultancy site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "consulting",
+    "sections": [
+      "consulting:nav",
+      "consulting:hero",
+      "consulting:services",
+      "consulting:team",
+      "consulting:gallery",
+      "consulting:proof",
+      "consulting:book",
+      "consulting:visit",
+      "consulting:faq",
+      "consulting:cta",
+      "consulting:footer"
+    ],
+    "brands": [
+      "Larsen & Mwangi",
+      "Northfield Advisory",
+      "Plainspoken Partners",
+      "Halvorsen Group",
+      "Clarity Works"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-insurance",
+    "name": "Insurance broker",
+    "kind": "web",
+    "blurb": "A whole insurance broker site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "insurance",
+    "sections": [
+      "insurance:nav",
+      "insurance:hero",
+      "insurance:services",
+      "insurance:team",
+      "insurance:gallery",
+      "insurance:proof",
+      "insurance:book",
+      "insurance:visit",
+      "insurance:faq",
+      "insurance:cta",
+      "insurance:footer"
+    ],
+    "brands": [
+      "Barrett & Moss",
+      "Safeharbour Insurance",
+      "Redwood Cover",
+      "Northgate Brokers",
+      "Lantern Protect"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-tutoring",
+    "name": "Tutoring academy",
+    "kind": "web",
+    "blurb": "A whole tutoring academy site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "tutoring",
+    "sections": [
+      "tutoring:nav",
+      "tutoring:hero",
+      "tutoring:services",
+      "tutoring:team",
+      "tutoring:gallery",
+      "tutoring:proof",
+      "tutoring:book",
+      "tutoring:visit",
+      "tutoring:faq",
+      "tutoring:cta",
+      "tutoring:footer"
+    ],
+    "brands": [
+      "Brightpath Tutors",
+      "The Study Room",
+      "Oakfield Academy",
+      "Bridge Learning",
+      "Sparrow Tuition"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-pharmacy",
+    "name": "Pharmacy",
+    "kind": "web",
+    "blurb": "A whole pharmacy site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "pharmacy",
+    "sections": [
+      "pharmacy:nav",
+      "pharmacy:hero",
+      "pharmacy:services",
+      "pharmacy:team",
+      "pharmacy:gallery",
+      "pharmacy:proof",
+      "pharmacy:book",
+      "pharmacy:visit",
+      "pharmacy:faq",
+      "pharmacy:cta",
+      "pharmacy:footer"
+    ],
+    "brands": [
+      "Greenway Pharmacy",
+      "Oakfield Chemist",
+      "Riverside Pharmacy",
+      "Kingsway Health",
+      "Elm Street Pharmacy"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-seniors",
+    "name": "Care home",
+    "kind": "web",
+    "blurb": "A whole care home site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "seniors",
+    "sections": [
+      "seniors:nav",
+      "seniors:hero",
+      "seniors:services",
+      "seniors:team",
+      "seniors:gallery",
+      "seniors:proof",
+      "seniors:book",
+      "seniors:visit",
+      "seniors:faq",
+      "seniors:cta",
+      "seniors:footer"
+    ],
+    "brands": [
+      "Elmwood House",
+      "The Willows Care",
+      "Kestrel Court",
+      "Rosebank Lodge",
+      "Meadowview Care"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-sports",
+    "name": "Sports club",
+    "kind": "web",
+    "blurb": "A whole sports club site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "sports",
+    "sections": [
+      "sports:nav",
+      "sports:hero",
+      "sports:services",
+      "sports:team",
+      "sports:gallery",
+      "sports:proof",
+      "sports:book",
+      "sports:visit",
+      "sports:faq",
+      "sports:cta",
+      "sports:footer"
+    ],
+    "brands": [
+      "Riverside FC",
+      "Northgate Athletic",
+      "Oakwell United",
+      "Kingsbridge Town",
+      "Eastfield Rovers"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-club",
+    "name": "Community club",
+    "kind": "web",
+    "blurb": "A whole community club site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "club",
+    "sections": [
+      "club:nav",
+      "club:hero",
+      "club:services",
+      "club:team",
+      "club:gallery",
+      "club:proof",
+      "club:book",
+      "club:visit",
+      "club:faq",
+      "club:cta",
+      "club:footer"
+    ],
+    "brands": [
+      "Elmfield Society",
+      "The Thursday Club",
+      "Oakwell Community Group",
+      "Riverside Friends",
+      "Hilltop Society"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-venue",
+    "name": "Venue or coworking space",
+    "kind": "web",
+    "blurb": "A whole venue or coworking space site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "venue",
+    "sections": [
+      "venue:nav",
+      "venue:hero",
+      "venue:services",
+      "venue:team",
+      "venue:gallery",
+      "venue:proof",
+      "venue:book",
+      "venue:visit",
+      "venue:faq",
+      "venue:cta",
+      "venue:footer"
+    ],
+    "brands": [
+      "The Foundry",
+      "Northlight Rooms",
+      "Hub & Hall",
+      "Parkside Workspace",
+      "Atlas Venues"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-film",
+    "name": "Film studio",
+    "kind": "web",
+    "blurb": "A whole film studio site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "film",
+    "sections": [
+      "film:nav",
+      "film:hero",
+      "film:services",
+      "film:team",
+      "film:gallery",
+      "film:proof",
+      "film:book",
+      "film:visit",
+      "film:faq",
+      "film:cta",
+      "film:footer"
+    ],
+    "brands": [
+      "Saltmarsh Films",
+      "Northlight Pictures",
+      "Ember & Oak",
+      "Fieldnote Studio",
+      "Second Take"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-logistics",
+    "name": "Freight and delivery",
+    "kind": "web",
+    "blurb": "A whole freight and delivery site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "logistics",
+    "sections": [
+      "logistics:nav",
+      "logistics:hero",
+      "logistics:services",
+      "logistics:team",
+      "logistics:gallery",
+      "logistics:proof",
+      "logistics:book",
+      "logistics:visit",
+      "logistics:faq",
+      "logistics:cta",
+      "logistics:footer"
+    ],
+    "brands": [
+      "Northway Freight",
+      "Fleetline Couriers",
+      "Harbour Haulage",
+      "Swiftload",
+      "Redstone Logistics"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-energy",
+    "name": "Solar installer",
+    "kind": "web",
+    "blurb": "A whole solar installer site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "solar",
+    "sections": [
+      "energy:nav",
+      "energy:hero",
+      "energy:services",
+      "energy:team",
+      "energy:gallery",
+      "energy:proof",
+      "energy:book",
+      "energy:visit",
+      "energy:faq",
+      "energy:cta",
+      "energy:footer"
+    ],
+    "brands": [
+      "Sunfield Energy",
+      "Brightroof Solar",
+      "Northlight Power",
+      "Evergreen Installs",
+      "Halcyon Energy"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "kit-university",
+    "name": "University",
+    "kind": "web",
+    "blurb": "A whole university site with its own copy, photographs and pattern: hero, services, team, gallery, reviews, booking, map and questions.",
+    "industry": "university",
+    "sections": [
+      "university:nav",
+      "university:hero",
+      "university:services",
+      "university:team",
+      "university:gallery",
+      "university:proof",
+      "university:book",
+      "university:visit",
+      "university:faq",
+      "university:cta",
+      "university:footer"
+    ],
+    "brands": [
+      "Eastfield University",
+      "Northgate College",
+      "Oakwell Institute",
+      "Riverside University",
+      "Hartwell College"
+    ],
+    "ready": 11
+  },
+  {
+    "id": "blank",
+    "name": "Blank page",
+    "kind": "web",
+    "blurb": "Start empty and pick every section yourself.",
+    "industry": "",
+    "sections": [],
+    "brands": [
+      "My site"
+    ],
+    "ready": 0
+  },
+  {
+    "id": "fitness-app",
+    "name": "Fitness app",
+    "kind": "app",
+    "blurb": "Workouts, running, habits and sleep.",
+    "industry": "",
+    "sections": [
+      "mobile-fitness",
+      "mobile-running",
+      "mobile-habits",
+      "mobile-sleep",
+      "mobile-health"
+    ],
+    "brands": [
+      "Stride",
+      "Pulse",
+      "Kinetic"
+    ],
+    "ready": 0
+  },
+  {
+    "id": "money-app",
+    "name": "Money app",
+    "kind": "app",
+    "blurb": "Balances, payments, cards and crypto.",
+    "industry": "",
+    "sections": [
+      "mobile-finance",
+      "mobile-payroll",
+      "mobile-crypto",
+      "mobile-insurance"
+    ],
+    "brands": [
+      "Ledgerly",
+      "Penny",
+      "Vault"
+    ],
+    "ready": 0
+  },
+  {
+    "id": "food-app",
+    "name": "Food and delivery",
+    "kind": "app",
+    "blurb": "Browse, order and track.",
+    "industry": "",
+    "sections": [
+      "mobile-food",
+      "mobile-recipes",
+      "mobile-grocery",
+      "mobile-parcels"
+    ],
+    "brands": [
+      "Basil",
+      "Crumb",
+      "Plated"
+    ],
+    "ready": 0
+  },
+  {
+    "id": "travel-app",
+    "name": "Travel app",
+    "kind": "app",
+    "blurb": "Trips, flights, stays and transit.",
+    "industry": "",
+    "sections": [
+      "mobile-travel",
+      "mobile-flights",
+      "mobile-booking",
+      "mobile-transit"
+    ],
+    "brands": [
+      "Wayfare",
+      "Roam",
+      "Tidewater"
+    ],
+    "ready": 0
+  },
+  {
+    "id": "social-app",
+    "name": "Social and chat",
+    "kind": "app",
+    "blurb": "Feed, chat, dating and events.",
+    "industry": "",
+    "sections": [
+      "mobile-social",
+      "mobile-chat",
+      "mobile-events",
+      "mobile-dating"
+    ],
+    "brands": [
+      "Circle",
+      "Hello",
+      "Gather"
+    ],
+    "ready": 0
+  },
+  {
+    "id": "media-app",
+    "name": "Music and media",
+    "kind": "app",
+    "blurb": "Listen, watch, read and play.",
+    "industry": "",
+    "sections": [
+      "mobile-music",
+      "mobile-media",
+      "mobile-podcast",
+      "mobile-books"
+    ],
+    "brands": [
+      "Tempo",
+      "Reel",
+      "Marginalia"
+    ],
+    "ready": 0
+  },
+  {
+    "id": "work-app",
+    "name": "Work and notes",
+    "kind": "app",
+    "blurb": "Tasks, notes, files and team.",
+    "industry": "",
+    "sections": [
+      "mobile-work",
+      "mobile-notes",
+      "mobile-files",
+      "mobile-team"
+    ],
+    "brands": [
+      "Plot",
+      "Foldr",
+      "Tandem"
+    ],
+    "ready": 0
+  },
+  {
+    "id": "home-app",
+    "name": "Smart home and cars",
+    "kind": "app",
+    "blurb": "Devices, energy, EV charging and security.",
+    "industry": "",
+    "sections": [
+      "mobile-smarthome",
+      "mobile-ev",
+      "mobile-security",
+      "mobile-weather"
+    ],
+    "brands": [
+      "Casa",
+      "Volt",
+      "Hearth"
+    ],
+    "ready": 0
+  }
+]

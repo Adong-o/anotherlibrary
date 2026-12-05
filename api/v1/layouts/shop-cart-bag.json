@@ -1,0 +1,69 @@
+{
+  "id": "shop-cart-bag",
+  "name": "Shopping bag with live totals",
+  "family": "shop-cart",
+  "category": "Carts and mini carts",
+  "group": "commerce",
+  "blurb": "Three lines in a bag with a quantity menu and a Remove link that turns into Undo. Each line total, the item count and the order total update as you change them, and when everything is removed a friendly empty message takes over.",
+  "tags": [
+    "cart",
+    "bag",
+    "checkout",
+    "quantity",
+    "remove",
+    "totals",
+    "counters",
+    "summary",
+    "interactive",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [],
+  "links": {
+    "self": "layouts/shop-cart-bag.json",
+    "prompt": "prompts/shop-cart-bag.md",
+    "promptShort": "prompts/shop-cart-bag.short.md"
+  }
+}

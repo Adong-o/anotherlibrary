@@ -1,0 +1,68 @@
+{
+  "id": "about-statement",
+  "name": "Big statement with numbers",
+  "family": "about",
+  "category": "About and story",
+  "group": "marketing",
+  "blurb": "One sentence of company purpose set in large display type with a few key words in the accent color, followed by a row of three numbers. A confident opener for the about page.",
+  "tags": [
+    "statement",
+    "large-type",
+    "mission",
+    "stats"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "about-story-split",
+    "about-value-cards",
+    "about-founder-letter",
+    "about-photo-collage"
+  ],
+  "links": {
+    "self": "layouts/about-statement.json",
+    "prompt": "prompts/about-statement.md",
+    "promptShort": "prompts/about-statement.short.md"
+  }
+}

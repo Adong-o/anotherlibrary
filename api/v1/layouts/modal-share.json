@@ -1,0 +1,74 @@
+{
+  "id": "modal-share",
+  "name": "Share dialog",
+  "family": "modal",
+  "category": "Modals and drawers",
+  "group": "components",
+  "blurb": "A share dialog: a selectable link field with an access select, a people list with a role select per person, an invite-by-email row and a Done button. The link selects in one click.",
+  "tags": [
+    "dialog",
+    "share",
+    "people",
+    "permissions"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "modal-confirm",
+    "modal-form-create",
+    "modal-upgrade",
+    "modal-lightbox",
+    "modal-delete-typed",
+    "modal-preferences",
+    "modal-tour",
+    "modal-success",
+    "modal-subscribe-split",
+    "modal-action-sheet"
+  ],
+  "links": {
+    "self": "layouts/modal-share.json",
+    "prompt": "prompts/modal-share.md",
+    "promptShort": "prompts/modal-share.short.md"
+  }
+}

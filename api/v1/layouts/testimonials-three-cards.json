@@ -1,0 +1,71 @@
+{
+  "id": "testimonials-three-cards",
+  "name": "Three quote cards",
+  "family": "testimonials",
+  "category": "Testimonials",
+  "group": "marketing",
+  "blurb": "A calm trio of equal cards, each with a five-star line, the quote, and the person with a real portrait and role. Reads in one glance; one column on phones.",
+  "tags": [
+    "cards",
+    "grid",
+    "stars",
+    "avatars"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "testimonials-big-quote",
+    "testimonials-masonry",
+    "testimonials-marquee",
+    "testimonials-video",
+    "testimonials-carousel",
+    "testimonials-rating-list",
+    "testimonials-metric-strip"
+  ],
+  "links": {
+    "self": "layouts/testimonials-three-cards.json",
+    "prompt": "prompts/testimonials-three-cards.md",
+    "promptShort": "prompts/testimonials-three-cards.short.md"
+  }
+}

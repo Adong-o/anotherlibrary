@@ -1,0 +1,78 @@
+{
+  "id": "logistics-quote-calc",
+  "name": "Instant quote calculator",
+  "family": "logistics",
+  "category": "Logistics and freight",
+  "group": "business",
+  "blurb": "Choose the job, when you need it and any extras and the estimate adds up beside you as you click, with no script; one button sends the request. Made for logistics and freight.",
+  "tags": [
+    "quote",
+    "calculator",
+    "estimate",
+    "form",
+    "motion",
+    "logistics"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "logistics-nav-bar",
+    "logistics-nav-center",
+    "logistics-hero-marquee",
+    "logistics-hero-stamp",
+    "logistics-hero-ticket",
+    "logistics-hero-curtain",
+    "logistics-hero-collage",
+    "logistics-hero-status",
+    "logistics-hero-stripes",
+    "logistics-menu-ledger",
+    "logistics-menu-picker",
+    "logistics-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/logistics-quote-calc.json",
+    "prompt": "prompts/logistics-quote-calc.md",
+    "promptShort": "prompts/logistics-quote-calc.short.md"
+  }
+}

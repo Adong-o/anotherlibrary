@@ -1,0 +1,78 @@
+{
+  "id": "farm-menu-cards",
+  "name": "Service cards with lift",
+  "family": "farm",
+  "category": "Farms and local food",
+  "group": "business",
+  "blurb": "Three by two cards with an icon, a short description, price and length; the most booked one is marked, and each card lifts on hover. Made for farms and local food.",
+  "tags": [
+    "services",
+    "cards",
+    "grid",
+    "icons",
+    "motion",
+    "farm"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "farm-nav-bar",
+    "farm-nav-center",
+    "farm-hero-marquee",
+    "farm-hero-stamp",
+    "farm-hero-ticket",
+    "farm-hero-curtain",
+    "farm-hero-collage",
+    "farm-hero-status",
+    "farm-hero-stripes",
+    "farm-menu-ledger",
+    "farm-menu-picker",
+    "farm-menu-board"
+  ],
+  "links": {
+    "self": "layouts/farm-menu-cards.json",
+    "prompt": "prompts/farm-menu-cards.md",
+    "promptShort": "prompts/farm-menu-cards.short.md"
+  }
+}

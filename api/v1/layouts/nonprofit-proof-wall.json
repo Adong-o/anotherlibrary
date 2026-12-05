@@ -1,0 +1,78 @@
+{
+  "id": "nonprofit-proof-wall",
+  "name": "Rating and a wall of quotes",
+  "family": "nonprofit",
+  "category": "Nonprofits and charities",
+  "group": "business",
+  "blurb": "A large rating with stars and the review count above three quote cards at staggered heights that bob gently. Made for nonprofits and charities.",
+  "tags": [
+    "reviews",
+    "rating",
+    "quotes",
+    "cards",
+    "motion",
+    "nonprofit"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "nonprofit-nav-bar",
+    "nonprofit-nav-center",
+    "nonprofit-hero-marquee",
+    "nonprofit-hero-stamp",
+    "nonprofit-hero-ticket",
+    "nonprofit-hero-curtain",
+    "nonprofit-hero-collage",
+    "nonprofit-hero-status",
+    "nonprofit-hero-stripes",
+    "nonprofit-menu-ledger",
+    "nonprofit-menu-picker",
+    "nonprofit-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/nonprofit-proof-wall.json",
+    "prompt": "prompts/nonprofit-proof-wall.md",
+    "promptShort": "prompts/nonprofit-proof-wall.short.md"
+  }
+}

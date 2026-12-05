@@ -1,0 +1,72 @@
+{
+  "id": "ranges-marks",
+  "name": "Slider with tick marks",
+  "family": "ranges",
+  "category": "Range sliders",
+  "group": "components",
+  "blurb": "A budget slider that snaps to five marks, with a tick and a label under each one. The handle moves in whole steps, so the value always lines up with a label. Tick labels stay readable at 320 pixels.",
+  "tags": [
+    "slider",
+    "marks",
+    "steps",
+    "budget"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "ranges-volume",
+    "ranges-classic",
+    "ranges-stepped-plan",
+    "ranges-dual-price",
+    "ranges-mixer",
+    "ranges-adjust",
+    "ranges-properties",
+    "ranges-risk"
+  ],
+  "links": {
+    "self": "layouts/ranges-marks.json",
+    "prompt": "prompts/ranges-marks.md",
+    "promptShort": "prompts/ranges-marks.short.md"
+  }
+}

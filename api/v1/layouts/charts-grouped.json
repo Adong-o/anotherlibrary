@@ -1,0 +1,76 @@
+{
+  "id": "charts-grouped",
+  "name": "Grouped columns, two periods",
+  "family": "charts",
+  "category": "Charts and graphs",
+  "group": "components",
+  "blurb": "This year against last year by quarter: paired columns with a two pixel gap, an accent for the current period and a lighter tint for the previous one, a legend, a tooltip with both values and a table view.",
+  "tags": [
+    "grouped",
+    "comparison",
+    "legend",
+    "quarters"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "charts-columns",
+    "charts-line-area",
+    "charts-multi-line",
+    "charts-stacked-area",
+    "charts-bars-ranked",
+    "charts-bars-stacked",
+    "charts-donut",
+    "charts-heatmap",
+    "charts-scatter",
+    "charts-gauge",
+    "charts-usage-meters",
+    "charts-bullet-goals"
+  ],
+  "links": {
+    "self": "layouts/charts-grouped.json",
+    "prompt": "prompts/charts-grouped.md",
+    "promptShort": "prompts/charts-grouped.short.md"
+  }
+}

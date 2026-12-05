@@ -1,0 +1,71 @@
+{
+  "id": "forms-checkout-details",
+  "name": "Shipping and payment form",
+  "family": "forms",
+  "category": "Forms and inputs",
+  "group": "components",
+  "blurb": "A checkout form in three fieldsets: contact email, shipping address with country, city and postcode, and card number, expiry and CVC with the right autocomplete hints, then one Pay button.",
+  "tags": [
+    "checkout",
+    "address",
+    "payment",
+    "fieldset"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "forms-wizard-steps",
+    "forms-profile-settings",
+    "forms-survey-scale",
+    "forms-inline-edit",
+    "forms-feedback-faces",
+    "forms-booking-request",
+    "forms-onboarding-checklist"
+  ],
+  "links": {
+    "self": "layouts/forms-checkout-details.json",
+    "prompt": "prompts/forms-checkout-details.md",
+    "promptShort": "prompts/forms-checkout-details.short.md"
+  }
+}

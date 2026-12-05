@@ -1,0 +1,68 @@
+{
+  "id": "footer-theme-switch",
+  "name": "Columns with theme and language",
+  "family": "footer",
+  "category": "Footers",
+  "group": "marketing",
+  "blurb": "Link columns plus a bottom bar that carries the light and dark switch and a language select, for products that let people tune their view.",
+  "tags": [
+    "theme-toggle",
+    "language",
+    "columns"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "footer-columns",
+    "footer-minimal",
+    "footer-newsletter",
+    "footer-wordmark",
+    "footer-centered"
+  ],
+  "links": {
+    "self": "layouts/footer-theme-switch.json",
+    "prompt": "prompts/footer-theme-switch.md",
+    "promptShort": "prompts/footer-theme-switch.short.md"
+  }
+}

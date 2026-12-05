@@ -1,0 +1,71 @@
+{
+  "id": "mapui-place-card",
+  "name": "Map with place card",
+  "family": "mapui",
+  "category": "Map panels",
+  "group": "components",
+  "blurb": "A map with a pin and an open place card above it: a photo, name, star rating, price level and opening hours, with Directions and Call buttons. The card shrinks to fit narrow screens and never leaves the map.",
+  "tags": [
+    "place",
+    "popup",
+    "rating",
+    "directions"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "mapui-store-locator",
+    "mapui-directions",
+    "mapui-delivery-tracker",
+    "mapui-search-overlay",
+    "mapui-listing-map",
+    "mapui-location-card",
+    "mapui-coverage"
+  ],
+  "links": {
+    "self": "layouts/mapui-place-card.json",
+    "prompt": "prompts/mapui-place-card.md",
+    "promptShort": "prompts/mapui-place-card.short.md"
+  }
+}

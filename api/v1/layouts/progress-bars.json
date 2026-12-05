@@ -1,0 +1,68 @@
+{
+  "id": "progress-bars",
+  "name": "Progress bar styles",
+  "family": "progress",
+  "category": "Progress and loaders",
+  "group": "components",
+  "blurb": "Six progress bars: thin, labeled with a percentage, thick with the value inside, striped, a stacked multi-segment storage bar with a legend and an indeterminate loader.",
+  "tags": [
+    "bars",
+    "striped",
+    "segments"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "progress-rings",
+    "progress-usage",
+    "progress-spinners",
+    "progress-goal",
+    "progress-checklist"
+  ],
+  "links": {
+    "self": "layouts/progress-bars.json",
+    "prompt": "prompts/progress-bars.md",
+    "promptShort": "prompts/progress-bars.short.md"
+  }
+}

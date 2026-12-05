@@ -1,0 +1,68 @@
+{
+  "id": "logos-marquee",
+  "name": "Scrolling marquee",
+  "family": "logos",
+  "category": "Logo clouds",
+  "group": "marketing",
+  "blurb": "Eight wordmarks in a single track that scrolls sideways with soft faded edges and pauses on hover when animation is on. Wraps into a tidy centered cluster when still.",
+  "tags": [
+    "marquee",
+    "animated",
+    "full-width",
+    "proof"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "logos-strip",
+    "logos-grid-bordered",
+    "logos-caption-split",
+    "logos-stat-centered"
+  ],
+  "links": {
+    "self": "layouts/logos-marquee.json",
+    "prompt": "prompts/logos-marquee.md",
+    "promptShort": "prompts/logos-marquee.short.md"
+  }
+}

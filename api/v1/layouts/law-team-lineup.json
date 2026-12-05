@@ -1,0 +1,78 @@
+{
+  "id": "law-team-lineup",
+  "name": "Line-up of big names",
+  "family": "law",
+  "category": "Law firms",
+  "group": "business",
+  "blurb": "The team set as huge names in a list; hovering a row slides it over, tints it and pops that person's portrait out beside the name. Made for law firms.",
+  "tags": [
+    "team",
+    "typographic",
+    "hover",
+    "portraits",
+    "motion",
+    "law"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "law-nav-bar",
+    "law-nav-center",
+    "law-hero-marquee",
+    "law-hero-stamp",
+    "law-hero-ticket",
+    "law-hero-curtain",
+    "law-hero-collage",
+    "law-hero-status",
+    "law-hero-stripes",
+    "law-menu-ledger",
+    "law-menu-picker",
+    "law-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/law-team-lineup.json",
+    "prompt": "prompts/law-team-lineup.md",
+    "promptShort": "prompts/law-team-lineup.short.md"
+  }
+}

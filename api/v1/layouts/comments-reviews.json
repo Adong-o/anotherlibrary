@@ -1,0 +1,67 @@
+{
+  "id": "comments-reviews",
+  "name": "Product reviews",
+  "family": "comments",
+  "category": "Comments and threads",
+  "group": "components",
+  "blurb": "Customer reviews with filled star ratings, a verified purchase mark, review photos from real product shots and a helpful yes and no row under each text.",
+  "tags": [
+    "reviews",
+    "stars",
+    "photos"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "comments-thread",
+    "comments-composer",
+    "comments-chat",
+    "comments-activity"
+  ],
+  "links": {
+    "self": "layouts/comments-reviews.json",
+    "prompt": "prompts/comments-reviews.md",
+    "promptShort": "prompts/comments-reviews.short.md"
+  }
+}

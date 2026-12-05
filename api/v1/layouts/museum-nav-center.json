@@ -1,0 +1,78 @@
+{
+  "id": "museum-nav-center",
+  "name": "Centered brand, split links",
+  "family": "museum",
+  "category": "Museums and galleries",
+  "group": "business",
+  "blurb": "The brand sits in the middle with three links on each side and a booking button on the far right; one tidy menu on a phone. Made for museums and galleries.",
+  "tags": [
+    "navigation",
+    "centered",
+    "header",
+    "split",
+    "motion",
+    "museum"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "museum-nav-bar",
+    "museum-hero-marquee",
+    "museum-hero-stamp",
+    "museum-hero-ticket",
+    "museum-hero-curtain",
+    "museum-hero-collage",
+    "museum-hero-status",
+    "museum-hero-stripes",
+    "museum-menu-ledger",
+    "museum-menu-picker",
+    "museum-menu-cards",
+    "museum-menu-board"
+  ],
+  "links": {
+    "self": "layouts/museum-nav-center.json",
+    "prompt": "prompts/museum-nav-center.md",
+    "promptShort": "prompts/museum-nav-center.short.md"
+  }
+}

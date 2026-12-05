@@ -1,0 +1,78 @@
+{
+  "id": "craft-team-lineup",
+  "name": "Line-up of big names",
+  "family": "craft",
+  "category": "Makers, pottery and craft",
+  "group": "business",
+  "blurb": "The team set as huge names in a list; hovering a row slides it over, tints it and pops that person's portrait out beside the name. Made for makers, pottery and craft.",
+  "tags": [
+    "team",
+    "typographic",
+    "hover",
+    "portraits",
+    "motion",
+    "craft"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "craft-nav-bar",
+    "craft-nav-center",
+    "craft-hero-marquee",
+    "craft-hero-stamp",
+    "craft-hero-ticket",
+    "craft-hero-curtain",
+    "craft-hero-collage",
+    "craft-hero-status",
+    "craft-hero-stripes",
+    "craft-menu-ledger",
+    "craft-menu-picker",
+    "craft-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/craft-team-lineup.json",
+    "prompt": "prompts/craft-team-lineup.md",
+    "promptShort": "prompts/craft-team-lineup.short.md"
+  }
+}

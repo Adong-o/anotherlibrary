@@ -1,0 +1,78 @@
+{
+  "id": "museum-menu-picker",
+  "name": "Pick a service, see the detail",
+  "family": "museum",
+  "category": "Museums and galleries",
+  "group": "business",
+  "blurb": "A list of services on one side and a photo, price, length and booking link for the chosen one on the other, switched with no script. Made for museums and galleries.",
+  "tags": [
+    "services",
+    "picker",
+    "radio",
+    "photo",
+    "motion",
+    "museum"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "museum-nav-bar",
+    "museum-nav-center",
+    "museum-hero-marquee",
+    "museum-hero-stamp",
+    "museum-hero-ticket",
+    "museum-hero-curtain",
+    "museum-hero-collage",
+    "museum-hero-status",
+    "museum-hero-stripes",
+    "museum-menu-ledger",
+    "museum-menu-cards",
+    "museum-menu-board"
+  ],
+  "links": {
+    "self": "layouts/museum-menu-picker.json",
+    "prompt": "prompts/museum-menu-picker.md",
+    "promptShort": "prompts/museum-menu-picker.short.md"
+  }
+}

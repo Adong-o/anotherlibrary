@@ -1,0 +1,72 @@
+{
+  "id": "pricing-four-tiers",
+  "name": "Four tiers with enterprise",
+  "family": "pricing",
+  "category": "Pricing",
+  "group": "marketing",
+  "blurb": "Four compact plan cards from Free to Enterprise: a two by two grid on tablets, one row of four on wide screens. The last card shows Custom pricing and a Contact sales button.",
+  "tags": [
+    "tiers",
+    "enterprise",
+    "compact",
+    "four-columns"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pricing-tiers-toggle",
+    "pricing-three-plain",
+    "pricing-single-plan",
+    "pricing-compare-table",
+    "pricing-usage-steps",
+    "pricing-rows",
+    "pricing-service-packages",
+    "pricing-with-faq"
+  ],
+  "links": {
+    "self": "layouts/pricing-four-tiers.json",
+    "prompt": "prompts/pricing-four-tiers.md",
+    "promptShort": "prompts/pricing-four-tiers.short.md"
+  }
+}

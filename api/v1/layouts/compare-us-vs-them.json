@@ -1,0 +1,68 @@
+{
+  "id": "compare-us-vs-them",
+  "name": "Us versus typical tools",
+  "family": "compare",
+  "category": "Comparison",
+  "group": "marketing",
+  "blurb": "A two-column table where our column is tinted and the other is generic, with check and minus marks for six capabilities. Scrolls inside its frame on narrow screens, never the page.",
+  "tags": [
+    "table",
+    "versus",
+    "checks",
+    "highlight"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "compare-before-after-cards",
+    "compare-photo-before-after",
+    "compare-grouped-matrix",
+    "compare-pros-cons"
+  ],
+  "links": {
+    "self": "layouts/compare-us-vs-them.json",
+    "prompt": "prompts/compare-us-vs-them.md",
+    "promptShort": "prompts/compare-us-vs-them.short.md"
+  }
+}

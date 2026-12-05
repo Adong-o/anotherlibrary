@@ -1,0 +1,67 @@
+{
+  "id": "pagination-numbered",
+  "name": "Numbered pages",
+  "family": "pagination",
+  "category": "Pagination and breadcrumbs",
+  "group": "components",
+  "blurb": "The classic page list with previous and next, an ellipsis and a solid current page; on phones the outer numbers fold away and only the neighbours stay.",
+  "tags": [
+    "numbered",
+    "ellipsis",
+    "responsive"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pagination-compact",
+    "pagination-load-more",
+    "pagination-table-footer",
+    "pagination-cards"
+  ],
+  "links": {
+    "self": "layouts/pagination-numbered.json",
+    "prompt": "prompts/pagination-numbered.md",
+    "promptShort": "prompts/pagination-numbered.short.md"
+  }
+}

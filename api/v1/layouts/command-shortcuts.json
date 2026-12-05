@@ -1,0 +1,71 @@
+{
+  "id": "command-shortcuts",
+  "name": "Palette with shortcuts",
+  "family": "command",
+  "category": "Command palettes",
+  "group": "components",
+  "blurb": "A palette where every action shows its keyboard shortcut as key caps on the right: go to pages with two-key sequences, create things with the command key. Built for power users.",
+  "tags": [
+    "palette",
+    "shortcuts",
+    "kbd",
+    "actions"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "command-basic",
+    "command-preview-pane",
+    "command-nested",
+    "command-ask-ai",
+    "command-recents",
+    "command-workspace-switcher",
+    "command-dialog"
+  ],
+  "links": {
+    "self": "layouts/command-shortcuts.json",
+    "prompt": "prompts/command-shortcuts.md",
+    "promptShort": "prompts/command-shortcuts.short.md"
+  }
+}

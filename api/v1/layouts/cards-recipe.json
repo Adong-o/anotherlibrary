@@ -1,0 +1,74 @@
+{
+  "id": "cards-recipe",
+  "name": "Recipe card",
+  "family": "cards",
+  "category": "Cards",
+  "group": "components",
+  "blurb": "A recipe card with a square food photograph, a save heart, title, star rating and three small facts for time, difficulty and calories, ending in a View recipe link.",
+  "tags": [
+    "recipe",
+    "food",
+    "rating",
+    "save"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "cards-product",
+    "cards-profile-cover",
+    "cards-article-vertical",
+    "cards-media-row",
+    "cards-photo-overlay",
+    "cards-event",
+    "cards-listing",
+    "cards-course",
+    "cards-team-member",
+    "cards-feature-link"
+  ],
+  "links": {
+    "self": "layouts/cards-recipe.json",
+    "prompt": "prompts/cards-recipe.md",
+    "promptShort": "prompts/cards-recipe.short.md"
+  }
+}

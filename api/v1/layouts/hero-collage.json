@@ -1,0 +1,75 @@
+{
+  "id": "hero-collage",
+  "name": "Photo collage",
+  "family": "hero",
+  "category": "Hero sections",
+  "group": "marketing",
+  "blurb": "Pitch and actions beside three overlapping photographs placed on a twelve-column grid, each with a thick frame in the page color. A warm, human opening for studios and shops.",
+  "tags": [
+    "collage",
+    "photos",
+    "overlap",
+    "studio"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "hero-centered",
+    "hero-split-photo",
+    "hero-photo-full",
+    "hero-editorial-type",
+    "hero-search",
+    "hero-waitlist-card",
+    "hero-product-tabs",
+    "hero-app-phone",
+    "hero-video",
+    "hero-bento",
+    "hero-developer"
+  ],
+  "links": {
+    "self": "layouts/hero-collage.json",
+    "prompt": "prompts/hero-collage.md",
+    "promptShort": "prompts/hero-collage.short.md"
+  }
+}

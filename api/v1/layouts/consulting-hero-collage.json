@@ -1,0 +1,78 @@
+{
+  "id": "consulting-hero-collage",
+  "name": "Tilted collage with stickers",
+  "family": "consulting",
+  "category": "Consulting",
+  "group": "business",
+  "blurb": "Three tilted photographs pinned like a mood board, with a rating sticker and an open-now chip, beside a confident headline. Made for consulting.",
+  "tags": [
+    "hero",
+    "collage",
+    "stickers",
+    "tilt",
+    "motion",
+    "consulting"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "consulting-nav-bar",
+    "consulting-nav-center",
+    "consulting-hero-marquee",
+    "consulting-hero-stamp",
+    "consulting-hero-ticket",
+    "consulting-hero-curtain",
+    "consulting-hero-status",
+    "consulting-hero-stripes",
+    "consulting-menu-ledger",
+    "consulting-menu-picker",
+    "consulting-menu-cards",
+    "consulting-menu-board"
+  ],
+  "links": {
+    "self": "layouts/consulting-hero-collage.json",
+    "prompt": "prompts/consulting-hero-collage.md",
+    "promptShort": "prompts/consulting-hero-collage.short.md"
+  }
+}

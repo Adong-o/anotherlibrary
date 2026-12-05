@@ -1,0 +1,72 @@
+{
+  "id": "upload-csv-import",
+  "name": "CSV import step",
+  "family": "upload",
+  "category": "File uploads",
+  "group": "components",
+  "blurb": "The first step of a data import: a three step indicator, a compact dropzone for a CSV file, a template download link, a first row option and Cancel and Next buttons. Steps are numbered with CSS counters.",
+  "tags": [
+    "import",
+    "csv",
+    "wizard",
+    "steps"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "upload-dropzone",
+    "upload-queue",
+    "upload-avatar",
+    "upload-image-grid",
+    "upload-attachments",
+    "upload-progress-ring",
+    "upload-cover-banner",
+    "upload-document-slots"
+  ],
+  "links": {
+    "self": "layouts/upload-csv-import.json",
+    "prompt": "prompts/upload-csv-import.md",
+    "promptShort": "prompts/upload-csv-import.short.md"
+  }
+}

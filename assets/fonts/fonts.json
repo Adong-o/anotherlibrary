@@ -1,0 +1,187 @@
+{
+ "Archivo": {
+  "file": "archivo.woff2",
+  "variable": true,
+  "weights": "100 900",
+  "kind": "variable"
+ },
+ "Bricolage Grotesque": {
+  "file": "bricolage-grotesque.woff2",
+  "variable": true,
+  "weights": "200 800",
+  "kind": "variable"
+ },
+ "DM Sans": {
+  "file": "dm-sans.woff2",
+  "variable": true,
+  "weights": "100 1000",
+  "kind": "variable"
+ },
+ "Figtree": {
+  "file": "figtree.woff2",
+  "variable": true,
+  "weights": "300 900",
+  "kind": "variable"
+ },
+ "Fraunces": {
+  "file": "fraunces.woff2",
+  "variable": true,
+  "weights": "100 900",
+  "kind": "variable"
+ },
+ "Geist": {
+  "file": "geist.woff2",
+  "variable": true,
+  "weights": "100 900",
+  "kind": "variable"
+ },
+ "Geist Mono": {
+  "file": "geist-mono.woff2",
+  "variable": true,
+  "weights": "100 900",
+  "kind": "variable"
+ },
+ "Hanken Grotesk": {
+  "file": "hanken-grotesk.woff2",
+  "variable": true,
+  "weights": "100 900",
+  "kind": "variable"
+ },
+ "Instrument Sans": {
+  "file": "instrument-sans.woff2",
+  "variable": true,
+  "weights": "400 700",
+  "kind": "variable"
+ },
+ "Inter": {
+  "file": "inter.woff2",
+  "variable": true,
+  "weights": "100 900",
+  "kind": "variable"
+ },
+ "JetBrains Mono": {
+  "file": "jetbrains-mono.woff2",
+  "variable": true,
+  "weights": "100 800",
+  "kind": "variable"
+ },
+ "Lexend": {
+  "file": "lexend.woff2",
+  "variable": true,
+  "weights": "100 900",
+  "kind": "variable"
+ },
+ "Lora": {
+  "file": "lora.woff2",
+  "variable": true,
+  "weights": "400 700",
+  "kind": "variable"
+ },
+ "Manrope": {
+  "file": "manrope.woff2",
+  "variable": true,
+  "weights": "200 800",
+  "kind": "variable"
+ },
+ "Newsreader": {
+  "file": "newsreader.woff2",
+  "variable": true,
+  "weights": "200 800",
+  "kind": "variable"
+ },
+ "Onest": {
+  "file": "onest.woff2",
+  "variable": true,
+  "weights": "100 900",
+  "kind": "variable"
+ },
+ "Outfit": {
+  "file": "outfit.woff2",
+  "variable": true,
+  "weights": "100 900",
+  "kind": "variable"
+ },
+ "Playfair Display": {
+  "file": "playfair-display.woff2",
+  "variable": true,
+  "weights": "400 900",
+  "kind": "variable"
+ },
+ "Plus Jakarta Sans": {
+  "file": "plus-jakarta-sans.woff2",
+  "variable": true,
+  "weights": "200 800",
+  "kind": "variable"
+ },
+ "Red Hat Display": {
+  "file": "red-hat-display.woff2",
+  "variable": true,
+  "weights": "300 900",
+  "kind": "variable"
+ },
+ "Schibsted Grotesk": {
+  "file": "schibsted-grotesk.woff2",
+  "variable": true,
+  "weights": "400 900",
+  "kind": "variable"
+ },
+ "Sora": {
+  "file": "sora.woff2",
+  "variable": true,
+  "weights": "100 800",
+  "kind": "variable"
+ },
+ "Space Grotesk": {
+  "file": "space-grotesk.woff2",
+  "variable": true,
+  "weights": "300 700",
+  "kind": "variable"
+ },
+ "Syne": {
+  "file": "syne.woff2",
+  "variable": true,
+  "weights": "400 800",
+  "kind": "variable"
+ },
+ "Unbounded": {
+  "file": "unbounded.woff2",
+  "variable": true,
+  "weights": "200 900",
+  "kind": "variable"
+ },
+ "DM Mono": {
+  "variable": false,
+  "weights": "400,400i",
+  "kind": "static"
+ },
+ "DM Serif Display": {
+  "variable": false,
+  "weights": "400,400i",
+  "kind": "static"
+ },
+ "Gloock": {
+  "variable": false,
+  "weights": "400",
+  "kind": "static"
+ },
+ "IBM Plex Mono": {
+  "variable": false,
+  "weights": "400,700,400i",
+  "kind": "static"
+ },
+ "Instrument Serif": {
+  "variable": false,
+  "weights": "400,400i",
+  "kind": "static"
+ },
+ "Space Mono": {
+  "variable": false,
+  "weights": "400,700,400i",
+  "kind": "static"
+ },
+ "Young Serif": {
+  "variable": false,
+  "weights": "400",
+  "kind": "static"
+ }
+}

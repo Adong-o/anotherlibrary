@@ -1,0 +1,78 @@
+{
+  "id": "dental-faq-two",
+  "name": "Questions with a contact card",
+  "family": "dental",
+  "category": "Dentists",
+  "group": "business",
+  "blurb": "Four plain answers in an accordion beside a card with the phone number, email and the time we usually reply. Made for dentists.",
+  "tags": [
+    "faq",
+    "accordion",
+    "contact",
+    "details",
+    "motion",
+    "dental"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "dental-nav-bar",
+    "dental-nav-center",
+    "dental-hero-marquee",
+    "dental-hero-stamp",
+    "dental-hero-ticket",
+    "dental-hero-curtain",
+    "dental-hero-collage",
+    "dental-hero-status",
+    "dental-hero-stripes",
+    "dental-menu-ledger",
+    "dental-menu-picker",
+    "dental-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/dental-faq-two.json",
+    "prompt": "prompts/dental-faq-two.md",
+    "promptShort": "prompts/dental-faq-two.short.md"
+  }
+}

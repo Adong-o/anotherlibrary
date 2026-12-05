@@ -1,0 +1,73 @@
+{
+  "id": "data-expandable-orders",
+  "name": "Expandable order rows",
+  "family": "data",
+  "category": "Tables, lists and activity",
+  "group": "components",
+  "blurb": "An order list where each row opens in place with native details: items with quantity and price, the shipping address, the payment method and actions. Columns line up from tablet width and stack on phones.",
+  "tags": [
+    "expandable",
+    "orders",
+    "details",
+    "rows"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "data-grid-sticky",
+    "data-comparison-matrix",
+    "data-pivot-heat",
+    "data-grouped-tasks",
+    "data-key-value",
+    "data-timesheet",
+    "data-leaderboard-table",
+    "data-transactions",
+    "data-status-uptime"
+  ],
+  "links": {
+    "self": "layouts/data-expandable-orders.json",
+    "prompt": "prompts/data-expandable-orders.md",
+    "promptShort": "prompts/data-expandable-orders.short.md"
+  }
+}

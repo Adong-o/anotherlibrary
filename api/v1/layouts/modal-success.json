@@ -1,0 +1,74 @@
+{
+  "id": "modal-success",
+  "name": "Payment received",
+  "family": "modal",
+  "category": "Modals and drawers",
+  "group": "components",
+  "blurb": "A success dialog after payment: a green check, Payment received, a note about the emailed receipt, a small summary of plan, date and total, and Download receipt and Done buttons.",
+  "tags": [
+    "dialog",
+    "success",
+    "receipt",
+    "summary"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "modal-confirm",
+    "modal-form-create",
+    "modal-share",
+    "modal-upgrade",
+    "modal-lightbox",
+    "modal-delete-typed",
+    "modal-preferences",
+    "modal-tour",
+    "modal-subscribe-split",
+    "modal-action-sheet"
+  ],
+  "links": {
+    "self": "layouts/modal-success.json",
+    "prompt": "prompts/modal-success.md",
+    "promptShort": "prompts/modal-success.short.md"
+  }
+}

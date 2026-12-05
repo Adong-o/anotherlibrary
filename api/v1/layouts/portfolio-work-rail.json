@@ -1,0 +1,79 @@
+{
+  "id": "portfolio-work-rail",
+  "name": "Sideways project rail",
+  "family": "portfolio",
+  "category": "Portfolio and personal",
+  "group": "business",
+  "blurb": "A rail of tall project cards that snaps as you swipe or scroll sideways, each card growing as it reaches the middle, with a progress line underneath that fills as you move along.",
+  "tags": [
+    "work",
+    "carousel",
+    "scroll-snap",
+    "horizontal",
+    "progress",
+    "swipe",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "portfolio-nav-pill",
+    "portfolio-nav-index",
+    "portfolio-hero-giant",
+    "portfolio-hero-roles",
+    "portfolio-hero-card",
+    "portfolio-hero-terminal",
+    "portfolio-work-index",
+    "portfolio-work-grid",
+    "portfolio-work-case",
+    "portfolio-about-sticky",
+    "portfolio-about-timeline",
+    "portfolio-skills-marquee"
+  ],
+  "links": {
+    "self": "layouts/portfolio-work-rail.json",
+    "prompt": "prompts/portfolio-work-rail.md",
+    "promptShort": "prompts/portfolio-work-rail.short.md"
+  }
+}

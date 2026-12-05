@@ -1,0 +1,78 @@
+{
+  "id": "museum-footer-wordmark",
+  "name": "Footer with a giant wordmark",
+  "family": "museum",
+  "category": "Museums and galleries",
+  "group": "business",
+  "blurb": "Contact, hours and links in tidy columns above the shop's name set as a huge wordmark that rises into view and bleeds off the bottom edge. Made for museums and galleries.",
+  "tags": [
+    "footer",
+    "wordmark",
+    "columns",
+    "type",
+    "motion",
+    "museum"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "museum-nav-bar",
+    "museum-nav-center",
+    "museum-hero-marquee",
+    "museum-hero-stamp",
+    "museum-hero-ticket",
+    "museum-hero-curtain",
+    "museum-hero-collage",
+    "museum-hero-status",
+    "museum-hero-stripes",
+    "museum-menu-ledger",
+    "museum-menu-picker",
+    "museum-menu-cards"
+  ],
+  "links": {
+    "self": "layouts/museum-footer-wordmark.json",
+    "prompt": "prompts/museum-footer-wordmark.md",
+    "promptShort": "prompts/museum-footer-wordmark.short.md"
+  }
+}

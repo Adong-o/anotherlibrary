@@ -1,0 +1,72 @@
+{
+  "id": "pickers-people-multiselect",
+  "name": "People multi-select",
+  "family": "pickers",
+  "category": "Date and time pickers",
+  "group": "components",
+  "blurb": "An assignee picker: a search field, five people with avatars and teams as checkbox rows with a tick when chosen, a live count of how many are selected (CSS counters) and Clear and Assign buttons.",
+  "tags": [
+    "multi-select",
+    "people",
+    "checkbox",
+    "counter"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "pickers-calendar-month",
+    "pickers-stay-range",
+    "pickers-time-slots",
+    "pickers-month-year",
+    "pickers-week-strip",
+    "pickers-emoji-grid",
+    "pickers-timezone-list",
+    "pickers-date-fields"
+  ],
+  "links": {
+    "self": "layouts/pickers-people-multiselect.json",
+    "prompt": "prompts/pickers-people-multiselect.md",
+    "promptShort": "prompts/pickers-people-multiselect.short.md"
+  }
+}

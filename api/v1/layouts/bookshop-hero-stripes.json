@@ -1,0 +1,78 @@
+{
+  "id": "bookshop-hero-stripes",
+  "name": "Centered with sliding stripes",
+  "family": "bookshop",
+  "category": "Bookshops and libraries",
+  "group": "business",
+  "blurb": "A centered headline over a round photograph, framed by bands of the shop's own pattern that slide slowly sideways. Made for bookshops and libraries.",
+  "tags": [
+    "hero",
+    "centered",
+    "pattern",
+    "round-photo",
+    "motion",
+    "bookshop"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "bookshop-nav-bar",
+    "bookshop-nav-center",
+    "bookshop-hero-marquee",
+    "bookshop-hero-stamp",
+    "bookshop-hero-ticket",
+    "bookshop-hero-curtain",
+    "bookshop-hero-collage",
+    "bookshop-hero-status",
+    "bookshop-menu-ledger",
+    "bookshop-menu-picker",
+    "bookshop-menu-cards",
+    "bookshop-menu-board"
+  ],
+  "links": {
+    "self": "layouts/bookshop-hero-stripes.json",
+    "prompt": "prompts/bookshop-hero-stripes.md",
+    "promptShort": "prompts/bookshop-hero-stripes.short.md"
+  }
+}

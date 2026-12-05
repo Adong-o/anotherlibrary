@@ -1,0 +1,78 @@
+{
+  "id": "barber-menu-cards",
+  "name": "Service cards with lift",
+  "family": "barber",
+  "category": "Barbershops",
+  "group": "business",
+  "blurb": "Three by two cards with an icon, a short description, price and length; the most booked one is marked, and each card lifts on hover. Made for barbershops.",
+  "tags": [
+    "services",
+    "cards",
+    "grid",
+    "icons",
+    "motion",
+    "barber"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "barber-nav-bar",
+    "barber-nav-center",
+    "barber-hero-marquee",
+    "barber-hero-stamp",
+    "barber-hero-ticket",
+    "barber-hero-curtain",
+    "barber-hero-collage",
+    "barber-hero-status",
+    "barber-hero-stripes",
+    "barber-menu-ledger",
+    "barber-menu-picker",
+    "barber-menu-board"
+  ],
+  "links": {
+    "self": "layouts/barber-menu-cards.json",
+    "prompt": "prompts/barber-menu-cards.md",
+    "promptShort": "prompts/barber-menu-cards.short.md"
+  }
+}

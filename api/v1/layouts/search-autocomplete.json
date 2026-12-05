@@ -1,0 +1,72 @@
+{
+  "id": "search-autocomplete",
+  "name": "Autocomplete suggestions",
+  "family": "search",
+  "category": "Search boxes",
+  "group": "components",
+  "blurb": "A search field with its suggestion list shown open: six completions with the typed part in bold, an insert arrow on each, and a last row that searches for exactly what was typed.",
+  "tags": [
+    "search",
+    "autocomplete",
+    "suggestions",
+    "listbox"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "search-bar-pill",
+    "search-scoped-tabs",
+    "search-results-page",
+    "search-expandable",
+    "search-recent-trending",
+    "search-product-instant",
+    "search-multi-field",
+    "search-docs-dialog"
+  ],
+  "links": {
+    "self": "layouts/search-autocomplete.json",
+    "prompt": "prompts/search-autocomplete.md",
+    "promptShort": "prompts/search-autocomplete.short.md"
+  }
+}

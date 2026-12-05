@@ -1,0 +1,68 @@
+{
+  "id": "skeletons-list",
+  "name": "List loading",
+  "family": "skeletons",
+  "category": "Loading states",
+  "group": "components",
+  "blurb": "Rows with a round avatar placeholder, two text lines of different lengths and a short trailing block, separated by hairlines like a real list.",
+  "tags": [
+    "list",
+    "avatar",
+    "rows"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "skeletons-cards",
+    "skeletons-table",
+    "skeletons-profile",
+    "skeletons-article",
+    "skeletons-dashboard"
+  ],
+  "links": {
+    "self": "layouts/skeletons-list.json",
+    "prompt": "prompts/skeletons-list.md",
+    "promptShort": "prompts/skeletons-list.short.md"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "drawers-bottom-share",
+  "name": "Bottom share sheet",
+  "family": "drawers",
+  "category": "Drawers and sheets",
+  "group": "components",
+  "blurb": "A bottom sheet with a grab handle: a title, five round share targets (messages, email, copy link, QR code, more), a selectable link field and a Cancel button. It slides up and fills phone width.",
+  "tags": [
+    "sheet",
+    "share",
+    "bottom",
+    "mobile"
+  ],
+  "animated": false,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "drawers-details-right",
+    "drawers-nav-left",
+    "drawers-cart",
+    "drawers-filters",
+    "drawers-notifications",
+    "drawers-settings",
+    "drawers-comments"
+  ],
+  "links": {
+    "self": "layouts/drawers-bottom-share.json",
+    "prompt": "prompts/drawers-bottom-share.md",
+    "promptShort": "prompts/drawers-bottom-share.short.md"
+  }
+}

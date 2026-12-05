@@ -1,0 +1,70 @@
+{
+  "id": "shop-reviews-summary",
+  "name": "Reviews with rating breakdown",
+  "family": "shop-reviews",
+  "category": "Product reviews",
+  "group": "commerce",
+  "blurb": "A big average score with five bars for how many gave each rating, and six written reviews beside it. Chips filter them by five stars, four stars or with photos, each has a Helpful button that counts, and none of it needs a script.",
+  "tags": [
+    "reviews",
+    "rating",
+    "breakdown",
+    "filter",
+    "helpful",
+    "verified",
+    "photos",
+    "interactive",
+    "motion"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "shop-reviews-wall"
+  ],
+  "links": {
+    "self": "layouts/shop-reviews-summary.json",
+    "prompt": "prompts/shop-reviews-summary.md",
+    "promptShort": "prompts/shop-reviews-summary.short.md"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "empty-403",
+  "name": "403 access denied",
+  "family": "empty",
+  "category": "Empty and error states",
+  "group": "components",
+  "blurb": "An access-denied page: a lock icon, a clear explanation, a small card showing which account is signed in with a Switch link, and Request access and Go back buttons.",
+  "tags": [
+    "403",
+    "permissions",
+    "account",
+    "request-access"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "empty-404-numerals",
+    "empty-404-search",
+    "empty-404-photo",
+    "empty-maintenance",
+    "empty-500",
+    "empty-offline",
+    "empty-blank-slate",
+    "empty-no-results",
+    "empty-inbox-zero",
+    "empty-link-expired"
+  ],
+  "links": {
+    "self": "layouts/empty-403.json",
+    "prompt": "prompts/empty-403.md",
+    "promptShort": "prompts/empty-403.short.md"
+  }
+}

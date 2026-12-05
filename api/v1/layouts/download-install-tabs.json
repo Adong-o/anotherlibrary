@@ -1,0 +1,67 @@
+{
+  "id": "download-install-tabs",
+  "name": "Install command with package tabs",
+  "family": "download",
+  "category": "Download and install",
+  "group": "marketing",
+  "blurb": "A dark command block with four package manager tabs (npm, pnpm, yarn, bun) switched by radio inputs, a requirements line and quick links to docs and releases. Works without a script.",
+  "tags": [
+    "install",
+    "command",
+    "tabs",
+    "developer"
+  ],
+  "animated": true,
+  "phone": false,
+  "styles": [
+    "plain",
+    "pulse",
+    "aurora",
+    "brutal",
+    "editorial",
+    "swiss",
+    "terminal",
+    "soft",
+    "neon",
+    "bento",
+    "sunset",
+    "grove",
+    "marine",
+    "noir",
+    "sticker",
+    "blueprint",
+    "frost",
+    "ember",
+    "clay",
+    "paper",
+    "carbon",
+    "sand",
+    "bevel",
+    "citrus"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "designs": 48,
+  "targets": [
+    "html",
+    "react",
+    "nextjs",
+    "svelte",
+    "php",
+    "rust",
+    "wc"
+  ],
+  "nativeTargets": [],
+  "related": [
+    "download-platform-cards",
+    "download-store-qr",
+    "download-build-table"
+  ],
+  "links": {
+    "self": "layouts/download-install-tabs.json",
+    "prompt": "prompts/download-install-tabs.md",
+    "promptShort": "prompts/download-install-tabs.short.md"
+  }
+}
